@@ -66,14 +66,15 @@ def main(client=None, log=print):
     except store.Busy as e:
         log(str(e))
         return 4
-    if client.stopped:  # keep the last complete result
-        log(f"stopped, nothing written: {client.stopped}")
+    missing = [r["key"] for r in rows if not r["selected"]]
+    if client.stopped or missing:  # keep the last complete result
+        log(f"nothing written: {client.stopped or 'no decision for ' + ', '.join(missing)}")
         return 1
     with open(EVAL / "model_decisions.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, list(rows[0]))
         w.writeheader()
         w.writerows(rows)
-    log(f"{sum(bool(r['selected']) for r in rows)} of {len(rows)} papers decided, {client.spent_now:.4f} USD")
+    log(f"{len(rows)} papers decided, {client.spent_now:.4f} USD")
     return 0
 
 

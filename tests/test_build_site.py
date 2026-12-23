@@ -199,9 +199,10 @@ class StatusTest(SiteCase):
         self.assertIn("human reader: 1 of 1", text)
 
     def test_unchecked_summaries_say_so(self):
-        self.build({"10.1/a": scored(), "10.1/b": scored(summary_checked=None), "10.1/c": scored(summary_checked="failed")})
-        shown = ["has not been checked against" in self.page("p/" + page_name(k)) for k in ("10.1/a", "10.1/b", "10.1/c")]
-        self.assertEqual(shown, [False, True, True])
+        self.build({"10.1/a": scored(), "10.1/b": scored(summary_checked=None), "10.1/c": scored(summary_checked="failed"),
+                    "10.1/d": scored(summary_checked="corrected")})
+        shown = ["has not been checked against" in self.page("p/" + page_name(k)) for k in ("10.1/a", "10.1/b", "10.1/c", "10.1/d")]
+        self.assertEqual(shown, [False, True, True, False])
 
     def test_similar_dois_get_their_own_pages(self):
         self.build({"10.1/a-b": scored(), "10.1/a.b": scored()})

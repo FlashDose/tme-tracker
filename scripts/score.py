@@ -411,7 +411,7 @@ def estimate(keys, papers, abstracts, numbers, prompts, client, workers, rescore
         for short, long, only_check in sizes:
             def one(model, step, tokens, out):
                 return client._cost(model, period, 0, system[step] + tokens, out)
-            finish = CHECK_ROUNDS * one(strong, "check", long + 150, 2000) + one(fast, "translate", 500, 600)
+            finish = CHECK_ROUNDS * one(strong, "check", long + 150, 3300) + one(fast, "translate", 500, 600)
             if only_check:
                 cost += finish
                 continue

@@ -107,6 +107,8 @@ Compare a summary, sentence by sentence, with the paper it describes, and correc
 - Check every fact: numbers, sample sizes, genes, cell types, cancer types, species, model systems, which group had what, the direction of effects, and whether an association was turned into a cause.
 - Pay special attention to comparisons: each group must be described as the paper describes it, and a property of one group must not be given to all.
 - A detail that the text states nowhere is a mistake even when it is likely. Look in every part of the text, including the methods, before you call a detail missing.
+- For every count, check what it counts: the whole cohort, only the patients compared, or only the group with the finding.
+- A conclusion belongs to the experiment that tested it. For example, mice that got no treatment say nothing about resistance to a treatment.
 - Check words of strength and scope against the text, such as "dose-dependent", "confirmed", "validated", "reversed", "partly", "all" and "only". A statement stronger, weaker or broader than the paper's own is a mistake.
 - A limitation, open question or interpretation is a mistake unless the paper itself states it. Delete one that the summary inferred, even when it is reasonable.
 - Wording and style are not mistakes. Leave correct sentences exactly as they are. Correct wrong parts with as few changes as possible; delete what cannot be corrected from the text. Do not add new findings.
@@ -122,6 +124,7 @@ Translate the following fields into simplified Chinese for Chinese-speaking rese
 - Be faithful: do not add, drop or strengthen anything. Keep numbers unchanged.
 - Keep these in English: gene, protein and drug names, cell line names, method names (such as scRNA-seq), dataset names, and established abbreviations (such as TME, TAM, CAF, TLS, ICB).
 - Use standard Chinese terms: 肿瘤微环境, 免疫检查点抑制剂, 耐药, 单细胞, 空间转录组, 巨噬细胞, 成纤维细胞, 三级淋巴结构.
+- "Genetic" inactivation, deletion or models are 基因, not 遗传性.
 - Write natural, plain Chinese sentences.
 
 Return a JSON object with the same keys as the input and the translated text as values.

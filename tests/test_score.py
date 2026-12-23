@@ -308,6 +308,14 @@ class CheckTest(ScoreCase):
                                  ["scored", SUMMARY, "中文", "failed" if run == 3 else None])
             self.assertEqual(self.run_score()[0].transport.requests, [])
 
+    def test_network_failures_do_not_count_as_failed_checks(self):
+        self.add()
+        for _ in range(score.CHECK_FAILURES):
+            self.run_score(Model(check=[(500, b"")] * 9))
+            self.assertEqual([k in self.paper() for k in ("check_failures", "summary_checked")], [False, False])
+        self.run_score()
+        self.assertEqual(self.paper()["summary_checked"], "ok")
+
     def test_copied_correction_is_asked_for_again(self):
         self.add()
         copied = dict(self.WRONG, summary_en=" ".join(ABSTRACT.split()[:14]))

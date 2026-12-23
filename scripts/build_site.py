@@ -356,7 +356,7 @@ def report_page(r, papers):
     preprints = (f'<h2>{t("Preprints to note", "值得注意的预印本")}</h2><p class="soft">{t("Not peer reviewed.", "未经同行评议。")}</p>'
                  f'<ul>{"".join(item(k) for k in r["preprints"])}</ul>') if r["preprints"] else ""
     return f'''<h1>{t(*report_title(r))}</h1>
-<p>{t(*report_note(r))}. <a href="{r["week"].lower()}.txt">{t("Plain text in Chinese", "中文纯文本版")}</a></p>
+<p>{t(*report_note(r))}{t(".", "。")} <a href="{r["week"].lower()}.txt">{t("Plain text in Chinese", "中文纯文本版")}</a></p>
 {trends}
 <h2>{t("Picks of the week", "本周精选")}</h2><ol>{"".join(item(k) for k in r["picks"])}</ol>
 {preprints}
@@ -420,7 +420,8 @@ def read_csv(path):
 
 
 def agreement(answers, papers):
-    """answers: {key: "yes"/"no"}. Compare with the site's decisions; same figures as eval/agreement.R."""
+    """answers: {key: "yes"/"no"}. Compare with the site's present decisions.
+    eval/agreement.R uses a fresh run of scripts/score_eval.py instead, so its figures can differ a little."""
     pairs = [(a, "yes" if papers[k].get("selected") else "no") for k, a in answers.items()
              if k in papers and state(papers[k]) != "waiting"]
     n = len(pairs)
@@ -446,9 +447,9 @@ def quality(papers, folder):
         kappa = "" if ai["kappa"] is None else f", kappa {ai['kappa']:.2f}"
         part = "" if ai["n"] == len(reference) else f" ({len(reference) - ai['n']} of the {len(reference)} test papers are not scored yet)"
         part_zh = "" if ai["n"] == len(reference) else f"（检验用的 {len(reference)} 篇里还有 {len(reference) - ai['n']} 篇没打分）"
-        out.append((f"Agreement with a second AI: {ai['agree']} of {ai['n']} decisions ({ai['share']:.0%}{kappa}){part}. Claude judged these papers before any score existed, by the first version of the rules; the wording of the rules was then improved with 30 other papers. The score of one test paper had been seen by then. "
+        out.append((f"Agreement with a second AI: {ai['agree']} of {ai['n']} decisions ({ai['share']:.0%}{kappa}){part}. Claude judged these papers before any score existed, by the first version of the rules; the wording of the rules was then improved with 30 other papers. The score of one test paper had been seen by then, and the 30 papers were tested again after a change of model and of one setting. "
                     "Two AIs agreeing shows that the rules are applied consistently, not that the decisions are right.",
-                    f"与另一个 AI 的一致率：{ai['n']} 篇中有 {ai['agree']} 篇一致（{ai['share']:.0%}{kappa}）{part_zh}。Claude 在打分之前按规则第 1 版独立判断；之后用另外 30 篇论文改进了规则的措辞，改之前有 1 篇检验论文的分数已被看到。两个 AI 一致，只说明规则执行得稳定，不等于判断正确。"))
+                    f"与另一个 AI 的一致率：{ai['n']} 篇中有 {ai['agree']} 篇一致（{ai['share']:.0%}{kappa}）{part_zh}。Claude 在打分之前按规则第 1 版独立判断；之后用另外 30 篇论文改进了规则的措辞，改之前有 1 篇检验论文的分数已被看到；换模型和改一项设置之后，又用这 30 篇重新测过。两个 AI 一致，只说明规则执行得稳定，不等于判断正确。"))
     labels = {r["key"]: r["select_yes_no"].strip().lower() for r in read_csv(folder / "labels_user.csv")}
     human = agreement({k: v for k, v in labels.items() if v in ("yes", "no")}, papers)
     if human:

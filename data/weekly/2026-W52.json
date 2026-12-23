@@ -1,8 +1,8 @@
 {
  "from": "2026-12-21",
- "generated_at": "2026-12-23T15:25:11Z",
+ "generated_at": "2026-12-23T15:52:29Z",
  "model": "deepseek-flash",
- "new": 214,
+ "new": 368,
  "picks": [
   "10.1016/j.xjidi.2026.100556",
   "10.34133/cancomm.0085",
@@ -10,46 +10,68 @@
   "10.1002/advs.79118",
   "10.1002/advs.79129",
   "10.1002/advs.79355",
+  "10.1002/advs.79376",
   "10.1007/s00262-026-04556-z",
+  "10.1038/s41419-026-09286-9",
+  "10.1186/s11658-026-01005-8",
   "10.1038/s41698-026-01687-5",
   "10.1007/s00262-026-04519-4",
   "10.1016/j.mtbio.2026.103925",
   "10.1016/j.omton.2026.201383",
+  "10.1038/s41523-026-01028-6",
   "10.1126/sciadv.aeh6188",
   "10.1136/jitc-2026-015297",
   "10.1136/jitc-2026-015935",
   "10.1136/jitc-2026-015936",
   "10.1186/s12931-026-03973-z",
+  "10.1186/s12943-026-02778-4",
+  "10.1186/s13046-026-03840-1",
   "10.1186/s13578-026-01653-5",
+  "10.3389/fcell.2026.1995066",
   "10.1007/s13402-026-01303-5",
   "10.1016/j.bcp.2026.118751",
+  "10.1038/s42003-026-10874-w",
   "10.1136/jitc-2026-016058",
   "10.1186/s12967-026-09023-y",
   "10.1186/s13578-026-01661-5",
   "10.1002/advs.79383",
   "10.1002/biof.70182",
+  "10.1007/s00262-026-04572-z",
   "10.1136/jitc-2026-017040",
   "10.1158/1078-0432.ccr-26-2645",
   "10.1158/2159-8290.cd-26-0918",
   "10.1186/s12967-026-09031-y",
   "10.1186/s40478-026-02431-7",
+  "10.3389/fcell.2026.2005630",
   "10.3389/fimmu.2026.2002677",
+  "10.3389/fimmu.2026.2027818",
+  "10.64898/2026.12.09.772689",
   "10.64898/2026.12.12.773424",
   "10.1002/cam4.72599",
   "10.1016/j.canlet.2026.219038",
   "10.1096/fj.202603121rr",
   "10.1136/jitc-2026-015494",
   "10.1136/jitc-2026-016145",
+  "10.32604/or.2026.082480",
   "10.3389/fimmu.2026.1875910",
   "10.64898/2026.12.16.774533",
   "10.1007/s13402-026-01283-6",
   "10.1016/j.biomaterials.2026.124837",
+  "10.1016/j.prp.2026.156795",
+  "10.1016/j.tranon.2026.103167",
+  "10.1038/s41419-026-09200-3",
+  "10.1038/s43018-026-01287-z",
+  "10.1126/scitranslmed.aeh6358",
   "10.1158/0008-5472.can-26-2402",
   "10.1158/2326-6066.cir-26-0803",
   "10.1186/s12014-026-09629-w",
+  "10.1186/s12964-026-03199-y",
+  "10.1186/s12967-026-09016-x",
+  "10.1186/s13046-026-03836-x",
   "10.64898/2026.12.13.773601"
  ],
  "preprints": [
+  "10.64898/2026.12.09.772689",
   "10.64898/2026.12.12.773424",
   "10.64898/2026.12.16.774533",
   "10.64898/2026.12.13.773601"
@@ -57,65 +79,70 @@
  "sections": {
   "omics": [
    {
-    "en": "Two papers this week link SPP1-associated macrophages to distinct tumor contexts: in papillary thyroid carcinoma SLC16A3+ macrophages express more SPP1, and in bladder cancer SPP1-associated macrophages mark the T1 vascular–immune transition.",
+    "en": "Two studies featured SPP1+ macrophages: in papillary thyroid carcinoma, coculture with thyroid cancer cells raised lactate and induced SPP1 in THP-1 macrophages, pointing to an MCT4–lactate–NF-κB–SPP1 route; in treatment-naive advanced HGSOC, an early-relapse-associated niche included SPP1+ macrophages, CD47+ epithelial cells and CD8+ T cells with stemness and early exhaustion markers.",
     "papers": [
      "10.34133/cancomm.0085",
-     "10.1186/s12967-026-09023-y"
+     "10.1186/s12964-026-03199-y"
     ],
-    "zh": "本周有两篇论文将SPP1相关巨噬细胞与不同的肿瘤情境联系起来：在甲状腺乳头状癌中，SLC16A3+巨噬细胞表达更多的SPP1；在膀胱癌中，SPP1相关巨噬细胞标志着T1血管–免疫转换。"
+    "zh": "两项研究都涉及 SPP1+ 巨噬细胞：在甲状腺乳头状癌中，与甲状腺癌细胞共培养提高了乳酸，并诱导 THP-1 巨噬细胞表达 SPP1，提示存在一条 MCT4–乳酸–NF-κB–SPP1 途径；在未经治疗的晚期 HGSOC 中，一个与早期复发相关的生态位包括 SPP1+ 巨噬细胞、CD47+ 上皮细胞，以及带有干性和早期耗竭标志物的 CD8+ T 细胞。"
    },
    {
-    "en": "Two papers this week describe POSTN+ fibroblast states: in lung adenocarcinoma a tumor-enriched C1 POSTN+ subset has high CAF activation scores, and in neuroblastoma POSTN+ CAFs form an oncofetal niche with C1q-expressing monocyte-derived macrophages.",
+    "en": "In a neuroblastoma preprint, a niche of C1q-expressing monocyte-derived macrophages and POSTN+ CAFs was enlarged in high-risk patients, whereas in lung adenocarcinoma a tumor-enriched POSTN+ fibroblast subset was identified and LRRC15 knockdown attenuated FAP and α-SMA induction in TGF-β1-treated MRC-5 fibroblasts.",
     "papers": [
      "10.3389/fimmu.2026.2002677",
      "10.64898/2026.12.16.774533"
     ],
-    "zh": "本周有两篇论文描述了POSTN+成纤维细胞状态：在肺腺癌中，一个肿瘤富集的C1 POSTN+亚群具有高CAF激活评分；在神经母细胞瘤中，POSTN+ CAF与表达C1q的单核细胞衍生巨噬细胞共同形成肿瘤–胚胎生态位。"
+    "zh": "在一篇神经母细胞瘤预印本中，一个由表达C1q的单核细胞衍生巨噬细胞和POSTN+ CAF组成的生态位在高危患者中扩大，而在肺腺癌中鉴定出一个肿瘤富集的POSTN+成纤维细胞亚群，且LRRC15敲低减弱了TGF-β1处理的MRC-5成纤维细胞中FAP和α-SMA的诱导。"
    },
    {
-    "en": "B cells show opposing roles: in pancreatic ductal adenocarcinoma they expand IL-4+ Th2 cells linked to fibroblast glycolysis and fibrosis, whereas in oral cancer memory B-cell density and plasmablast influx associate with better survival and checkpoint inhibitor response.",
+    "en": "Two studies looked at breast cancer after NAC: in six luminal-B/HER2-negative patients, changes in a KIF26B-marked ECM-remodeling CAF state correlated positively but not significantly with Treg changes (ρ = 0.829, p = 0.0583); in 68 triple-negative cases with residual disease, ratios of fibronectin or Tim-3 to CD3 or CD8 were higher in those that recurred.",
     "papers": [
-     "10.34133/cancomm.0077",
-     "10.1136/jitc-2026-015494"
+     "10.3389/fcell.2026.1995066",
+     "10.3389/fimmu.2026.1875910"
     ],
-    "zh": "B细胞表现出相反的作用：在胰腺导管腺癌中，它们扩增与成纤维细胞糖酵解和纤维化相关的IL-4+ Th2细胞；而在口腔癌中，记忆B细胞密度和浆母细胞流入与更好的生存和检查点抑制剂应答相关。"
+    "zh": "两项研究关注 NAC 之后的乳腺癌：在 6 例 luminal-B/HER2 阴性患者中，KIF26B 标记的 ECM 重塑 CAF 状态的变化与 Treg 变化呈正相关趋势，但未达显著（ρ = 0.829，p = 0.0583）；在 68 例有残留病灶的三阴性乳腺癌中，复发者的纤连蛋白/CD3、纤连蛋白/CD8、Tim-3/CD3 和 Tim-3/CD8 比值更高。"
    },
    {
-    "en": "SELENOP+ macrophages are linked to RSL3 and IKE resistance in lung squamous cell carcinoma, FAPα+ CAFs are linked to docetaxel resistance via IL-6/STAT3 in triple-negative breast cancer, and macrophage-organoid co-culture reduced 5-FU sensitivity in colorectal cancer.",
+    "en": "Two papers this week examined CD8+ T-cell features in checkpoint blockade: in HPV16-positive oropharyngeal cancer, findings suggest HPV16-reactive CD8+ T-cell phenotype, not abundance, tracks with response to induction immune checkpoint blockade, while in mouse subcutaneous tumors anti-PD-L1 expanded an Irf8+ Adgrg1+ Cd8+ T cell subset.",
     "papers": [
-     "10.1002/advs.79118",
-     "10.1016/j.mtbio.2026.103925",
-     "10.1016/j.bcp.2026.118751"
+     "10.1002/advs.79376",
+     "10.1158/2159-8290.cd-26-0918"
     ],
-    "zh": "SELENOP+巨噬细胞与肺鳞状细胞癌中对RSL3和IKE的耐药相关，FAPα+ CAF在三阴性乳腺癌中通过IL-6/STAT3与多西他赛耐药相关，而巨噬细胞–类器官共培养降低了结直肠癌对5-FU的敏感性。"
+    "zh": "本周两篇论文考察了检查点阻断中的CD8+ T细胞特征：在HPV16阳性口咽癌中，研究结果提示HPV16反应性CD8+ T细胞表型而非丰度与诱导性免疫检查点阻断的应答相关，而在小鼠皮下肿瘤中，抗PD-L1扩增了一个Irf8+ Adgrg1+ Cd8+ T细胞亚群。"
    }
   ],
   "resistance": [
    {
-    "en": "In hepatocellular carcinoma and esophageal squamous cell carcinoma, tumor-cell PLCG2, CYP2S1 and NAGS programs promote myeloid recruitment or immunosuppression and are linked to checkpoint blockade resistance.",
+    "en": "In hepatocellular carcinoma, two papers report distinct immunosuppressive axes: PLCG2-high tumor cells secrete CSF1 to recruit monocytes and promote extracellular phosphatidylserine accumulation, which CD36+ macrophages take up; separately, NAGS raises tumor VISTA, which engages neutrophils and CD8+ T cells, and NAGS overexpression abolished anti-PD-1 efficacy in immunocompetent mice.",
     "papers": [
      "10.1002/advs.79355",
-     "10.1007/s00262-026-04556-z",
      "10.1136/jitc-2026-015936"
     ],
-    "zh": "在肝细胞癌和食管鳞状细胞癌中，肿瘤细胞的PLCG2、CYP2S1和NAGS程序促进髓系细胞募集或免疫抑制，并与checkpoint blockade耐药相关。"
+    "zh": "在肝细胞癌中，两篇论文报告了不同的免疫抑制轴：PLCG2 高表达的肿瘤细胞分泌 CSF1 招募单核细胞，并促进细胞外磷脂酰丝氨酸积累，后者被 CD36+ 巨噬细胞摄取；另一项研究中，NAGS 上调肿瘤 VISTA，VISTA 作用于中性粒细胞和 CD8+ T 细胞，在免疫健全小鼠中过表达 NAGS 使抗 PD-1 失效。"
    },
    {
-    "en": "In hepatocellular carcinoma, oral squamous cell carcinoma and bladder cancer, intratumoral tertiary lymphoid structures, CXCL13+ T follicular helper cells and B-cell/plasma-cell infiltration associate with better treatment response or survival.",
+    "en": "In breast cancer, two papers trace inflammatory chemokine induction to different routes: in MCF-7 and MDA-MB-231 cells, activated CD8+ T-cell supernatant raised IRF1, CD274, CXCL9 and CXCL10, and IRF1 siRNA reduced IFN-γ-induced CD274, CXCL9 and CXCL10, whereas ENPP1 silencing in MDA-MB-231 and HCC1806 cells raised cGAMP-STING signaling, CXCL10 and CCL5 and CD8+ T-cell migration.",
     "papers": [
-     "10.1186/s12967-026-09023-y",
-     "10.1186/s12967-026-09031-y",
-     "10.1136/jitc-2026-015494"
+     "10.3389/fcell.2026.2005630",
+     "10.1002/biof.70182"
     ],
-    "zh": "在肝细胞癌、口腔鳞状细胞癌和膀胱癌中，瘤内三级淋巴结构、CXCL13+ T滤泡辅助细胞以及B细胞/浆细胞浸润与更好的治疗反应或生存相关。"
+    "zh": "在乳腺癌中，两篇论文将炎症趋化因子的诱导追溯到不同途径：在MCF-7和MDA-MB-231细胞中，活化的CD8+ T细胞上清液升高了IRF1、CD274、CXCL9和CXCL10，且IRF1 siRNA降低了IFN-γ诱导的CD274、CXCL9和CXCL10，而在MDA-MB-231和HCC1806细胞中沉默ENPP1升高了cGAMP-STING信号、CXCL10和CCL5以及CD8+ T细胞迁移。"
    },
    {
-    "en": "Two early-phase trials in microsatellite stable metastatic colorectal cancer and metastatic pancreatic ductal adenocarcinoma reported systemic immune changes despite median PFS around 2.9 months or no objective responses.",
+    "en": "In non-small cell lung cancer, two papers report different ways to improve PD-1/PD-L1 blockade: the Fzd7/PD-L1 bispecific SHH-YN-Bi recruited CD8+ T cells via Batf3+ cDC1s and suppressed atezolizumab-resistant tumors in mice, while FeSO₄ at a supraphysiological 4.5 mM lowered PD-L1 through PLK1 in A549 and Calu-3 cells, and iron strengthened PD-1 blockade in LLC mice.",
+    "papers": [
+     "10.1038/s41698-026-01687-5",
+     "10.1186/s12931-026-03973-z"
+    ],
+    "zh": "在非小细胞肺癌中，两篇论文报告了改善PD-1/PD-L1阻断的不同方式：Fzd7/PD-L1双特异性抗体SHH-YN-Bi通过Batf3+ cDC1招募CD8+ T细胞，并在小鼠中抑制了对atezolizumab耐药的肿瘤；超生理浓度（4.5 mM）的 FeSO₄ 在 A549 和 Calu-3 细胞中通过 PLK1 降低 PD-L1，铁剂在 LLC 小鼠中增强了 PD-1 阻断。"
+   },
+   {
+    "en": "Two clinical trials this week report immune or systemic changes without clear efficacy: in microsatellite stable metastatic colorectal cancer, a personalized peptide vaccine with or without pembrolizumab induced T-cell responses in over 90% of evaluable patients, yet median PFS was around 2.9 months in both arms; in metastatic pancreatic ductal adenocarcinoma, siltuximab plus spartalizumab produced no objective responses.",
     "papers": [
      "10.1136/jitc-2026-015935",
      "10.1158/1078-0432.ccr-26-2645"
     ],
-    "zh": "两项针对微卫星稳定转移性结直肠癌和转移性胰腺导管腺癌的早期试验报告了系统性免疫变化，尽管中位PFS约为2.9个月或没有客观缓解。"
+    "zh": "本周两项临床试验报告了免疫或系统性变化，但无明确疗效：在微卫星稳定型转移性结直肠癌中，个体化多肽疫苗联合或不联合 pembrolizumab 在超过 90% 的可评估患者中诱导了 T 细胞应答，但两组中位 PFS 均约为 2.9 个月；在转移性胰腺导管腺癌中，siltuximab 联合 spartalizumab 未产生客观缓解。"
    }
   ]
  },

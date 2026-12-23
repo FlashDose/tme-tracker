@@ -104,8 +104,9 @@ class ScoreEvalTest(OfflineTestCase):
             csv.writer(f).writerows([["key", "split", "title"], ["10.1/a", "tune", "t"]])
         out = folder / "model_decisions.csv"
         with mock.patch.object(score_eval, "EVAL", folder):
-            code = score_eval.main(client(Model(relevance=[(402, b"")])), log=lambda *a: None)
-            self.assertEqual((code, out.exists()), (1, False))
+            for answer in ((402, b""), (400, b"")):  # the whole run stops; only this paper fails
+                code = score_eval.main(client(Model(relevance=[answer])), log=lambda *a: None)
+                self.assertEqual((code, out.exists()), (1, False))
             code = score_eval.main(client(Model()), log=lambda *a: None)
             self.assertEqual((code, out.read_text("utf-8").splitlines()[1]), (0, "10.1/a,tune,yes,5,3"))
 

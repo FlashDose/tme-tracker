@@ -1,0 +1,31 @@
+pmid,track,found,found_in,title,why_missed
+40097400,resistance,1,resistance,Monocyte-lineage tumor infiltration predicts immunoradiotherapy response in advanced pretreated soft-tissue sarcoma: phase 2 trial results.,
+39467150,resistance,1,resistance+omics,Deciphering the Multifaceted Immune Landscape of Unresectable Primary Liver Cancer to Predict Immunotherapy Response.,
+39789182,resistance,1,resistance,Immunogenomic determinants of exceptional response to immune checkpoint inhibition in renal cell carcinoma.,
+40307254,resistance,0,,CAR macrophages with built-In CD47 blocker combat tumor antigen heterogeneity and activate T cells via cross-presentation.,resistance: resistan*/respon*/refractory/efficacy/sensitiz*/immune evasion/immune escape/immunosuppress*
+38259481,resistance,1,resistance,Low-dose radiotherapy promotes the formation of tertiary lymphoid structures in lung adenocarcinoma.,
+40931076,resistance,1,resistance,Myeloid progenitor dysregulation fuels immunosuppressive macrophages in tumours.,
+38118422,resistance,1,resistance,FLT3L-dependent dendritic cells control tumor immunity by modulating Treg and NK cell homeostasis.,
+39747845,resistance,1,resistance+omics,Trigger inducible tertiary lymphoid structure formation using covalent organic frameworks for cancer immunotherapy.,
+38332180,resistance,1,resistance+omics,Synergistic induction of tertiary lymphoid structures by chemoimmunotherapy in bladder cancer.,
+38056464,resistance,1,omics,Bexmarilimab-induced macrophage activation leads to treatment benefit in solid tumors: The phase I/II first-in-human MATINS trial.,
+39551185,resistance,1,resistance,Tumor and blood B-cell abundance outperforms established immune checkpoint blockade response prediction signatures in head and neck cancer.,
+39473903,resistance,0,,Reduced intestinal-to-diffuse conversion and immunosuppressive responses underlie superiority of neoadjuvant immunochemotherapy in gastric adenocarcinoma.,resistance: immunotherap*/immune checkpoint*/checkpoint inhibitor*/checkpoint blockade/PD-1/PD-L1/CTLA-4/CAR-T/chimeric antigen receptor*
+40166933,resistance,1,resistance,ACAT1 regulates tertiary lymphoid structures and correlates with immunotherapy response in non-small cell lung cancer.,
+39303725,omics,1,omics,Cross-tissue human fibroblast atlas reveals myofibroblast subtypes with distinct roles in immune modulation.,
+39753140,omics,1,omics,Infiltrating plasma cells maintain glioblastoma stem cells through IgG-Tumor binding.,
+38640932,omics,1,omics,Identification of hypoxic macrophages in glioblastoma with therapeutic potential for vasculature normalization.,
+39137726,omics,1,omics,CCL19-producing fibroblasts promote tertiary lymphoid structure formation enhancing anti-tumor IgG response in colorectal cancer liver metastasis.,
+38917789,omics,0,,Open-ST: High-resolution spatial transcriptomics in 3D.,TME term
+38552005,omics,0,,Spatially Segregated Macrophage Populations Predict Distinct Outcomes in Colon Cancer.,omics: single-cell/single-nucleus/single-nuclei/scRNA-seq/snRNA-seq/spatial transcriptomic*/spatial transcriptome*/spatially resolved/spatial proteomic*/spatial profiling/spatial multi-omic*/multiplexed imaging/multiplex immunofluorescence/imaging mass cytometry/mass cytometry
+38759655,omics,1,omics,Integrative molecular and spatial analysis reveals evolutionary dynamics and tumor-immune interplay of in situ and invasive acral melanoma.,
+41521297,omics,1,omics,Spatial and temporal dynamics of cancer-associated fibroblast niches in breast cancer.,
+39331720,omics,1,omics,SpaTopic: A statistical learning framework for exploring tumor spatial architecture from spatially resolved transcriptomic data.,
+40269162,omics,1,omics,Spatial mapping of transcriptomic plasticity in metastatic pancreatic cancer.,
+38955417,omics,1,resistance+omics,Mapping the complexity and diversity of tertiary lymphoid structures in primary and peritoneal metastatic gastric cancer.,
+39547231,both,0,,Pericancerous cross-presentation to cytotoxic T lymphocytes impairs immunotherapeutic efficacy in hepatocellular carcinoma.,TME term
+39909044,both,1,resistance+omics,Spatially resolved transcriptomics reveal the determinants of primary resistance to immunotherapy in NSCLC with mature tertiary lymphoid structures.,
+39244216,both,1,resistance+omics,Intratumoral CXCL13+ CD160+ CD8+ T cells promote the formation of tertiary lymphoid structures to enhance the efficacy of immunotherapy in advanced gastric cancer.,
+39592577,both,1,resistance+omics,Spatial transcriptomics reveals substantial heterogeneity in triple-negative breast cancer with potential clinical implications.,
+39633050,both,1,resistance+omics,Evolution of myeloid-mediated immunotherapy resistance in prostate cancer.,
+39992403,both,1,resistance+omics,Presence of Tertiary Lymphoid Structures and Exhausted Tissue-Resident T Cells Determines Clinical Response to PD-1 Blockade in Renal Cell Carcinoma.,
