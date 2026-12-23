@@ -59,7 +59,8 @@ def raw(en, zh):
 # ---------- facts about one paper ----------
 
 def slug(key):
-    return re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")
+    """File name of a paper's page. The digest keeps apart DOIs that differ only in punctuation."""
+    return re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-") + "-" + digest(key)[:4]
 
 
 def sections(p):
@@ -326,7 +327,7 @@ def load_reports(data_dir, papers):
     out = []
     for path in sorted((data_dir / "weekly").glob("*.json"), reverse=True):
         r = store.load_json(path, None)
-        shown = [k for k in r["picks"] if k in papers and papers[k].get("selected") and not papers[k].get("retracted")]
+        shown = [k for k in r["picks"] if k in papers and has_page(papers[k]) and papers[k].get("selected") and not papers[k].get("retracted")]
         r["picks"], r["preprints"] = shown, [k for k in r["preprints"] if k in shown]
         r["sections"] = {s: [x for x in items if set(x["papers"]) <= set(shown)] for s, items in r["sections"].items()}
         out.append(r)
@@ -356,8 +357,8 @@ def report_page(r, papers):
 {trends}
 <h2>{t("Picks of the week", "本周精选")}</h2><ol>{"".join(item(k) for k in r["picks"])}</ol>
 {preprints}
-<p class="soft">{t("The overview was written by AI from the summaries on this site. A second pass removed sentences that the cited papers do not support, but errors are still possible.",
-                   "概述由 AI 根据本站总结撰写，并逐句对照所引论文核对过一遍，删掉了没有依据的句子，但仍可能有误。")}</p>'''
+<p class="soft">{t("The overview was written by AI from the summaries on this site. A second AI pass compared each sentence with the summaries of the cited papers, not with the papers themselves, and removed what they do not support. Errors are still possible.",
+                   "概述由 AI 根据本站的总结撰写，再由 AI 逐句对照所引论文在本站的总结（不是论文原文）核对一遍，删掉没有依据的句子。仍可能有误。")}</p>'''
 
 
 def report_text(r, papers):
@@ -442,9 +443,9 @@ def quality(papers, folder):
         kappa = "" if ai["kappa"] is None else f", kappa {ai['kappa']:.2f}"
         part = "" if ai["n"] == len(reference) else f" ({len(reference) - ai['n']} of the {len(reference)} test papers are not scored yet)"
         part_zh = "" if ai["n"] == len(reference) else f"（检验用的 {len(reference)} 篇里还有 {len(reference) - ai['n']} 篇没打分）"
-        out.append((f"Agreement with a second AI: {ai['agree']} of {ai['n']} decisions ({ai['share']:.0%}{kappa}){part}. Claude judged these papers by the same rules before any score existed. "
+        out.append((f"Agreement with a second AI: {ai['agree']} of {ai['n']} decisions ({ai['share']:.0%}{kappa}){part}. Claude judged these papers before any score existed, by the first version of the rules; the wording of the rules was then improved with 30 other papers. The score of one test paper had been seen by then. "
                     "Two AIs agreeing shows that the rules are applied consistently, not that the decisions are right.",
-                    f"与另一个 AI 的一致率：{ai['n']} 篇中有 {ai['agree']} 篇一致（{ai['share']:.0%}{kappa}）{part_zh}。Claude 在打分之前按同样的规则独立判断。两个 AI 一致，只说明规则执行得稳定，不等于判断正确。"))
+                    f"与另一个 AI 的一致率：{ai['n']} 篇中有 {ai['agree']} 篇一致（{ai['share']:.0%}{kappa}）{part_zh}。Claude 在打分之前按规则第 1 版独立判断；之后用另外 30 篇论文改进了规则的措辞，改之前有 1 篇检验论文的分数已被看到。两个 AI 一致，只说明规则执行得稳定，不等于判断正确。"))
     labels = {r["key"]: r["select_yes_no"].strip().lower() for r in read_csv(folder / "labels_user.csv")}
     human = agreement({k: v for k, v in labels.items() if v in ("yes", "no")}, papers)
     if human:
@@ -476,7 +477,8 @@ def about_page(papers, cfg, numbers, folder):
 <ul>
 <li>PubMed</li>
 <li>{raw("bioRxiv and medRxiv preprints, through Europe PMC", "bioRxiv 和 medRxiv 预印本，经 Europe PMC 获取")}</li>
-<li>{raw(f"New articles registered with Crossref by {journals}", f"以下期刊在 Crossref 新登记的文章：{journals}")}</li>
+<li>{raw(f"New articles registered with Crossref by {journals}. These records often have no abstract, so they are picked by words in the title; news, comments and corrections are left out.",
+         f"以下期刊在 Crossref 新登记的文章：{journals}。这些记录常常没有摘要，所以按标题里的词初选，并排除新闻、评论和更正。")}</li>
 </ul>
 <p>{t("PubMed and preprints are searched in title and abstract for a TME term together with the terms of a section:", "PubMed 和预印本按标题和摘要检索，需要同时含有 TME 词和栏目词：")}</p>
 <ul><li>TME: {terms(cfg["tme_terms"])}</li>{tracks}</ul>
@@ -552,10 +554,7 @@ def main(argv=None):
     }
     for key, p in papers.items():
         if has_page(p):
-            path = f"p/{slug(key)}.html"
-            if path in pages:
-                raise ValueError(f"two papers share the page {path}")
-            pages[path] = (f"{p['title']} | TME Paper Tracker", paper_page(key, p, papers, numbers))
+            pages[f"p/{slug(key)}.html"] = (f"{p['title']} | TME Paper Tracker", paper_page(key, p, papers, numbers))
 
     for r in reports:
         pages[f"w/{r['week'].lower()}.html"] = (f"{report_title(r)[0]} | TME Paper Tracker", report_page(r, papers))

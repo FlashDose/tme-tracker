@@ -6,7 +6,7 @@ from datetime import date
 
 from base import store
 from llm_fakes import Clock, client, reply, utc
-from test_build_site import EVIL, SiteCase, scored
+from test_build_site import EVIL, SiteCase, page_name, scored
 
 import feeds
 import llm
@@ -83,8 +83,8 @@ class ReportTest(WeeklyCase):
         self.assertEqual((len(c.transport.requests), self.report()["generated_at"][:10]), (3, "2026-12-28"))
 
     def test_stops_and_quiet_weeks(self):
-        for stop, code in (((402, b""), 3), ((400, b""), 1)):
-            self.assertEqual(self.write(week_papers(), Model(trends=[stop]))[1], code)
+        for stop, code in (((402, b""), 3), ((400, b""), 1), ((500, b""), 1)):
+            self.assertEqual(self.write(week_papers(), Model(trends=[stop] * 4))[1], code)
         c, code = self.write(week_papers(), clock=Clock(utc("2026-12-28", "07:00:00")))
         self.assertEqual((code, c.transport.requests, self.report()), (0, [], None))  # peak hours
         c, code = self.write({})
@@ -110,7 +110,7 @@ class PagesTest(WeeklyCase):
         self.build(papers, {"pubmed": {"ok": True, "last_success": "2026-12-28T11:30:00+00:00"}})
         page, text = self.page("w/2026-w52.html"), self.page("w/2026-w52.txt")
         self.assertNotIn("<script>alert", page)
-        self.assertIn('href="../p/10-1-1.html"', page)
+        self.assertIn(f'href="../p/{page_name("10.1/1")}"', page)
         self.assertIn('href="w/2026-w52.html"', self.page("weekly.html"))
         self.assertIn("• 中文句子（见论文 1、2）", text)
         self.assertIn("肿瘤微环境文献周报（2026年12月21日至12月27日）", text)
@@ -129,7 +129,7 @@ class PagesTest(WeeklyCase):
         papers["10.1/1"]["retracted"] = True  # leaves the report together with the sentence that rests on it
         self.build(papers)
         page = self.page("w/2026-w52.html")
-        self.assertNotIn("10-1-1.html", page)
+        self.assertNotIn(page_name("10.1/1"), page)
         self.assertNotIn("study macrophages", page)
         self.assertIn("reports a trial", page)
 

@@ -1,7 +1,8 @@
 # One workflow does everything, because commits made with the default token start no other workflow.
 #   push         tests, builds and publishes
 #   dispatch     fetches and scores new papers first (started every morning by the server, see deploy/)
-#   schedule     the same, as a backup: skipped when the last 12 hours already had an update
+#   schedule     the same, as a backup: skipped when the last 12 hours had an update and no
+#                paper is waiting to be scored
 # Problems are collected and reported in one GitHub issue (deploy/report.sh).
 # Repository setting needed once: Settings > Pages > Source = "GitHub Actions".
 name: site
@@ -18,7 +19,7 @@ on:
         options: [none, crossref, all]
         default: none
 permissions: {}
-concurrency: { group: site, cancel-in-progress: false }
+concurrency: { group: site, queue: max }  # one at a time; a waiting run is never replaced by a later one
 jobs:
   site:
     runs-on: ubuntu-latest
@@ -47,7 +48,7 @@ jobs:
           update=true publish=true
           if [ "$EVENT" = push ]; then
             update=false
-          elif [ "$EVENT" = schedule ] && python scripts/fetch.py --updated-within 12; then
+          elif [ "$EVENT" = schedule ] && python scripts/fetch.py --updated-within 12 && ! python scripts/score.py --waiting; then
             update=false publish=false
           fi
           echo "update=$update" >> "$GITHUB_OUTPUT"
@@ -78,7 +79,8 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL_FAST: ${{ secrets.LLM_MODEL_FAST }}
           LLM_MODEL_STRONG: ${{ secrets.LLM_MODEL_STRONG }}
-        run: python scripts/score.py
+        shell: bash  # with pipefail
+        run: python scripts/score.py 2>&1 | tee "$RUNNER_TEMP/score.log"
       - name: Weekly report (when last week has none yet)
         id: weekly
         if: steps.plan.outputs.update == 'true'
@@ -89,9 +91,12 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL_FAST: ${{ secrets.LLM_MODEL_FAST }}
           LLM_MODEL_STRONG: ${{ secrets.LLM_MODEL_STRONG }}
-        run: python scripts/weekly.py
+        shell: bash
+        run: python scripts/weekly.py 2>&1 | tee "$RUNNER_TEMP/weekly.log"
+      # Also after a failure or a cancelled run: the scores in data/ have been paid for.
       - name: Save the data
-        if: steps.plan.outputs.update == 'true'
+        id: save
+        if: always() && steps.plan.outputs.update == 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -101,9 +106,14 @@ jobs:
           for wait in 0 5 20; do
             sleep "$wait"
             git push -q origin HEAD:main && exit 0
-            git pull -q --rebase origin main
+            git pull -q --rebase origin main || git rebase --abort
           done
+          echo "The data could not be pushed. It is kept as the artifact 'data' of this run for 30 days."
           exit 1
+      - name: Keep the data when it could not be saved
+        if: always() && steps.save.outcome == 'failure'
+        uses: actions/upload-artifact@v7
+        with: { name: data, path: data, retention-days: 30 }
 
       - name: Test
         if: steps.plan.outputs.publish == 'true'
@@ -127,13 +137,15 @@ jobs:
           FETCH: ${{ steps.fetch.outcome }}
           SCORE: ${{ steps.score.outcome }}
           WEEKLY: ${{ steps.weekly.outcome }}
+          SAVE: ${{ steps.save.outcome }}
         run: |
           {
             echo 'text<<END_OF_PROBLEMS'
             python scripts/fetch.py --check | grep -v '^all sources ok$' || true
             [ "$FETCH" = success ] || echo "The step that fetches papers ended with: $FETCH"
-            [ "$SCORE" = success ] || echo "The step that scores papers ended with: $SCORE (its log says why; often the balance or the key of the model account)"
-            [ "$WEEKLY" = success ] || echo "The step that writes the weekly report ended with: $WEEKLY"
+            [ "$SCORE" = success ] || { echo "The step that scores papers ended with: $SCORE"; grep -hs '停止打分' "$RUNNER_TEMP/score.log" || true; }
+            [ "$WEEKLY" = success ] || { echo "The step that writes the weekly report ended with: $WEEKLY"; tail -n 1 "$RUNNER_TEMP/weekly.log" || true; }
+            [ "$SAVE" = success ] || echo "The new data could not be saved to the repository. Download the artifact 'data' of the run and commit it by hand."
             echo END_OF_PROBLEMS
           } >> "$GITHUB_OUTPUT"
 

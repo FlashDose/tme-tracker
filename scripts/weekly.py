@@ -169,7 +169,7 @@ def main(argv=None, client=None, log=print, today=None):
                 report = write_report(name, papers, client, log)
             except llm_module.StopRun as e:
                 log(f"{name}: not written, will be tried again: {e}")
-                return 3 if e.reason in ("auth", "balance", "config") else 0
+                return score.exit_code(e)
             except (llm_module.LLMError, BadOutput) as e:
                 log(f"{name}: not written, will be tried again: {e}")
                 return 1

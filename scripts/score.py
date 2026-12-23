@@ -6,7 +6,8 @@ Usage: python3 scripts/score.py [--limit N] [--keys a,b] [--workers 6] [--estima
 Rules and prompts come from config/scoring.md. Every finished step is saved at once,
 so an interrupted run continues where it stopped without paying twice.
 Exit code 3 means the key, the balance or the settings need attention, 4 that another
-fetch or scoring process is running; other stops (peak hours, caps) exit with 0.
+fetch or scoring process is running, 5 that a spending cap was reached or the service is
+down. Stopping for the peak hours is normal and exits with 0.
 """
 import argparse
 import json
@@ -371,6 +372,7 @@ def main(argv=None, client=None, log=print):
     ap.add_argument("--keys", help="只处理这些论文（papers.json 的键，逗号分隔）")
     ap.add_argument("--workers", type=int, default=6, help="同时处理的篇数（默认 6）")
     ap.add_argument("--estimate", action="store_true", help="只估算费用，不调用模型")
+    ap.add_argument("--waiting", action="store_true", help="只看有没有等待打分的论文：有则退出码 0，没有则 1")
     ap.add_argument("--rescore", action="store_true", help="重打分，须同时给 --keys 或 --all")
     ap.add_argument("--all", action="store_true", help="与 --rescore 一起用：全部重打")
     ap.add_argument("--ignore-peak", action="store_true",
@@ -383,6 +385,11 @@ def main(argv=None, client=None, log=print):
     if args.workers < 1 or (args.limit is not None and args.limit < 0):
         ap.error("--workers 至少为 1，--limit 不能为负")
 
+    if args.waiting:
+        papers = store.load_papers()
+        n = sum(bool(papers[k].get("has_abstract")) for k in candidates(papers))
+        log(f"等待打分：{n} 篇")
+        return 0 if n else 1
     if args.estimate:
         return run(args, client, log)
     try:
@@ -451,7 +458,13 @@ def run(args, client, log):
     log("各状态：" + "，".join(f"{k} {v}" for k, v in sorted(counts.items())))
     log(f"本次费用 {client.spent_now:.4f} 美元，累计 {client.total_cost():.4f} 美元"
         + (f"，平均每篇 {client.spent_now / len(finished):.4f} 美元" if finished else ""))
-    return 3 if stop and stop.reason in ("auth", "balance", "config") else 0
+    return exit_code(stop)
+
+
+def exit_code(stop):
+    if not stop or stop.reason == "peak":
+        return 0
+    return 3 if stop.reason in ("auth", "balance", "config") else 5
 
 
 if __name__ == "__main__":

@@ -331,7 +331,7 @@ class StopTest(ScoreCase):
             self.add()
             store.save_json(llm.usage_path(), {"records": [{"date": "2026-12-01", "phase": phase, "cost": cost}]})
             c, code = self.run_score(prices=prices(phase=phase))
-            self.assertEqual((code, c.transport.requests, self.paper()["status"]), (0, [], "pending"))
+            self.assertEqual((code, c.transport.requests, self.paper()["status"]), (5, [], "pending"))
             self.assertIn("budget", "\n".join(self.lines))
 
     def test_timeout_leaves_paper_pending(self):
@@ -340,6 +340,23 @@ class StopTest(ScoreCase):
         self.assertEqual(self.paper()["status"], "pending")
         self.assertNotIn("error", self.paper())
 
+
+    def test_service_that_is_down_is_reported(self):
+        for i in range(llm.MAX_FAILED_IN_A_ROW + 1):
+            self.add(f"10.1/{i}")
+        c = client(lambda r: (500, b""))
+        self.assertEqual(score.main(["--workers", "1"], client=c, log=lambda x: None), 5)
+
+    def test_waiting_ignores_papers_that_will_not_be_scored(self):
+        def waiting():
+            return score.main(["--waiting"], log=lambda x: None)
+        self.add("10.1/a", retracted=True, has_abstract=True)
+        self.add("10.1/b", types=["Comment"], has_abstract=True)
+        self.add("10.1/c", has_abstract=False)
+        self.add("10.1/d", status="scored", has_abstract=True)
+        self.assertEqual(waiting(), 1)
+        self.add("10.1/e", has_abstract=True)
+        self.assertEqual(waiting(), 0)
 
     def test_second_process_does_not_start(self):
         self.add()

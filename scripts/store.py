@@ -254,8 +254,8 @@ def is_duplicate(p, papers):
 
 
 def is_featured(p, papers):
-    """Selected by scoring, not retracted and not a duplicate preprint."""
-    return p.get("selected") is True and not p.get("retracted") and not is_duplicate(p, papers)
+    """Completely scored and selected, not retracted and not a duplicate preprint."""
+    return p.get("status") == "scored" and p.get("selected") is True and not p.get("retracted") and not is_duplicate(p, papers)
 
 
 def _plain(text):

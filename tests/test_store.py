@@ -222,6 +222,9 @@ class LinkTest(OfflineTestCase):
         store.link_preprints(papers)
         for p in papers.values():
             p["selected"] = True
+        self.assertFalse(store.is_featured(papers["10.1/pub"], papers))  # scoring stopped half-way
+        for p in papers.values():
+            p["status"] = "scored"
         self.assertFalse(store.is_featured(papers["10.1/pre"], papers))
         self.assertTrue(store.is_featured(papers["10.1/pub"], papers))
         papers["10.1/pub"]["retracted"] = True

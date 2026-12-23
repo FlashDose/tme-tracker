@@ -35,6 +35,10 @@ def scored(total=5, selected=True, **kw):
     return paper(**{**out, **kw})
 
 
+def page_name(key):
+    return build_site.slug(key) + ".html"
+
+
 class Links(HTMLParser):
     def __init__(self, html):
         super().__init__()
@@ -99,7 +103,9 @@ class PageTest(SiteCase):
 
     def test_all_links_inside_the_site_work(self):
         self.build({"10.1/a": scored(), "10.1/p": scored(doi="10.1/p", source="preprint", preprint_of="10.1/a"),
-                    "10.1/r": paper(doi="10.1/r", status="unscored", kind="review")})
+                    "10.1/r": paper(doi="10.1/r", status="unscored", kind="review"),
+                    "10.1/half": scored(title="Half done", doi="10.1/half", status="pending")})
+        self.assertNotIn("Half done", self.page("index.html") + self.page("feed.xml"))  # stopped before its summary
         for file in self.out.rglob("*.html"):
             page = Links(file.read_text("utf-8"))
             for link in page.found:
@@ -111,7 +117,7 @@ class PageTest(SiteCase):
     def test_pages_of_removed_papers_disappear(self):
         self.build({"10.1/a": scored()})
         self.build({"10.1/b": scored(doi="10.1/b")})
-        self.assertEqual([f.name for f in (self.out / "p").iterdir()], ["10-1-b.html"])
+        self.assertEqual([f.name for f in (self.out / "p").iterdir()], [page_name("10.1/b")])
 
 
 class ListTest(SiteCase):
@@ -126,7 +132,7 @@ class ListTest(SiteCase):
         self.assertEqual({t: r["k"] for t, r in rows.items()},
                          {**{k: k for k in ("selected", "not_selected", "irrelevant", "review", "other", "waiting")}, "error": "waiting"})
         self.assertEqual((rows["irrelevant"]["r"], rows["irrelevant"]["s"], rows["waiting"]["s"]), ("a liver paper", [], ["omics"]))
-        self.assertEqual((rows["not_selected"]["n"], rows["not_selected"]["u"]), (3, "p/b.html"))
+        self.assertEqual((rows["not_selected"]["n"], rows["not_selected"]["u"]), (3, "p/" + page_name("b")))
         self.assertIn("review", self.page("reviews.html"))
         self.assertNotIn("waiting", self.page("reviews.html"))
 
@@ -135,20 +141,20 @@ class ListTest(SiteCase):
                            "10.1101/p": scored(title="Preprint twin", doi="10.1101/p", source="preprint", preprint_of="10.1/a")})
         self.assertNotIn("Preprint twin", home)
         self.assertEqual(set(self.rows()), {"Published"})
-        twin = self.page("p/10-1101-p.html")
-        self.assertIn('href="10-1-a.html"', twin)
+        twin = self.page("p/" + page_name("10.1101/p"))
+        self.assertIn(f'href="{page_name("10.1/a")}"', twin)
         self.assertIn("not peer reviewed", twin)
 
     def test_retracted_papers_are_marked(self):
         self.build({"10.1/a": scored(title="Bad", retracted=True)})
         self.assertIn("retracted", self.rows()["Bad"]["f"])
-        self.assertIn("has been retracted", self.page("p/10-1-a.html"))
+        self.assertIn("has been retracted", self.page("p/" + page_name("10.1/a")))
 
 
 class DetailTest(SiteCase):
     def test_reasons_in_both_languages_and_scores(self):
         self.build({"10.1/a": scored(pmcid="PMC7")})
-        html = self.page("p/10-1-a.html")
+        html = self.page("p/" + page_name("10.1/a"))
         for expected in ("because of clinical", "中文理由", "Why it was selected", "<strong>5 / 8</strong>", "0.5 / 2",
                          "https://doi.org/10.1/a", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7/", "from the abstract only"):
             self.assertIn(expected, html)
@@ -158,9 +164,9 @@ class DetailTest(SiteCase):
         low, preprint = scored(3, False), scored(5, False, doi="10.1101/p", source="preprint")
         low["scores"]["runs"][0]["signature_only"] = True
         self.build({"10.1/a": low, "10.1101/p": preprint})
-        self.assertIn("below 4", self.page("p/10-1-a.html"))
-        self.assertIn("2 points were taken off", self.page("p/10-1-a.html"))
-        self.assertIn("a preprint also needs", self.page("p/10-1101-p.html"))
+        self.assertIn("below 4", self.page("p/" + page_name("10.1/a")))
+        self.assertIn("2 points were taken off", self.page("p/" + page_name("10.1/a")))
+        self.assertIn("a preprint also needs", self.page("p/" + page_name("10.1101/p")))
 
 
 class StatusTest(SiteCase):
@@ -192,9 +198,9 @@ class StatusTest(SiteCase):
         self.assertIn("27 of 30 benchmark papers (90%)", text)
         self.assertIn("human reader: 1 of 1", text)
 
-    def test_two_papers_cannot_share_a_page(self):
-        with self.assertRaisesRegex(ValueError, "share the page"):
-            self.build({"10.1/a-b": scored(), "10.1/a.b": scored()})
+    def test_similar_dois_get_their_own_pages(self):
+        self.build({"10.1/a-b": scored(), "10.1/a.b": scored()})
+        self.assertEqual(len(list((self.out / "p").iterdir())), 2)
 
 
 if __name__ == "__main__":
