@@ -1167,7 +1167,7 @@
   "journal": "J Cancer Res Clin Oncol",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13893870",
   "pmid": "43222085",
   "relevance": {
    "confidence": "high",
@@ -1448,7 +1448,7 @@
    "clinical"
   ],
   "model": "deepseek-v4-pro",
-  "pmcid": "",
+  "pmcid": "PMC13893880",
   "pmid": "43224141",
   "reasons_zh": {
    "clinical": "临床GBC样本验证了PLA2G2A与CD44/CD133及免疫浸润的相关性，与患者中的生物标志物验证一致，但未说明生存或试验结局。",
@@ -2976,7 +2976,7 @@
   "first_seen": "2026-12-22",
   "has_abstract": true,
   "journal": "Oncogenesis",
-  "pmcid": "",
+  "pmcid": "PMC13893983",
   "pmid": "43223891",
   "source": "pubmed",
   "status": "pending",
@@ -3022,7 +3022,7 @@
   "journal": "Signal Transduct Target Ther",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13893675",
   "pmid": "43223885",
   "relevance": {
    "confidence": "medium",
@@ -3260,6 +3260,50 @@
    "Published Erratum"
   ]
  },
+ "10.1038/s41586-026-11413-7": {
+  "authors": [
+   "Namen",
+   "Pandey",
+   "Panni",
+   "Willoughby",
+   "Cancado de Faria",
+   "Kwon",
+   "Naismith",
+   "Longtine",
+   "Lu",
+   "Sharma",
+   "Vinukonda",
+   "Bognar",
+   "Kim",
+   "Singhal",
+   "Yan",
+   "Griffith",
+   "Griffith",
+   "Bhakta",
+   "Choi",
+   "Johnson",
+   "DeNardo",
+   "Schreiber",
+   "Lichti",
+   "DeSelm"
+  ],
+  "doi": "10.1038/s41586-026-11413-7",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-23",
+  "has_abstract": true,
+  "journal": "Nature",
+  "pmcid": "",
+  "pmid": "43199583",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "CAR-DC1s drive polyclonal neoantigen-specific immunity.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1038/s41590-026-02714-0": {
   "authors": [
    "Gai",
@@ -3279,15 +3323,19 @@
   "doi": "10.1038/s41590-026-02714-0",
   "entered": "2026-12-22",
   "first_seen": "2026-12-23",
-  "has_abstract": false,
-  "journal": "Nature Immunology",
+  "has_abstract": true,
+  "journal": "Nat Immunol",
   "pmcid": "",
-  "pmid": "",
-  "source": "crossref",
+  "pmid": "43228854",
+  "source": "pubmed",
   "status": "pending",
-  "title": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
-  "tracks": [],
-  "types": []
+  "title": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
  },
  "10.1038/s41698-026-01687-5": {
   "authors": [
@@ -3321,6 +3369,41 @@
   "title": "A novel bispecific antibody targeting Frizzled7/PD-L1 overcomes NSCLC resistance to atezolizumab by reprogramming tumor microenvironment.",
   "tracks": [
    "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1038/s41698-026-01699-1": {
+  "authors": [
+   "Zhang",
+   "Cai",
+   "Hou",
+   "Guo",
+   "Zhang",
+   "Zhao",
+   "Guo",
+   "Huang",
+   "Wang",
+   "Zhang",
+   "Yu",
+   "Wu",
+   "Zhang",
+   "Tam",
+   "Zhang"
+  ],
+  "doi": "10.1038/s41698-026-01699-1",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "has_abstract": true,
+  "journal": "NPJ Precis Oncol",
+  "pmcid": "",
+  "pmid": "43228855",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "System biology analysis reveals circadian rhythm disorder associated with development and progression in colorectal cancer.",
+  "tracks": [
+   "omics"
   ],
   "types": [
    "Journal Article"
@@ -3462,7 +3545,7 @@
   "first_seen": "2026-12-23",
   "has_abstract": true,
   "journal": "Nat Cancer",
-  "pmcid": "",
+  "pmcid": "PMC13893590",
   "pmid": "43199678",
   "source": "pubmed",
   "status": "pending",
@@ -4326,7 +4409,7 @@
   "first_seen": "2026-12-23",
   "has_abstract": true,
   "journal": "J Immunother Cancer",
-  "pmcid": "",
+  "pmcid": "PMC13895374",
   "pmid": "43228454",
   "source": "pubmed",
   "status": "pending",
@@ -4865,7 +4948,7 @@
    "clinical"
   ],
   "model": "deepseek-v4-pro",
-  "pmcid": "",
+  "pmcid": "PMC13895372",
   "pmid": "43228451",
   "reasons_zh": {
    "clinical": "在12例接受瘤周durvalumab的患者中开展的I期试验，基于该研究自身的患者队列评估安全性、毒性和免疫终点。",
@@ -5269,10 +5352,11 @@
   "first_seen": "2026-12-23",
   "has_abstract": true,
   "journal": "Cancer Discov",
+  "kind": "other",
   "pmcid": "",
   "pmid": "43197707",
   "source": "pubmed",
-  "status": "pending",
+  "status": "unscored",
   "title": "First Multi-Cancer Screening Test Gets FDA Nod.",
   "tracks": [],
   "types": [
@@ -5286,10 +5370,11 @@
   "first_seen": "2026-12-23",
   "has_abstract": true,
   "journal": "Cancer Discov",
+  "kind": "other",
   "pmcid": "",
   "pmid": "43208868",
   "source": "pubmed",
-  "status": "pending",
+  "status": "unscored",
   "title": "Safety, Not Efficacy, Distinguishes the Newest BCMA-Targeted CAR T.",
   "tracks": [],
   "types": [
@@ -5303,10 +5388,11 @@
   "first_seen": "2026-12-23",
   "has_abstract": false,
   "journal": "Cancer Discov",
+  "kind": "other",
   "pmcid": "",
   "pmid": "43220000",
   "source": "pubmed",
-  "status": "pending",
+  "status": "unscored",
   "title": "PAR4 Inhibition Enhances Antitumor Immunity in a Sex-Dependent Manner.",
   "tracks": [],
   "types": [
@@ -5320,10 +5406,11 @@
   "first_seen": "2026-12-23",
   "has_abstract": false,
   "journal": "Cancer Discov",
+  "kind": "other",
   "pmcid": "",
   "pmid": "43226114",
   "source": "pubmed",
-  "status": "pending",
+  "status": "unscored",
   "title": "Liver Metastases Reawaken Hepatic Hematopoiesis to Promote Immunosuppression.",
   "tracks": [],
   "types": [
@@ -5946,7 +6033,7 @@
   "first_seen": "2026-12-22",
   "has_abstract": true,
   "journal": "J Biomed Sci",
-  "pmcid": "",
+  "pmcid": "PMC13894924",
   "pmid": "43224376",
   "source": "pubmed",
   "status": "pending",
@@ -6098,7 +6185,7 @@
   "kind": "original",
   "labels": [],
   "model": "deepseek-v4-pro",
-  "pmcid": "",
+  "pmcid": "PMC13894752",
   "pmid": "43224461",
   "relevance": {
    "confidence": "medium",
@@ -6328,7 +6415,7 @@
   "journal": "Cancer Cell Int",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13894446",
   "pmid": "43224436",
   "relevance": {
    "confidence": "high",
@@ -6347,6 +6434,35 @@
   ],
   "types": [
    "Journal Article"
+  ]
+ },
+ "10.1186/s12943-026-02805-4": {
+  "authors": [
+   "Li",
+   "Chen",
+   "Shen",
+   "Lou",
+   "Zhang",
+   "Qin",
+   "Pan",
+   "Wang"
+  ],
+  "doi": "10.1186/s12943-026-02805-4",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "has_abstract": true,
+  "journal": "Mol Cancer",
+  "pmcid": "",
+  "pmid": "43229229",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Heterogeneity of cancer-associated fibroblasts in tumor metastasis: mechanisms and precision therapeutic strategies.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
   ]
  },
  "10.1186/s12951-026-05012-x": {
@@ -6962,6 +7078,40 @@
   "types": [
    "Journal Article",
    "Review"
+  ]
+ },
+ "10.1186/s40478-026-02431-7": {
+  "authors": [
+   "Liu",
+   "Ma",
+   "Li",
+   "Yao",
+   "Chen",
+   "Tang",
+   "Li",
+   "Shi",
+   "Zhang",
+   "Luo",
+   "Chen",
+   "Tao",
+   "Liu",
+   "Zhang"
+  ],
+  "doi": "10.1186/s40478-026-02431-7",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "has_abstract": true,
+  "journal": "Acta Neuropathol Commun",
+  "pmcid": "PMC13894589",
+  "pmid": "43229349",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Single-cell transcriptomic analysis of the tumor microenvironment and inferred cell-cell communication in NF2-related schwannomatosis and sporadic vestibular schwannomas.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.1186/s40643-026-01180-8": {
@@ -8398,6 +8548,29 @@
   "types": [
    "Journal Article",
    "Review"
+  ]
+ },
+ "10.3892/ol.2026.15986": {
+  "authors": [
+   "Xiang",
+   "Zeng",
+   "Zhang"
+  ],
+  "doi": "10.3892/ol.2026.15986",
+  "entered": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "has_abstract": true,
+  "journal": "Oncol Lett",
+  "pmcid": "PMC13894320",
+  "pmid": "43230040",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Insights from single cell RNA-sequencing and bulk RNA-sequencing data: COX8A and PLCB3 as potential biomarkers among gastric cancer metabolism-related genes.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.3892/or.2026.9244": {
