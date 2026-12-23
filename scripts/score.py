@@ -105,7 +105,7 @@ def check_relevance(data, tracks):
             "sections must list known sections")
     require(bool(sections) == data["relevant"], "sections must be empty exactly when not relevant")
     require(data.get("kind") in ("original", "review", "other"), "unknown kind")
-    require(data.get("confidence") in ("high", "low"), "confidence must be high or low")
+    require(data.get("confidence") in ("high", "medium", "low"), "confidence must be high, medium or low")
     require(is_text(data.get("reason"), MAX_REASON), "reason missing or too long")
     out = {k: data[k] for k in ("relevant", "kind", "confidence", "reason")}
     out["sections"] = sorted(set(sections))

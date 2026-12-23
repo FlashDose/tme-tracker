@@ -11,7 +11,7 @@
 
 ```json
 {
-  "rules_version": "1",
+  "rules_version": "2",
   "select_threshold": 4,
   "third_run_gap": 3,
   "signature_penalty": 2,
@@ -40,10 +40,10 @@ Rules that always apply:
 Decide whether this paper really studies the tumor microenvironment, which section it belongs to, and what kind of article it is.
 
 "relevant" is true only when both hold:
-1. The TME is an object of study: the paper examines immune, stromal, vascular or other non-malignant cells in tumors, their interaction with cancer cells, or the spatial or immune composition of tumors. A paper that only mentions the TME as background, motivation or a closing remark is not relevant. A paper whose only link to the TME is a computed immune-infiltration score added to an analysis of a cancer-cell gene is not relevant.
+1. The TME is an object of study: the paper examines immune, stromal, vascular or other non-malignant cells in tumors, their interaction with cancer cells, or the spatial or immune composition of tumors. A paper that only mentions the TME as background, motivation or a closing remark is not relevant. A paper about a gene, program or state of the cancer cells themselves is not relevant when its only link to the TME is a computed immune-infiltration score, an inferred cell-cell communication analysis, or a correlation with immune markers.
 2. It fits at least one section:
-   - "resistance": it studies how the TME shapes response or resistance to immunotherapy (checkpoint inhibitors, cell therapy, vaccines, cytokines, bispecific antibodies and similar), including mechanisms, response biomarkers, and ways to overcome resistance. A treatment paper that only shows an added effect with a checkpoint inhibitor, without studying why tumors respond or resist, does not fit.
-   - "omics": it uses single-cell or spatial profiling (for example scRNA-seq, snRNA-seq, scATAC-seq, CITE-seq, spatial transcriptomics, spatial proteomics, highly multiplexed imaging) as a main approach to study the TME. Re-analysis of public single-cell or spatial data counts.
+   - "resistance": it studies how the TME shapes response or resistance to immunotherapy (checkpoint inhibitors, cell therapy, vaccines, cytokines, bispecific antibodies and similar), including mechanisms, response biomarkers, and ways to overcome resistance. Resistance to radiotherapy, chemotherapy or targeted drugs does not fit unless immunotherapy is studied as well. A treatment paper (for example a nanoparticle, a natural compound or a drug combination) that only shows an added effect, without studying why tumors respond to or resist immunotherapy, does not fit.
+   - "omics": it uses single-cell or spatial profiling (for example scRNA-seq, snRNA-seq, scATAC-seq, CITE-seq, spatial transcriptomics, spatial proteomics, highly multiplexed imaging) as a main approach to study the TME. Re-analysis of public single-cell or spatial data counts. It does not fit when such data serve only a side step, such as locating drug targets or one gene of interest in cell types.
 A paper may fit both sections.
 
 "kind" is one of:
@@ -53,9 +53,11 @@ A paper may fit both sections.
 
 If only a title is available, judge from the title and set "confidence" to "low".
 
+When the paper is a borderline case, "relevant" is false.
+
 Return exactly this JSON object:
 {"relevant": true, "sections": ["resistance"], "kind": "original", "confidence": "high", "reason": "one sentence, at most 30 words"}
-"sections" is an empty list when "relevant" is false. "confidence" is "high" or "low".
+"sections" is an empty list when "relevant" is false. "confidence" is "high", "medium" or "low".
 
 ## Prompt: score
 
@@ -64,7 +66,7 @@ Score this original research paper on four criteria. Each score is 0, 1 or 2. Fo
 1. "human_functional": human samples plus functional validation.
    - Human samples means primary human tumor tissue, blood or other patient-derived material (including patient-derived organoids and explants), newly collected or re-analysed from public patient datasets. Established cell lines and mouse models are not human samples.
    - Functional validation means an experiment that perturbs a proposed factor and measures the effect: knockout, knockdown, overexpression, blockade, cell depletion, drug treatment, co-culture. Correlation, computational inference, docking, staining and expression measurement alone are not functional validation.
-   - 0 = neither. 1 = only one of the two, or both but for unrelated questions. 2 = both, supporting the same main claim.
+   - 0 = neither. 1 = only one of the two, or both but for different claims (for example patient data about stromal or immune cells, while the experiments only test the growth or migration of cancer cell lines). 2 = both, supporting the same main claim.
 2. "new_finding": a new cell state, mechanism or resistance model.
    - 0 = repeats what is already known, or only reports associations or a prognostic signature without a specific biological finding. 1 = extends known findings (a known pathway or cell type in another cancer, another regulator of a known axis, a new formulation or drug combination acting through known mechanisms). 2 = a clearly new cell state, mechanism or resistance model that is itself directly supported by the paper's data.
    - Use the paper's own account of prior work to judge what is known. Wording such as "novel" or "first" is not evidence.

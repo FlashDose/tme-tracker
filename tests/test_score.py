@@ -98,7 +98,7 @@ class FlowTest(ScoreCase):
         self.assertEqual((p["summary_en"], p["summary_zh"], p["title_zh"]), (SUMMARY, "中文", "中文"))
         self.assertEqual(set(p["reasons_zh"]), set(score.CRITERIA))
         self.assertEqual((p["rules_version"], p["model"], p["scored_at"]),
-                         ("1", "deepseek-v4-pro", "2026-12-23T12:00:00Z"))
+                         (score.load_rules()[0]["rules_version"], "deepseek-v4-pro", "2026-12-23T12:00:00Z"))
         self.assertNotIn(ABSTRACT, store.PAPERS.read_text("utf-8"))
         again, _ = self.run_score()
         self.assertEqual(again.transport.requests, [])
