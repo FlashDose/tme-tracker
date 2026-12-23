@@ -54,6 +54,15 @@ class RunTest(OfflineTestCase):
     def states(self):
         return store.load_json(fetch.sources_path(), {})
 
+    def test_updated_within(self):
+        self.assertEqual(self.run_fetch("--updated-within", "12")[0], 1)  # never
+        self.run_fetch("--fail", "crossref")
+        self.now += timedelta(hours=11.9)
+        self.assertEqual(self.run_fetch("--updated-within", "12")[0], 0)
+        self.run_fetch("--fail", "pubmed,preprint,crossref")  # a failed run is no update
+        self.now += timedelta(hours=0.2)
+        self.assertEqual(self.run_fetch("--updated-within", "12")[0], 1)
+
     def test_all_ok_and_second_run_adds_nothing(self):
         self.assertEqual(self.run_fetch()[0], 0)
         first = self.states()

@@ -1,7 +1,8 @@
 """Fetch all sources into data/papers.json and record their health in data/sources.json.
 
 Usage: python scripts/fetch.py [--days N] [--only pubmed,preprint,crossref] [--fail SOURCE]
-       python scripts/fetch.py --check   # exit 1 if a source is in trouble
+       python scripts/fetch.py --check              # exit 1 if a source is in trouble
+       python scripts/fetch.py --updated-within 12  # exit 0 if that many hours had an update
 
 Every source runs on its own copy of the data, so a failed one changes nothing and does
 not stop the others. Without --days, a source looks back "days since its last success + 3"
@@ -76,6 +77,14 @@ def check():
     return 1 if bad else 0
 
 
+def updated_within(hours):
+    """0 (true for a shell) when some source was fetched successfully in the last `hours`."""
+    last = max((s.get("last_success") or "" for s in store.load_json(sources_path(), {}).values()), default="")
+    recent = bool(last) and utc_now() - datetime.fromisoformat(last) < timedelta(hours=hours)
+    print(f"last update: {last or 'never'}")
+    return 0 if recent else 1
+
+
 def parse_args(argv):
     def names(value):
         chosen = [x.strip() for x in value.split(",") if x.strip()]
@@ -89,6 +98,7 @@ def parse_args(argv):
     ap.add_argument("--only", type=names, default=list(SOURCES), help="comma-separated sources")
     ap.add_argument("--fail", type=names, default=[], help="make these sources fail (for testing)")
     ap.add_argument("--check", action="store_true", help="only report the state of the sources")
+    ap.add_argument("--updated-within", type=float, metavar="HOURS", help="only tell whether there was a recent update")
     return ap.parse_args(argv)
 
 
@@ -96,6 +106,8 @@ def main(argv=None):
     args = parse_args(argv)
     if args.check:
         return check()
+    if args.updated_within is not None:
+        return updated_within(args.updated_within)
     try:
         with store.exclusive():
             return run(args)

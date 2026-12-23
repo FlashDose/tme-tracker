@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# Start the "site" workflow of FlashDose/tme-tracker. Installed by deploy/install_timer.sh and
+# run by tme-trigger.service, which hands over the token in $CREDENTIALS_DIRECTORY/token.
+# The token goes to curl through standard input, so it is never part of a command line.
+set -euo pipefail
+URL=${TME_URL:-https://api.github.com/repos/FlashDose/tme-tracker/actions/workflows/site.yml/dispatches}
+WAITS=${TME_WAITS:-30 60 120 300 0}  # seconds after each failed attempt
+token=$(<"$CREDENTIALS_DIRECTORY/token")
+
+for wait in $WAITS; do
+  status=$(printf 'header = "Authorization: Bearer %s"\n' "$token" |
+    curl --config - --silent --output /dev/null --write-out '%{http_code}' --max-time 30 \
+      --request POST --header 'Accept: application/vnd.github+json' \
+      --header 'X-GitHub-Api-Version: 2022-11-28' --data '{"ref":"main"}' "$URL") || true
+  case "$status" in
+    2??) echo "workflow started (HTTP $status)"; exit 0 ;;
+    401 | 403 | 404 | 422) echo "GitHub refused the request (HTTP $status): check the token and its permission (Actions: read and write)"; exit 1 ;;
+  esac
+  echo "attempt failed (HTTP $status), waiting $wait s"
+  sleep "$wait"
+done
+echo "giving up; the backup schedule on GitHub will run later today"
+exit 1

@@ -1,30 +1,145 @@
-# Builds the page from data/papers.json and publishes it to GitHub Pages.
+# One workflow does everything, because commits made with the default token start no other workflow.
+#   push         tests, builds and publishes
+#   dispatch     fetches and scores new papers first (started every morning by the server, see deploy/)
+#   schedule     the same, as a backup: skipped when the last 12 hours already had an update
+# Problems are collected and reported in one GitHub issue (deploy/report.sh).
 # Repository setting needed once: Settings > Pages > Source = "GitHub Actions".
 name: site
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 12 * * *'
   workflow_dispatch:
-permissions:
-  contents: read
-  pages: write
-  id-token: write
+    inputs:
+      fail:
+        description: Pretend that a source is down (to test the error report)
+        type: choice
+        options: [none, crossref, all]
+        default: none
+permissions: {}
 concurrency: { group: site, cancel-in-progress: false }
 jobs:
-  publish:
+  site:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 90
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      update: ${{ steps.plan.outputs.update }}
+      problems: ${{ steps.problems.outputs.text }}
     steps:
       - uses: actions/checkout@v7
+        with: { ref: main }  # not the commit of the event: this run may have waited for another one
       - uses: actions/setup-python@v7
         with: { python-version: '3.13' }
-      - run: python -m unittest discover -s tests -v
-      - run: python scripts/build_site.py
+
+      - name: Decide what to do
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          update=true publish=true
+          if [ "$EVENT" = push ]; then
+            update=false
+          elif [ "$EVENT" = schedule ] && python scripts/fetch.py --updated-within 12; then
+            update=false publish=false
+          fi
+          echo "update=$update" >> "$GITHUB_OUTPUT"
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+          echo "update=$update publish=$publish"
+
+      # A failure here must not lose the work of the other steps: it is reported at the end.
+      - name: Fetch new papers
+        id: fetch
+        if: steps.plan.outputs.update == 'true'
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          FAIL: ${{ inputs.fail }}
+        run: |
+          case "$FAIL" in
+            crossref) python scripts/fetch.py --fail crossref ;;
+            all) python scripts/fetch.py --fail pubmed,preprint,crossref ;;
+            *) python scripts/fetch.py ;;
+          esac
+      - name: Score new papers
+        id: score
+        if: steps.plan.outputs.update == 'true'
+        continue-on-error: true
+        timeout-minutes: 45
+        env:
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL_FAST: ${{ secrets.LLM_MODEL_FAST }}
+          LLM_MODEL_STRONG: ${{ secrets.LLM_MODEL_STRONG }}
+        run: python scripts/score.py
+      - name: Save the data
+        if: steps.plan.outputs.update == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data
+          git diff --cached --quiet && { echo 'nothing new'; exit 0; }
+          git commit -q -m "Update data $(date -u +%F)"
+          for wait in 0 5 20; do
+            sleep "$wait"
+            git push -q origin HEAD:main && exit 0
+            git pull -q --rebase origin main
+          done
+          exit 1
+
+      - name: Test
+        if: steps.plan.outputs.publish == 'true'
+        run: python -m unittest discover -s tests
+      - name: Build
+        if: steps.plan.outputs.publish == 'true'
+        run: python scripts/build_site.py
       - uses: actions/configure-pages@v6
+        if: steps.plan.outputs.publish == 'true'
       - uses: actions/upload-pages-artifact@v5
+        if: steps.plan.outputs.publish == 'true'
         with: { path: docs }
       - id: deploy
+        if: steps.plan.outputs.publish == 'true'
         uses: actions/deploy-pages@v5
+
+      - name: Collect problems
+        id: problems
+        if: always() && steps.plan.outputs.update == 'true'
+        env:
+          FETCH: ${{ steps.fetch.outcome }}
+          SCORE: ${{ steps.score.outcome }}
+        run: |
+          {
+            echo 'text<<END_OF_PROBLEMS'
+            python scripts/fetch.py --check | grep -v '^all sources ok$' || true
+            [ "$FETCH" = success ] || echo "The step that fetches papers ended with: $FETCH"
+            [ "$SCORE" = success ] || echo "The step that scores papers ended with: $SCORE (its log says why; often the balance or the key of the model account)"
+            echo END_OF_PROBLEMS
+          } >> "$GITHUB_OUTPUT"
+
+  report:
+    needs: site
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - run: bash deploy/report.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RESULT: ${{ needs.site.result }}
+          UPDATE: ${{ needs.site.outputs.update }}
+          PROBLEMS: ${{ needs.site.outputs.problems }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
