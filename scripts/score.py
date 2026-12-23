@@ -31,7 +31,6 @@ NUMBERS = ("rules_version", "select_threshold", "third_run_gap", "signature_pena
 TRANSLATED = ("title", "summary") + CRITERIA
 SKIP_TYPES = {"Published Erratum", "Retraction Notice", "Retraction of Publication", "Comment"}
 REVIEW_TYPES = {"Review", "Systematic Review", "Meta-Analysis"}
-NEWS_TYPES = {"News", "Editorial"}  # listed as "other" without asking a model
 MAX_ATTEMPTS = 5
 MAX_REASON = 400
 MAX_TOKENS = {"relevance": 2000, "score": 16000, "summary": 2000, "translate": 2500}
@@ -388,7 +387,7 @@ def settle_news(papers):
     """News and editorials need no model; they have no abstract to read anyway."""
     changed = False
     for paper in papers.values():
-        if NEWS_TYPES & set(paper.get("types") or []) and paper.get("status") in ("pending", "error"):
+        if store.is_news(paper) and paper.get("status") in ("pending", "error"):
             paper.update(kind="other", status="unscored")
             paper.pop("error", None)
             changed = True

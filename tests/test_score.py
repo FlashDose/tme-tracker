@@ -109,13 +109,14 @@ class FlowTest(ScoreCase):
         self.add("10.1/c", types=["Comment"], pmid="3")
         self.add("10.1/d", types=["News"], pmid="4", abstract="")
         self.add("10.1/e", types=["Editorial", "Journal Article"], pmid="5")
+        self.add("10.1158/2159-8290.cd-rw2026-112", pmid="6")
         no = dict(RELEVANT, relevant=False, sections=[])
         c, _ = self.run_score(Model(relevance=[no, RELEVANT]))
         self.assertEqual(self.steps(c), ["relevance", "relevance"])
         self.assertEqual(self.paper("10.1/a")["status"], "irrelevant")
         self.assertEqual((self.paper("10.1/b")["status"], self.paper("10.1/b")["kind"]), ("unscored", "review"))
         self.assertEqual(self.paper("10.1/c")["status"], "pending")
-        for key in ("10.1/d", "10.1/e"):  # settled without a call
+        for key in ("10.1/d", "10.1/e", "10.1158/2159-8290.cd-rw2026-112"):  # settled without a call
             self.assertEqual((self.paper(key)["status"], self.paper(key)["kind"]), ("unscored", "other"))
 
     def test_retracted_papers_and_preprints_with_a_published_version_cost_nothing(self):

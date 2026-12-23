@@ -40,6 +40,9 @@ DEFAULTS = {"pmid": "", "doi": "", "pmcid": "", "title": "", "journal": "", "aut
             "types": [], "entered": "", "tracks": [], "has_abstract": False}
 TRUE_WINS = ("has_abstract", "retracted")  # once true, a later record cannot undo it
 UNSCORED_AFTER_DAYS = 14
+# News, comment and "research watch" pieces that carry an ordinary article type.
+NEWS_DOI = re.compile(r"10\.1038/d41586-|10\.1158/2159-8290\.cd-(?:n[a-z]|rw|iti)\d", re.I)
+NEWS_TYPES = frozenset({"News", "Editorial"})
 PREPRINT_SERVERS = ("biorxiv", "medrxiv")
 # "RETRACTED"/"WITHDRAWN" in capitals, or followed by a colon or closing bracket.
 RETRACTED_TITLE = re.compile(r"^\s*\[?(?:(?:RETRACTED|WITHDRAWN)\b|(?i:retracted|withdrawn)(?i:\s+article)?\s*[:\]])")
@@ -238,6 +241,11 @@ def _with_defaults(paper):
 def is_preprint(p):
     return (p.get("source") == "preprint" or "Preprint" in (p.get("types") or [])
             or (p.get("journal") or "").lower() in PREPRINT_SERVERS)
+
+
+def is_news(p):
+    """News and editorials: kept in the list, never scored."""
+    return bool(NEWS_TYPES & set(p.get("types") or []) or NEWS_DOI.match(p.get("doi") or ""))
 
 
 def is_duplicate(p, papers):

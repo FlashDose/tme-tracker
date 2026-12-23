@@ -13,7 +13,6 @@ from fetch_preprints import clean, get_json
 API = "https://api.crossref.org/journals/{}/works"
 ROWS = 200
 FIELDS = "DOI,title,author,abstract,created,relation,update-to"
-NEWS_DOI = "10.1038/d41586-"  # Nature news, comment and careers pieces
 NOTICE_TITLE = re.compile(
     r"^\W*(?:(?:author|publisher)(?:'s)? correction|correction(?: to| for)?\s*(?::|$)|correction (?:to|for)\b|"
     r"corrigendum|erratum|addendum|retraction(?: note| notice)?\s*(?::|$)|retraction (?:note|notice)|"
@@ -87,7 +86,7 @@ def fetch(cfg, start, end, papers, abstracts):
             doi, title = paper["doi"], paper["title"]
             is_notice, targets = notice(item, doi)
             retracted += targets
-            if (not doi or not title or doi.startswith(NEWS_DOI) or is_notice or NOTICE_TITLE.match(title)
+            if (not doi or not title or store.is_news(paper) or is_notice or NOTICE_TITLE.match(title)
                     or not fetch_pubmed.matches(cfg["crossref_title_terms"], title)):
                 continue
             paper["tracks"] = fetch_pubmed.match_tracks(cfg, f"{title}\n{abstract}")
