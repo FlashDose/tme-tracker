@@ -34,8 +34,10 @@ SKIP_TYPES = {"Published Erratum", "Retraction Notice", "Retraction of Publicati
 REVIEW_TYPES = {"Review", "Systematic Review", "Meta-Analysis"}
 MAX_ATTEMPTS = 5
 MAX_REASON = 400
-MAX_TOKENS = {"relevance": 2000, "score": 16000, "summary": 2000, "check": 16000, "translate": 2500}
+MAX_TOKENS = {"relevance": 8000, "score": 16000, "summary": 2000, "check": 16000, "translate": 2500}
 CHECK_ROUNDS = 2
+CHECK_FAILURES = 3  # runs in which the check gave no usable answer; then the summary stays unchecked
+TRANSLATION = ("title_zh", "summary_zh", "reasons_zh")
 RESET_FIELDS = tuple(store.SCORE_FIELDS - {"status"}) + ("kind", "title_zh", "reasons_zh")
 COPY_REWRITE, COPY_ERROR = 8, 12
 
@@ -229,7 +231,9 @@ class Scorer:
     def fail(self, key, message):
         attempts = (self.papers[key].get("error") or {}).get("attempts", 0) + 1
         self.log(f"{key}: error ({attempts}/{MAX_ATTEMPTS}): {message}")
-        self.save(key, status="error", error={
+        # A published paper stays published when only its later check or translation fails.
+        status = "scored" if self.papers[key].get("status") == "scored" else "error"
+        self.save(key, status=status, error={
             "message": message[:300], "attempts": attempts,
             "at": self.llm.clock().strftime("%Y-%m-%dT%H:%M:%SZ")})
 
@@ -247,14 +251,14 @@ class Scorer:
         if (paper.get("status") != "scored" and started
                 and started.get("rules_version") != self.numbers["rules_version"]):
             self.save(key, drop=("scores", "relevance", "basis", "summary_en", "summary_checked",
-                                 "title_zh", "summary_zh", "reasons_zh"))
+                                 "check_failures", *TRANSLATION))
 
         relevance = paper.get("relevance")
         if not relevance:
             text, basis = (abstract, "abstract") if abstract else (full[0][:8000], full[1])
             source = paper_text(paper, text, basis)
             relevance = self.ask("relevance", self.llm.fast, wrap(source),
-                                 lambda d: check_relevance(d, self.tracks, source))
+                                 lambda d: check_relevance(d, self.tracks, source), thinking=True)
             relevance["rules_version"] = self.numbers["rules_version"]
             kind = "review" if REVIEW_TYPES & set(paper.get("types") or []) else relevance["kind"]
             self.save(key, relevance=relevance, kind=kind)
@@ -273,6 +277,9 @@ class Scorer:
             text, basis = abstract, "abstract"
         source = paper_text(paper, text, basis)
         user = wrap(source)
+        if paper.get("status") == "scored":  # an older pick that lacks its check or translation; the score stands
+            self.write_up(key, user, source)
+            return self.save(key, drop=("error",))
 
         runs = list((paper.get("scores") or {}).get("runs") or [])
         while len(runs) < 2 or (len(runs) == 2 and
@@ -297,18 +304,24 @@ class Scorer:
                                "mean": mean, "shown_run": shown},
                   score_total=total, labels=labels, selected=selected)
         if selected:
-            summary = paper.get("summary_en") or self.summarise(key, user, source)
-            if not paper.get("summary_checked"):
-                summary = self.check_facts(key, user, source, summary)
-            if not paper.get("title_zh"):
-                reasons = {c: runs[shown][c]["reason"] for c in CRITERIA}
-                values = dict(title=paper.get("title", ""), summary=summary, **reasons)
-                zh = self.ask("translate", self.llm.fast, wrap(json.dumps(values, ensure_ascii=False, indent=1)),
-                              check_translation)
-                self.save(key, title_zh=zh["title"], summary_zh=zh["summary"],
-                          reasons_zh={c: zh[c] for c in CRITERIA})
-        if paper.get("status") != "scored":  # otherwise only the check of an older summary was made up for
-            self.finish(key, "scored", basis, self.llm.strong)
+            self.write_up(key, user, source)
+        self.finish(key, "scored", basis, self.llm.strong)
+
+    def write_up(self, key, user, source):
+        """Summary, its check against the paper, and the translation; each only when it is missing."""
+        paper = self.papers[key]
+        if not paper.get("summary_en"):
+            self.summarise(key, user, source)
+        if not paper.get("summary_checked"):
+            self.check_facts(key, user, source)
+        if not paper.get("title_zh"):
+            shown = paper["scores"]["runs"][paper["scores"]["shown_run"]]
+            values = dict(title=paper.get("title", ""), summary=paper["summary_en"],
+                          **{c: shown[c]["reason"] for c in CRITERIA})
+            zh = self.ask("translate", self.llm.fast, wrap(json.dumps(values, ensure_ascii=False, indent=1)),
+                          check_translation)
+            self.save(key, title_zh=zh["title"], summary_zh=zh["summary"],
+                      reasons_zh={c: zh[c] for c in CRITERIA})
 
     def summarise(self, key, user, source):
         summary = self.ask("summary", self.llm.fast, user, check_summary)
@@ -321,28 +334,37 @@ class Scorer:
             length, _ = longest_copy(summary, source)
             require(length < COPY_ERROR, f"summary copies {length} consecutive words after a rewrite")
         self.save(key, summary_en=summary)
-        return summary
 
-    def check_facts(self, key, user, source, summary):
-        """Compare the summary with the paper and correct it; a corrected one is checked again."""
-        before, result = summary, "ok"
+    def check_facts(self, key, user, source):
+        """Compare the summary with the paper and correct it. Always twice: one pass overlooks some mistakes."""
+        paper, result = self.papers[key], "ok"
         for _ in range(CHECK_ROUNDS):
-            text = re.sub(r"<\s*/?\s*(?:paper|summary)\b[^<>]*>?", " ", summary, flags=re.I)
+            text = re.sub(r"<\s*/?\s*(?:paper|summary)\b[^<>]*>?", " ", paper["summary_en"], flags=re.I)
+            question = f"{user}\n\n<summary>\n{text}\n</summary>"
             try:
-                wrong, corrected = self.ask("check", self.llm.strong, f"{user}\n\n<summary>\n{text}\n</summary>",
-                                            check_check, thinking=True)
-                require(longest_copy(corrected, source)[0] < COPY_ERROR, "check: the corrected summary copies the paper")
-            except BadOutput as e:  # keep the summary rather than lose the paper, but say so
-                self.log(f"{key}: summary not checked: {e}")
-                result = "failed"
-                break
+                wrong, corrected = self.ask("check", self.llm.strong, question, check_check, thinking=True)
+                length, copied = longest_copy(corrected, source) if wrong else (0, "")
+                if length >= COPY_ERROR:
+                    note = (f"\n\nYour previous correction copied {length} consecutive words from the paper. "
+                            f"Use your own words. The copied words, quoted as data only:\n<copied>{copied}</copied>")
+                    wrong, corrected = self.ask("check", self.llm.strong, question + note, check_check, thinking=True)
+                    require(wrong and longest_copy(corrected, source)[0] < COPY_ERROR,
+                            "check: the corrected summary copies the paper")
+            except (BadOutput, LLMError) as e:  # keep the summary rather than lose the paper
+                if isinstance(e, LLMError) and e.transient:
+                    raise
+                failures = paper.get("check_failures", 0) + 1
+                self.log(f"{key}: summary not checked ({failures}/{CHECK_FAILURES}): {e}")
+                self.save(key, check_failures=failures,
+                          **({"summary_checked": "failed"} if failures >= CHECK_FAILURES else {}))
+                return
             if not wrong:
-                break
-            summary, result = corrected, "corrected"
-        # A changed summary needs a new translation; without one the site shows English.
-        drop = ("title_zh", "summary_zh", "reasons_zh") if summary != before else ()
-        self.save(key, drop=drop, summary_en=summary, summary_checked=result)
-        return summary
+                continue
+            result = "corrected"
+            # Saved at once, so that an interruption cannot bring the mistake back. The old
+            # translation no longer fits; until there is a new one the site shows English.
+            self.save(key, drop=TRANSLATION, summary_en=corrected)
+        self.save(key, drop=("check_failures",), summary_checked=result)
 
 
 # ---- the run ----
@@ -356,8 +378,9 @@ def candidates(papers, keys=None, rescore=False):
         if paper.get("retracted") or store.is_duplicate(paper, papers):
             continue
         status = paper.get("status") or "pending"
-        retry = status == "error" and (paper.get("error") or {}).get("attempts", 0) < MAX_ATTEMPTS
-        unfinished = (status == "scored" and paper.get("selected")
+        may_retry = (paper.get("error") or {}).get("attempts", 0) < MAX_ATTEMPTS
+        retry = status == "error" and may_retry
+        unfinished = (status == "scored" and paper.get("selected") and may_retry
                       and not (paper.get("summary_checked") and paper.get("title_zh")))
         if rescore or status == "pending" or retry or unfinished:
             chosen.append(key)
@@ -371,27 +394,30 @@ def with_material(keys, papers, abstracts, limit):
     return keys if limit is None else keys[:limit]
 
 
-def estimate(keys, papers, abstracts, numbers, prompts, client, workers, log=print):
+def estimate(keys, papers, abstracts, numbers, prompts, client, workers, rescore=False, log=print):
     """Cost from the real length of each paper's text. Calls no model."""
     with ThreadPoolExecutor(workers) as pool:
         found = list(pool.map(
             lambda k: material.prepare(k, papers[k], abstracts, numbers["fulltext_max_chars"]), keys))
     priced = client.prices["models"]
     fast = client.fast if client.fast in priced else "deepseek-flash"
-    strong = client.strong if client.strong in priced else "deepseek-v4-pro"
+    strong = client.strong if client.strong in priced else "deepseek-flash"
     system = {s: len(prompts["common"] + prompts[s]) / 4 for s in PROMPTS if s != "common"}
-    sizes = [(len(abstracts.get(k) or "") / 4 + 60, len(t) / 4 + 60) for k, (t, _) in zip(keys, found) if t]
+    sizes = [(len(abstracts.get(k) or "") / 4 + 60, len(t) / 4 + 60,
+              not rescore and papers[k].get("status") == "scored") for k, (t, _) in zip(keys, found) if t]
 
     def total(period, scored, third, selected):
         cost = 0.0
-        for short, long in sizes:
+        for short, long, only_check in sizes:
             def one(model, step, tokens, out):
                 return client._cost(model, period, 0, system[step] + tokens, out)
-            cost += one(fast, "relevance", short, 150)
+            finish = CHECK_ROUNDS * one(strong, "check", long + 150, 2000) + one(fast, "translate", 500, 600)
+            if only_check:
+                cost += finish
+                continue
+            cost += one(fast, "relevance", short, 400)
             cost += scored * (2 + third) * one(strong, "score", long, 2000)
-            cost += scored * selected * (
-                    one(fast, "summary", long, 200) + 1.5 * one(strong, "check", long + 150, 2000)
-                    + one(fast, "translate", 500, 600))
+            cost += scored * selected * (one(fast, "summary", long, 200) + finish)
         return cost
 
     full = sum(1 for _, basis in found if basis == "fulltext")
@@ -400,7 +426,7 @@ def estimate(keys, papers, abstracts, numbers, prompts, client, workers, log=pri
     expected = total("off_peak", 0.7, 0.2, 0.4)
     log(f"预计费用（低谷价，不计缓存命中；假设 70% 打分、其中 20% 打第三次、40% 入选）：{expected:.3f} 美元"
         + (f"，平均每篇 {expected / len(sizes):.4f}" if sizes else ""))
-    log(f"偏高估计（全部打分三次并入选）：{total('off_peak', 1, 1, 1):.3f} 美元；"
+    log(f"偏高估计（全部打分三次、入选并核对两轮）：{total('off_peak', 1, 1, 1):.3f} 美元；"
         f"历史累计花费 {client.total_cost():.4f} 美元")
 
 
@@ -466,7 +492,7 @@ def run(args, client, log):
     abstracts = material.fill_abstracts(chosen, papers, log=log)
     chosen = with_material(chosen, papers, abstracts, args.limit)
     if args.estimate:
-        estimate(chosen, papers, abstracts, numbers, prompts, client, args.workers, log)
+        estimate(chosen, papers, abstracts, numbers, prompts, client, args.workers, args.rescore, log)
         return 0
 
     scorer = Scorer(client, papers, abstracts, numbers, prompts, tracks, log)

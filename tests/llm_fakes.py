@@ -9,7 +9,7 @@ import llm
 
 KEY = "sk-SECRET-do-not-print-123"
 SETTINGS = {"LLM_BASE_URL": "https://model.invalid/v1", "LLM_API_KEY": KEY,
-            "LLM_MODEL_FAST": "deepseek-flash", "LLM_MODEL_STRONG": "deepseek-v4-pro"}
+            "LLM_MODEL_FAST": "deepseek-flash", "LLM_MODEL_STRONG": "strong-model"}
 USAGE = {"prompt_cache_hit_tokens": 100, "prompt_cache_miss_tokens": 1000, "completion_tokens": 200}
 
 
@@ -21,7 +21,10 @@ OFF_PEAK = utc("2026-12-23")  # a Wednesday
 
 
 def prices(**changes):
+    """The real settings, plus a second model so that tests can tell the two roles apart."""
     data = json.loads((ROOT / "config" / "prices.json").read_text("utf-8"))
+    data["models"]["strong-model"] = {"off_peak": {"input_cache_hit": 0.022, "input": 0.66, "output": 1.98},
+                                      "peak": {"input_cache_hit": 0.044, "input": 1.32, "output": 3.96}}
     return dict(data, **{"phase": "build", **changes})
 
 

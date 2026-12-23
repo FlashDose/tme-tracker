@@ -109,7 +109,7 @@
 | 事项 | 默认做法 |
 |---|---|
 | 综述 | 单独一栏，不打分。四条标准是为原创研究设计的，而试抓的一周里约三分之一是综述 |
-| 模型分工 | 初筛、写作、翻译用 `deepseek-flash`，两次打分用 `deepseek-v4-pro` |
+| 模型分工 | 全部用 `deepseek-flash`（DeepSeek V4.1 Flash），初筛、打分、核对、周报开思考，不再用 Pro（用户 2026-12-23 决定） |
 | Crossref 跟踪的期刊 | Cancer Cell、Cancer Discovery、Nature Cancer、Cancer Immunology Research、Journal for ImmunoTherapy of Cancer、Immunity、Nature Immunology、Science Immunology、Nature Medicine、Nature、Science、Cell |
 | 网址 | `https://flashdose.github.io/tme-tracker/`，名称和域名以后再定 |
 
@@ -318,7 +318,7 @@ AI 之间一致，只说明规则能被稳定执行，**不等于判断正确**�
 ### 12.1 三步流程
 
 1. **相关性**（便宜模型）：是否真的研究 TME，并且属于哪个栏目。只是在摘要里顺带提到 TME 的，判为 `irrelevant`。
-2. **打分**（较强模型）：独立打两次，互相看不到结果。
+2. **打分**（开思考）：独立打两次，互相看不到结果。
 3. **写作**：只给入选的论文写总结。英文 3–4 句：发现了什么、证据多强、为什么重要。再译成中文，专有名词保留英文。
 
 ### 12.2 四条标准 [已定]

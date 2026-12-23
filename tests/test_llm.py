@@ -184,11 +184,11 @@ class UsageTest(OfflineTestCase):
         ask(c)
         ask(c)
         ask(c, model=c.strong)
-        flash, pro = self.rows()
+        flash, strong = self.rows()
         self.assertEqual((flash["calls"], flash["cache_hit_tokens"], flash["cache_miss_tokens"],
                           flash["completion_tokens"]), (2, 200, 2000, 400))
         self.assertAlmostEqual(flash["cost"], 2 * (100 * 0.003 + 1000 * 0.15 + 200 * 0.6) / 1e6)
-        self.assertAlmostEqual(pro["cost"], (100 * 0.022 + 1000 * 0.66 + 200 * 1.98) / 1e6)
+        self.assertAlmostEqual(strong["cost"], (100 * 0.022 + 1000 * 0.66 + 200 * 1.98) / 1e6)
         self.assertEqual((flash["date"], flash["period"], flash["phase"], flash["purpose"]),
                          ("2026-12-23", "off_peak", "build", "relevance"))
         self.assertEqual(flash["first_call"], "2026-12-23T12:00:00Z")

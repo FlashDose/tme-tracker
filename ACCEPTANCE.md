@@ -55,7 +55,7 @@ Rscript eval/agreement.R user
 | 事项 | 现在的做法 |
 |---|---|
 | 综述 | 单独一页，只判断是否相关，不打分 |
-| 模型分工 | 初筛、总结、翻译用 `deepseek-flash`，打分用 `deepseek-v4-pro` |
+| 模型分工 | 全部用 `deepseek-flash`（DeepSeek V4.1 Flash），初筛、打分、核对、周报开思考 |
 | Crossref 跟踪的 12 种期刊 | 见 `config/queries.json` |
 | 网址 | `flashdose.github.io/tme-tracker` |
 | 预算 | 已从“搭建期 10 美元”切换为“每月 30 美元” |

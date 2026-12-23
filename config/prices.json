@@ -1,6 +1,6 @@
 {
   "source": "https://api-docs.deepseek.com/quick_start/pricing",
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "currency": "USD",
   "unit": "per 1M tokens",
   "peak_utc": {
@@ -37,18 +37,6 @@
         "input_cache_hit": 0.006,
         "input": 0.3,
         "output": 1.2
-      }
-    },
-    "deepseek-v4-pro": {
-      "off_peak": {
-        "input_cache_hit": 0.022,
-        "input": 0.66,
-        "output": 1.98
-      },
-      "peak": {
-        "input_cache_hit": 0.044,
-        "input": 1.32,
-        "output": 3.96
       }
     }
   }

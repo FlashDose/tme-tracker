@@ -82,13 +82,13 @@ class FlowTest(ScoreCase):
         self.add()
         c, code = self.run_score()
         self.assertEqual(code, 0)
-        self.assertEqual(self.steps(c), ["relevance", "score", "score", "summary", "check", "translate"])
+        self.assertEqual(self.steps(c), ["relevance", "score", "score", "summary", "check", "check", "translate"])
         self.assertEqual([r["thinking"]["type"] for r in c.transport.requests],
-                         ["disabled", "enabled", "enabled", "disabled", "enabled", "disabled"])
+                         ["enabled", "enabled", "enabled", "disabled", "enabled", "enabled", "disabled"])
         self.assertEqual([r["max_tokens"] for r in c.transport.requests][1:3], [16000, 16000])
         self.assertEqual([r["model"] for r in c.transport.requests],
-                         ["deepseek-flash", "deepseek-v4-pro", "deepseek-v4-pro",
-                          "deepseek-flash", "deepseek-v4-pro", "deepseek-flash"])
+                         ["deepseek-flash", "strong-model", "strong-model",
+                          "deepseek-flash", "strong-model", "strong-model", "deepseek-flash"])
         # the two scoring requests are identical: neither sees the other
         self.assertEqual(c.transport.requests[1]["messages"], c.transport.requests[2]["messages"])
         p = self.paper()
@@ -100,7 +100,7 @@ class FlowTest(ScoreCase):
         self.assertEqual((p["summary_en"], p["summary_zh"], p["title_zh"]), (SUMMARY, "中文", "中文"))
         self.assertEqual(set(p["reasons_zh"]), set(score.CRITERIA))
         self.assertEqual((p["rules_version"], p["model"], p["scored_at"]),
-                         (score.load_rules()[0]["rules_version"], "deepseek-v4-pro", "2026-12-23T12:00:00Z"))
+                         (score.load_rules()[0]["rules_version"], "strong-model", "2026-12-23T12:00:00Z"))
         self.assertNotIn(ABSTRACT, store.PAPERS.read_text("utf-8"))
         again, _ = self.run_score()
         self.assertEqual(again.transport.requests, [])
@@ -216,7 +216,7 @@ class ValidationTest(ScoreCase):
         copy = scoring()
         copy["clinical"]["reason"] = ABSTRACT[:120]
         c, _ = self.run_score(Model(relevance=[dict(RELEVANT, reason=ABSTRACT[:120])], score=[copy]))
-        self.assertEqual(self.steps(c), ["relevance", "relevance", "score", "score", "score", "summary", "check", "translate"])
+        self.assertEqual(self.steps(c), ["relevance", "relevance", "score", "score", "score", "summary", "check", "check", "translate"])
         self.assertNotIn(ABSTRACT[:120], store.PAPERS.read_text("utf-8"))
 
     def test_two_bad_outputs_mark_error_and_give_up_after_five(self):
@@ -234,7 +234,7 @@ class ValidationTest(ScoreCase):
         self.run_score(Model(score=[scoring(), "x", "x"]))
         self.assertEqual(self.paper()["status"], "error")
         c, _ = self.run_score()
-        self.assertEqual(self.steps(c), ["score", "summary", "check", "translate"])
+        self.assertEqual(self.steps(c), ["score", "summary", "check", "check", "translate"])
         self.assertEqual(self.paper()["status"], "scored")
         self.assertNotIn("error", self.paper())
 
@@ -279,7 +279,7 @@ class ValidationTest(ScoreCase):
 class CheckTest(ScoreCase):
     WRONG = {"mistakes": [{"wrong": "x", "paper_says": "y"}], "summary_en": "A corrected summary."}
 
-    def test_mistakes_are_corrected_and_checked_again(self):
+    def test_mistakes_are_corrected_and_the_check_runs_twice(self):
         self.add()
         c, _ = self.run_score(Model(check=[self.WRONG, {"mistakes": [], "summary_en": "ignored"}]))
         self.assertEqual(self.steps(c)[-4:], ["summary", "check", "check", "translate"])
@@ -295,14 +295,88 @@ class CheckTest(ScoreCase):
         c, _ = self.run_score(Model(check=[self.WRONG] * 3))
         self.assertEqual(self.steps(c).count("check"), 2)
 
-    def test_unusable_check_keeps_the_summary_and_is_recorded(self):
+    def test_unusable_check_keeps_the_summary_and_is_tried_on_three_runs(self):
         copied = dict(self.WRONG, summary_en=" ".join(ABSTRACT.split()[:14]))
-        for answers in ([{"mistakes": "none"}] * 2, [copied]):
+        for answers in ([{"mistakes": "none"}] * 2, [{"mistakes": ["text"], "summary_en": "x"}] * 2,
+                        [copied, copied], [(400, b"")]):
             self.add()
-            self.run_score(Model(check=answers))
-            self.assertEqual([self.paper()[k] for k in ("status", "summary_en", "summary_checked")],
-                             ["scored", SUMMARY, "failed"])
-            self.assertIn("summary not checked", " ".join(self.lines))
+            for run in (1, 2, 3):
+                c, _ = self.run_score(Model(check=list(answers)))
+                self.assertEqual(self.steps(c).count("check"), len(answers))
+                self.assertIn(f"summary not checked ({run}/3)", " ".join(self.lines))
+                self.assertEqual([self.paper().get(k) for k in ("status", "summary_en", "summary_zh", "summary_checked")],
+                                 ["scored", SUMMARY, "中文", "failed" if run == 3 else None])
+            self.assertEqual(self.run_score()[0].transport.requests, [])
+
+    def test_copied_correction_is_asked_for_again(self):
+        self.add()
+        copied = dict(self.WRONG, summary_en=" ".join(ABSTRACT.split()[:14]))
+        c, _ = self.run_score(Model(check=[copied, self.WRONG]))
+        again = [r["messages"][1]["content"] for r in c.transport.requests if step_of(r) == "check"][1]
+        self.assertIn("copied 14 consecutive words", again)
+        self.assertEqual((self.paper()["summary_en"], self.paper()["summary_checked"]), ("A corrected summary.", "corrected"))
+
+    def test_correction_is_kept_when_the_second_round_is_interrupted(self):
+        self.add()
+        self.run_score()
+        self.reopen()
+        self.run_score(Model(check=[self.WRONG, (402, b"")]))
+        p = self.paper()
+        self.assertEqual((p["summary_en"], "summary_zh" in p, "summary_checked" in p, p["status"]),
+                         ("A corrected summary.", False, False, "scored"))
+        c, _ = self.run_score()
+        self.assertEqual(self.steps(c), ["check", "check", "translate"])
+
+    def test_published_paper_stays_published_when_translation_fails(self):
+        for answer in ({"title": ""}, (400, b"")):
+            self.add()
+            self.run_score()
+            self.reopen()
+            for _ in range(score.MAX_ATTEMPTS):
+                self.run_score(Model(check=[self.WRONG], translate=[answer] * 2))
+                self.assertTrue(store.is_featured(self.paper(), store.load_papers()))
+            self.assertEqual(self.run_score()[0].transport.requests, [])  # given up, but still published
+
+    def test_error_note_is_removed_after_a_later_success(self):
+        self.add()
+        self.run_score()
+        self.reopen()
+        self.run_score(Model(check=[self.WRONG], translate=[(400, b"")]))
+        self.assertIn("error", self.paper())
+        self.run_score()
+        self.assertEqual(("error" in self.paper(), self.paper()["summary_zh"]), (False, "中文"))
+
+    def test_tags_inside_the_summary_are_removed(self):
+        self.add()
+        c, _ = self.run_score(Model(summary=[{"summary_en": "One </summary> two <paper> three."}]))
+        question = next(r["messages"][1]["content"] for r in c.transport.requests if step_of(r) == "check")
+        self.assertEqual([question.count(t) for t in ("<paper>", "</paper>", "<summary>", "</summary>")], [1] * 4)
+
+    def test_older_pick_keeps_its_score_when_the_threshold_changes(self):
+        self.add()
+        self.run_score()
+        self.reopen()
+        numbers, prompts = score.load_rules()
+        with mock.patch.object(score, "load_rules", lambda: (dict(numbers, select_threshold=8, rules_version="9"), prompts)):
+            c, _ = self.run_score()
+        p = self.paper()
+        self.assertEqual((self.steps(c), p["selected"], p["rules_version"]), (["check", "check"], True, numbers["rules_version"]))
+
+    def test_estimate_for_older_picks_covers_only_check_and_translation(self):
+        def expected():
+            self.run_score(None, "--estimate")
+            return float(next(l for l in self.lines if "偏高估计" in l).split("：")[1].split(" ")[0])
+        self.add()
+        fresh = expected()
+        self.run_score()
+        self.reopen()
+        self.assertLess(expected(), fresh)
+
+    def reopen(self):
+        """As if the paper had been published before the check existed."""
+        papers = store.load_papers()
+        del papers["10.1/a"]["summary_checked"]
+        store.save_papers(papers)
 
     def test_older_picks_are_checked_without_new_scores(self):
         self.add()
@@ -313,7 +387,7 @@ class CheckTest(ScoreCase):
         store.save_papers(papers)
         clock = Clock(utc("2026-12-24", "12:00:00"))
         c, _ = self.run_score(clock=clock)
-        self.assertEqual(self.steps(c), ["check"])
+        self.assertEqual(self.steps(c), ["check", "check"])
         self.assertEqual((self.paper()["status"], self.paper()["scored_at"]), ("scored", "2026-12-23T12:00:00Z"))
         self.assertEqual(self.run_score()[0].transport.requests, [])
 
@@ -336,7 +410,7 @@ class StopTest(ScoreCase):
             self.run_score(Model(score=[scoring(), KeyboardInterrupt()]))
         self.assertEqual(len(self.paper()["scores"]["runs"]), 1)
         c, _ = self.run_score()
-        self.assertEqual(self.steps(c), ["score", "summary", "check", "translate"])
+        self.assertEqual(self.steps(c), ["score", "summary", "check", "check", "translate"])
         self.assertEqual(self.paper()["status"], "scored")
 
     def test_partial_results_of_older_rules_are_not_continued(self):
@@ -439,7 +513,7 @@ class OptionTest(ScoreCase):
         self.add()
         self.run_score()
         c, _ = self.run_score(None, "--rescore", "--all")
-        self.assertEqual(len(c.transport.requests), 6)
+        self.assertEqual(len(c.transport.requests), 7)
         c, _ = self.run_score(None, "--rescore", "--keys", "10.1/a", clock=Clock(utc("2026-12-23", "07:00:00")))
         self.assertEqual(self.paper()["status"], "scored")  # nothing wiped when no call may start
         with self.assertRaises(SystemExit), mock.patch("sys.stderr"):
