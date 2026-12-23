@@ -79,6 +79,17 @@ jobs:
           LLM_MODEL_FAST: ${{ secrets.LLM_MODEL_FAST }}
           LLM_MODEL_STRONG: ${{ secrets.LLM_MODEL_STRONG }}
         run: python scripts/score.py
+      - name: Weekly report (when last week has none yet)
+        id: weekly
+        if: steps.plan.outputs.update == 'true'
+        continue-on-error: true
+        timeout-minutes: 15
+        env:
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL_FAST: ${{ secrets.LLM_MODEL_FAST }}
+          LLM_MODEL_STRONG: ${{ secrets.LLM_MODEL_STRONG }}
+        run: python scripts/weekly.py
       - name: Save the data
         if: steps.plan.outputs.update == 'true'
         run: |
@@ -115,12 +126,14 @@ jobs:
         env:
           FETCH: ${{ steps.fetch.outcome }}
           SCORE: ${{ steps.score.outcome }}
+          WEEKLY: ${{ steps.weekly.outcome }}
         run: |
           {
             echo 'text<<END_OF_PROBLEMS'
             python scripts/fetch.py --check | grep -v '^all sources ok$' || true
             [ "$FETCH" = success ] || echo "The step that fetches papers ended with: $FETCH"
             [ "$SCORE" = success ] || echo "The step that scores papers ended with: $SCORE (its log says why; often the balance or the key of the model account)"
+            [ "$WEEKLY" = success ] || echo "The step that writes the weekly report ended with: $WEEKLY"
             echo END_OF_PROBLEMS
           } >> "$GITHUB_OUTPUT"
 

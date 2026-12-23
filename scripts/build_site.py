@@ -3,8 +3,10 @@
 Usage: python scripts/build_site.py [--data FILE] [--out DIR]
 
 Pages: index.html (daily picks), all.html (every paper, drawn from list.json), reviews.html,
-about.html and p/<paper>.html (one page per scored paper). Both languages are in every page;
-site.js switches between them. Everything that comes from papers or models is escaped.
+weekly.html and w/<week>.html (reports, each also as plain Chinese text), about.html and
+p/<paper>.html (one page per scored paper), plus the feeds feed.xml and weekly.xml.
+Both languages are in every page; site.js switches between them. Everything that comes from
+papers or models is escaped.
 """
 import argparse
 import csv
@@ -18,12 +20,15 @@ from itertools import groupby
 from pathlib import Path
 from urllib.parse import quote
 
+import feeds
 import score
 import store
 
 ROOT = store.ROOT
 SITE = ROOT / "scripts" / "site"
+BASE_URL = "https://flashdose.github.io/tme-tracker/"
 MAX_DAYS = 14  # dates with picks on the front page
+FEED_ITEMS = 50
 HIDDEN_TYPES = score.SKIP_TYPES
 SOURCE_NAMES = {"pubmed": "PubMed", "preprint": "bioRxiv / medRxiv", "crossref": "Crossref"}
 SECTIONS = {"resistance": ("Immunotherapy resistance", "免疫治疗耐药"),
@@ -149,7 +154,7 @@ def layout(path, title, body, info, description=""):
     nav = "".join(
         f'<a href="{up}{href}"{" aria-current=page" if href == path else ""}>{t(en, zh)}</a>'
         for href, en, zh in (("index.html", "Daily picks", "每日精选"), ("all.html", "All papers", "全部论文"),
-                             ("reviews.html", "Reviews", "综述"), ("about.html", "About", "说明")))
+                             ("weekly.html", "Weekly", "周报"), ("reviews.html", "Reviews", "综述"), ("about.html", "About", "说明")))
     late = "".join(f'<p class="notice">{t(*n)}</p>' for n in info["late"])
     updated = info["updated"]
     stamp = f'<span data-updated="{escape(updated)}">{escape(updated[:16].replace("T", " "))} UTC</span>' if updated else "?"
@@ -163,6 +168,8 @@ def layout(path, title, body, info, description=""):
 <meta name="description" content="{escape(description or "New tumor microenvironment papers, screened, scored and summarised by AI.")}">
 <title>{escape(title)}</title>
 <link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="TME Paper Tracker: daily picks" href="{up}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="TME Paper Tracker: weekly reports" href="{up}weekly.xml">
 <link rel="stylesheet" href="{up}style.css?v={info["version"]}">
 <script src="{up}site.js?v={info["version"]}"></script>
 </head>
@@ -173,7 +180,7 @@ def layout(path, title, body, info, description=""):
 <main id="main"><div class="wrap">
 {late}{body}
 </div></main>
-<footer><div class="wrap"><p>{t("Last updated", "最后更新")}: {stamp}</p>
+<footer><div class="wrap"><p>{t("Last updated", "最后更新")}: {stamp} · RSS: <a href="{up}feed.xml">{t("daily picks", "每日精选")}</a>, <a href="{up}weekly.xml">{t("weekly reports", "周报")}</a></p>
 <p>{t("Scores, summaries and translations are written by AI and can be wrong. This is not medical advice; the original paper is what counts.",
       "打分、总结和翻译由 AI 生成，可能有误。内容不构成医学建议，一切以原文为准。")}</p></div></footer>
 </body>
@@ -304,6 +311,99 @@ def paper_page(key, p, papers, numbers):
                    f"独立打分 {len(runs)} 次（总分 {totals}）。圆点是平均值，理由取自其中一次。"
                    f"模型 {shown.get('model', p.get('model'))}，规则版本 {p.get('rules_version')}，收录于 {p.get('first_seen')}。")}
 <a href="../about.html">{t("How papers are scored", "打分标准")}</a></p></article>'''
+
+
+# ---------- weekly reports ----------
+
+def report_title(r):
+    a, b = date.fromisoformat(r["from"]), date.fromisoformat(r["to"])
+    return (f"TME weekly, {a.day} {a:%B} to {b.day} {b:%B} {b.year}",
+            f"肿瘤微环境文献周报（{a.year}年{a.month}月{a.day}日至{b.month}月{b.day}日）")
+
+
+def load_reports(data_dir, papers):
+    """Newest first, without papers that were retracted or lost their selection since."""
+    out = []
+    for path in sorted((data_dir / "weekly").glob("*.json"), reverse=True):
+        r = store.load_json(path, None)
+        shown = [k for k in r["picks"] if k in papers and papers[k].get("selected") and not papers[k].get("retracted")]
+        r["picks"], r["preprints"] = shown, [k for k in r["preprints"] if k in shown]
+        r["sections"] = {s: [x for x in items if set(x["papers"]) <= set(shown)] for s, items in r["sections"].items()}
+        out.append(r)
+    return out
+
+
+def report_note(r):
+    return (f"{len(r['picks'])} papers selected from {r['new']} new ones", f"从 {r['new']} 篇新论文中选出 {len(r['picks'])} 篇")
+
+
+def report_page(r, papers):
+    def item(k):
+        p = papers[k]
+        return (f'<li><a href="../p/{slug(k)}.html">{t(p["title"], p.get("title_zh"))}</a> '
+                f'<span class="soft">{escape(p.get("journal") or "")}</span></li>')
+
+    def cite(keys):
+        links = ", ".join(f'<a href="../p/{slug(k)}.html">{escape(who(papers[k]) or "paper")}, {escape(papers[k].get("journal") or "")}</a>' for k in keys)
+        return f' <span class="soft">[{links}]</span>'
+    trends = "".join(f'<h2 class="{s}">{t(*SECTIONS[s])}</h2><ul class="read">'
+                     + "".join(f'<li>{t(x["en"], x["zh"])}{cite(x["papers"])}</li>' for x in r["sections"][s]) + "</ul>"
+                     for s in SECTIONS if r["sections"].get(s))
+    preprints = (f'<h2>{t("Preprints to note", "值得注意的预印本")}</h2><p class="soft">{t("Not peer reviewed.", "未经同行评议。")}</p>'
+                 f'<ul>{"".join(item(k) for k in r["preprints"])}</ul>') if r["preprints"] else ""
+    return f'''<h1>{t(*report_title(r))}</h1>
+<p>{t(*report_note(r))}. <a href="{r["week"].lower()}.txt">{t("Plain text in Chinese", "中文纯文本版")}</a></p>
+{trends}
+<h2>{t("Picks of the week", "本周精选")}</h2><ol>{"".join(item(k) for k in r["picks"])}</ol>
+{preprints}
+<p class="soft">{t("The overview was written by AI from the summaries on this site. A second pass removed sentences that the cited papers do not support, but errors are still possible.",
+                   "概述由 AI 根据本站总结撰写，并逐句对照所引论文核对过一遍，删掉了没有依据的句子，但仍可能有误。")}</p>'''
+
+
+def report_text(r, papers):
+    """The report as plain Chinese text, ready to paste."""
+    number = {k: i for i, k in enumerate(r["picks"], 1)}
+    lines = [report_title(r)[1], "", report_note(r)[1] + "。", ""]
+    for s in SECTIONS:
+        if r["sections"].get(s):
+            lines += [f"【{SECTIONS[s][1]}】"] + [
+                f"• {x['zh']}（见论文 {'、'.join(str(number[k]) for k in x['papers'])}）" for x in r["sections"][s]] + [""]
+    lines += ["【本周精选】"]
+    for k, i in number.items():
+        p = papers[k]
+        note = "，预印本，未经同行评议" if k in r["preprints"] else ""
+        lines += [f"{i}. {p.get('title_zh') or p['title']}", f"{p['title']}", f"{p.get('journal') or ''}{note}",
+                  p.get("summary_zh") or p.get("summary_en") or "", f"原文：{paper_url(p)}", ""]
+    return "\n".join(lines + ["以上内容由 AI 生成，可能有误，不构成医学建议，请以原文为准。", f"网站：{BASE_URL}", ""])
+
+
+def weekly_page(reports):
+    items = "".join(f'<li><a href="w/{r["week"].lower()}.html">{t(*report_title(r))}</a> <span class="soft">{t(*report_note(r))}</span></li>' for r in reports)
+    return f'''<h1>{t("Weekly reports", "周报")}</h1>
+<p class="read">{t("Every Monday: the picks of the past week and what they show together, with a link to the papers behind each sentence.",
+                   "每周一发布：上一周的精选论文，以及它们共同说明了什么。每句话都附有所依据的论文链接。")}</p>
+{f"<ul>{items}</ul>" if items else f'<p>{t("The first report has not been written yet.", "第一期周报还没有生成。")}</p>'}'''
+
+
+# ---------- feeds ----------
+
+def daily_feed(papers, updated):
+    picks = sorted(((k, p) for k, p in papers.items() if store.is_featured(p, papers)),
+                   key=lambda kp: (kp[1].get("scored_at") or kp[1]["first_seen"], kp[0]), reverse=True)[:FEED_ITEMS]
+    return feeds.rss(BASE_URL + "feed.xml", BASE_URL, "TME Paper Tracker: daily picks",
+                     "New tumor microenvironment papers, selected and summarised by AI.",
+                     [feeds.paper_item(p, f"{BASE_URL}p/{slug(k)}.html", paper_url(p)) for k, p in picks], updated)
+
+
+def weekly_feed(reports, papers, updated):
+    items = []
+    for r in reports[:FEED_ITEMS]:
+        body = [escape(x["en"]) for s in SECTIONS for x in r["sections"].get(s, [])] + [escape(x["zh"]) for s in SECTIONS for x in r["sections"].get(s, [])]
+        body += [f'<a href="{BASE_URL}p/{slug(k)}.html">{escape(papers[k]["title"])}</a>' for k in r["picks"]]
+        items.append({"title": report_title(r)[0], "link": f"{BASE_URL}w/{r['week'].lower()}.html",
+                      "date": r["generated_at"], "html": feeds.paragraphs(*body, "Written by AI; check the original papers.")})
+    return feeds.rss(BASE_URL + "weekly.xml", BASE_URL + "weekly.html", "TME Paper Tracker: weekly reports",
+                     "What the selected tumor microenvironment papers of each week show together.", items, updated)
 
 
 # ---------- measured quality, for the about page ----------
@@ -442,9 +542,11 @@ def main(argv=None):
     info = {"late": late_sources(states), "updated": max((s.get("last_success") or "" for s in states.values()), default=""),
             "version": digest(*(f.read_text("utf-8") for f in sorted(SITE.iterdir()))), "data_version": digest(rows)}
 
+    reports = load_reports(data.parent, papers)
     pages = {
         "index.html": ("TME Paper Tracker", home(papers, info)),
         "all.html": ("All papers | TME Paper Tracker", all_page(info)),
+        "weekly.html": ("Weekly reports | TME Paper Tracker", weekly_page(reports)),
         "reviews.html": ("Reviews | TME Paper Tracker", reviews_page(papers)),
         "about.html": ("About | TME Paper Tracker", about_page(papers, cfg, numbers, ROOT / "eval")),
     }
@@ -455,11 +557,19 @@ def main(argv=None):
                 raise ValueError(f"two papers share the page {path}")
             pages[path] = (f"{p['title']} | TME Paper Tracker", paper_page(key, p, papers, numbers))
 
-    shutil.rmtree(args.out / "p", ignore_errors=True)  # pages of papers that are gone
-    (args.out / "p").mkdir(parents=True)
+    for r in reports:
+        pages[f"w/{r['week'].lower()}.html"] = (f"{report_title(r)[0]} | TME Paper Tracker", report_page(r, papers))
+
+    for name in ("p", "w"):  # without pages of papers that are gone
+        shutil.rmtree(args.out / name, ignore_errors=True)
+        (args.out / name).mkdir(parents=True)
     for path, (title, body) in pages.items():
         (args.out / path).write_text(layout(path, title, body, info), "utf-8")
     (args.out / "list.json").write_text(rows, "utf-8")
+    (args.out / "feed.xml").write_text(daily_feed(papers, info["updated"]), "utf-8")
+    (args.out / "weekly.xml").write_text(weekly_feed(reports, papers, info["updated"]), "utf-8")
+    for r in reports:
+        (args.out / "w" / f"{r['week'].lower()}.txt").write_text(report_text(r, papers), "utf-8")
     for f in SITE.iterdir():
         shutil.copyfile(f, args.out / f.name)
     where = "docs/" if args.out == ROOT / "docs" else args.out
