@@ -22,7 +22,7 @@ OFF_PEAK = utc("2026-12-23")  # a Wednesday
 
 def prices(**changes):
     data = json.loads((ROOT / "config" / "prices.json").read_text("utf-8"))
-    return dict(data, **changes)
+    return dict(data, **{"phase": "build", **changes})
 
 
 def reply(content, usage=USAGE, status=200):

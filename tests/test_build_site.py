@@ -30,7 +30,7 @@ def scored(total=5, selected=True, **kw):
            "labels": ["new_finding"], "rules_version": "2", "relevance": {"relevant": True, "sections": ["resistance"], "reason": "r"},
            "scores": {"runs": [run, run], "mean": {"human_functional": 1, "new_finding": 2, "reusable": 0.5, "clinical": 1.5}, "shown_run": 0}}
     if selected:
-        out.update(summary_en="A short summary.", summary_zh="中文总结。", title_zh="中文标题",
+        out.update(summary_checked="ok", summary_en="A short summary.", summary_zh="中文总结。", title_zh="中文标题",
                    reasons_zh={c: "中文理由" for c in score.CRITERIA})
     return paper(**{**out, **kw})
 
@@ -197,6 +197,11 @@ class StatusTest(SiteCase):
         text = " ".join(en for en, _ in build_site.quality(papers, self.tmp))
         self.assertIn("27 of 30 benchmark papers (90%)", text)
         self.assertIn("human reader: 1 of 1", text)
+
+    def test_unchecked_summaries_say_so(self):
+        self.build({"10.1/a": scored(), "10.1/b": scored(summary_checked=None), "10.1/c": scored(summary_checked="failed")})
+        shown = ["has not been checked against" in self.page("p/" + page_name(k)) for k in ("10.1/a", "10.1/b", "10.1/c")]
+        self.assertEqual(shown, [False, True, True])
 
     def test_similar_dois_get_their_own_pages(self):
         self.build({"10.1/a-b": scored(), "10.1/a.b": scored()})

@@ -8,7 +8,7 @@ Requires Python 3.9 or later and no other packages (macOS or Linux). R is only n
 python3 -m unittest discover -s tests   # run the tests (no network)
 python3 scripts/fetch.py                # fetch new records from all sources
 python3 scripts/score.py --estimate     # what would scoring cost? (calls no model)
-python3 scripts/score.py --limit 5      # screen, score, summarise and translate 5 papers
+python3 scripts/score.py --limit 5      # screen, score, summarise, check and translate 5 papers
 python3 scripts/score.py                # ... all pending papers
 python3 scripts/weekly.py               # weekly report, when last week has none yet
 python3 scripts/build_site.py           # build the site in docs/

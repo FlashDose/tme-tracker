@@ -26,7 +26,7 @@ from llm import LLMError, StopRun
 SCORING = store.ROOT / "config" / "scoring.md"
 QUERIES = store.ROOT / "config" / "queries.json"
 CRITERIA = ("human_functional", "new_finding", "reusable", "clinical")
-PROMPTS = ("common", "relevance", "score", "summary", "translate")
+PROMPTS = ("common", "relevance", "score", "summary", "check", "translate")
 NUMBERS = ("rules_version", "select_threshold", "third_run_gap", "signature_penalty",
            "label_min_mean", "fulltext_max_chars")
 TRANSLATED = ("title", "summary") + CRITERIA
@@ -34,7 +34,8 @@ SKIP_TYPES = {"Published Erratum", "Retraction Notice", "Retraction of Publicati
 REVIEW_TYPES = {"Review", "Systematic Review", "Meta-Analysis"}
 MAX_ATTEMPTS = 5
 MAX_REASON = 400
-MAX_TOKENS = {"relevance": 2000, "score": 16000, "summary": 2000, "translate": 2500}
+MAX_TOKENS = {"relevance": 2000, "score": 16000, "summary": 2000, "check": 16000, "translate": 2500}
+CHECK_ROUNDS = 2
 RESET_FIELDS = tuple(store.SCORE_FIELDS - {"status"}) + ("kind", "title_zh", "reasons_zh")
 COPY_REWRITE, COPY_ERROR = 8, 12
 
@@ -139,6 +140,12 @@ def check_summary(data):
     return data["summary_en"].strip()
 
 
+def check_check(data):
+    mistakes = data.get("mistakes")
+    require(isinstance(mistakes, list) and all(isinstance(m, dict) for m in mistakes), "mistakes must be a list")
+    return bool(mistakes), check_summary(data)
+
+
 def check_translation(data):
     for name in TRANSLATED:
         require(is_text(data.get(name), 1500), f"translation of {name} missing or too long")
@@ -237,8 +244,10 @@ class Scorer:
 
         # Partial results from other rules are not continued.
         started = paper.get("scores") or paper.get("relevance")
-        if started and started.get("rules_version") != self.numbers["rules_version"]:
-            self.save(key, drop=("scores", "summary_en", "relevance", "basis"))
+        if (paper.get("status") != "scored" and started
+                and started.get("rules_version") != self.numbers["rules_version"]):
+            self.save(key, drop=("scores", "relevance", "basis", "summary_en", "summary_checked",
+                                 "title_zh", "summary_zh", "reasons_zh"))
 
         relevance = paper.get("relevance")
         if not relevance:
@@ -289,13 +298,17 @@ class Scorer:
                   score_total=total, labels=labels, selected=selected)
         if selected:
             summary = paper.get("summary_en") or self.summarise(key, user, source)
-            reasons = {c: runs[shown][c]["reason"] for c in CRITERIA}
-            values = dict(title=paper.get("title", ""), summary=summary, **reasons)
-            zh = self.ask("translate", self.llm.fast, wrap(json.dumps(values, ensure_ascii=False, indent=1)),
-                          check_translation)
-            self.save(key, title_zh=zh["title"], summary_zh=zh["summary"],
-                      reasons_zh={c: zh[c] for c in CRITERIA})
-        self.finish(key, "scored", basis, self.llm.strong)
+            if not paper.get("summary_checked"):
+                summary = self.check_facts(key, user, source, summary)
+            if not paper.get("title_zh"):
+                reasons = {c: runs[shown][c]["reason"] for c in CRITERIA}
+                values = dict(title=paper.get("title", ""), summary=summary, **reasons)
+                zh = self.ask("translate", self.llm.fast, wrap(json.dumps(values, ensure_ascii=False, indent=1)),
+                              check_translation)
+                self.save(key, title_zh=zh["title"], summary_zh=zh["summary"],
+                          reasons_zh={c: zh[c] for c in CRITERIA})
+        if paper.get("status") != "scored":  # otherwise only the check of an older summary was made up for
+            self.finish(key, "scored", basis, self.llm.strong)
 
     def summarise(self, key, user, source):
         summary = self.ask("summary", self.llm.fast, user, check_summary)
@@ -310,11 +323,32 @@ class Scorer:
         self.save(key, summary_en=summary)
         return summary
 
+    def check_facts(self, key, user, source, summary):
+        """Compare the summary with the paper and correct it; a corrected one is checked again."""
+        before, result = summary, "ok"
+        for _ in range(CHECK_ROUNDS):
+            text = re.sub(r"<\s*/?\s*(?:paper|summary)\b[^<>]*>?", " ", summary, flags=re.I)
+            try:
+                wrong, corrected = self.ask("check", self.llm.strong, f"{user}\n\n<summary>\n{text}\n</summary>",
+                                            check_check, thinking=True)
+                require(longest_copy(corrected, source)[0] < COPY_ERROR, "check: the corrected summary copies the paper")
+            except BadOutput as e:  # keep the summary rather than lose the paper, but say so
+                self.log(f"{key}: summary not checked: {e}")
+                result = "failed"
+                break
+            if not wrong:
+                break
+            summary, result = corrected, "corrected"
+        # A changed summary needs a new translation; without one the site shows English.
+        drop = ("title_zh", "summary_zh", "reasons_zh") if summary != before else ()
+        self.save(key, drop=drop, summary_en=summary, summary_checked=result)
+        return summary
+
 
 # ---- the run ----
 
 def candidates(papers, keys=None, rescore=False):
-    """Keys to process, newest first."""
+    """Keys to process, newest first. Includes picks whose summary still needs its check or translation."""
     chosen = []
     for key, paper in papers.items():
         if (keys is not None and key not in keys) or SKIP_TYPES & set(paper.get("types") or []):
@@ -323,7 +357,9 @@ def candidates(papers, keys=None, rescore=False):
             continue
         status = paper.get("status") or "pending"
         retry = status == "error" and (paper.get("error") or {}).get("attempts", 0) < MAX_ATTEMPTS
-        if rescore or status == "pending" or retry:
+        unfinished = (status == "scored" and paper.get("selected")
+                      and not (paper.get("summary_checked") and paper.get("title_zh")))
+        if rescore or status == "pending" or retry or unfinished:
             chosen.append(key)
     chosen.sort(key=lambda k: (papers[k].get("first_seen") or "", papers[k].get("entered") or "", k), reverse=True)
     return chosen
@@ -353,7 +389,9 @@ def estimate(keys, papers, abstracts, numbers, prompts, client, workers, log=pri
                 return client._cost(model, period, 0, system[step] + tokens, out)
             cost += one(fast, "relevance", short, 150)
             cost += scored * (2 + third) * one(strong, "score", long, 2000)
-            cost += scored * selected * (one(fast, "summary", long, 200) + one(fast, "translate", 500, 600))
+            cost += scored * selected * (
+                    one(fast, "summary", long, 200) + 1.5 * one(strong, "check", long + 150, 2000)
+                    + one(fast, "translate", 500, 600))
         return cost
 
     full = sum(1 for _, basis in found if basis == "fulltext")

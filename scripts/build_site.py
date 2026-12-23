@@ -289,8 +289,11 @@ def paper_page(key, p, papers, numbers):
         links += f'<a class="button" href="https://pubmed.ncbi.nlm.nih.gov/{escape(p["pmid"])}/">PubMed</a>'
     basis = (("Written by AI from the open full text.", "由 AI 根据开放全文撰写。") if p.get("basis") == "fulltext"
              else ("Written by AI from the abstract only; details in the full text are not covered.", "由 AI 只根据摘要撰写，没有读到全文。"))
+    checked = (("A second AI pass compared it with that text, sentence by sentence.", "另由 AI 对照同一份原文逐句核对过。")
+               if p.get("summary_checked") in ("ok", "corrected") else
+               ("It has not been checked against the paper yet.", "还没有对照原文核对过。"))
     summary = (f'<h2>{t("Summary", "总结")}</h2><p class="read">{t(p["summary_en"], p.get("summary_zh"))}</p>'
-               f'<p class="soft">{t(*basis)}</p>') if p.get("summary_en") else ""
+               f'<p class="soft">{t(*basis)} {t(*checked)}</p>') if p.get("summary_en") else ""
     verdict = t("Why it was selected", "为什么入选") if selected else t("Why it was not selected", "为什么没有入选")
     note = "" if selected else f" {t(*why_not(p, numbers))}"
     if shown.get("signature_only"):
@@ -491,7 +494,7 @@ def about_page(papers, cfg, numbers, folder):
        f"Signatures computed only from public data without validation lose {n['signature_penalty']} points. Preprints also need a clear result in one of the first two criteria.",
        f"平均总分达到 {n['select_threshold']} 分入选。两次总分相差 {n['third_run_gap']} 分或以上时打第三次，取中位数。"
        f"只用公开数据计算签名、没有验证的扣 {n['signature_penalty']} 分。预印本还必须在前两条标准中至少有一条明确达到。")}</li>
-<li>{t("Selected papers get a short summary, which is then translated into Chinese.", "入选论文由模型写一段英文总结，再译成中文。")}</li>
+<li>{t("Selected papers get a short summary. The stronger model compares it with the paper and corrects it; then it is translated into Chinese.", "入选论文由模型写一段英文总结，再由较强的模型对照原文核对并改正，最后译成中文。")}</li>
 </ol></div>
 <div class="scroll"><table><thead><tr><th scope=col>{t("Criterion", "标准")}</th><th scope=col>0</th><th scope=col>1</th><th scope=col>2</th></tr></thead><tbody>{table}</tbody></table></div>
 <div class="read">

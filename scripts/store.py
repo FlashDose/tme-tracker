@@ -32,7 +32,7 @@ ABSTRACTS = ROOT / "cache" / "abstracts.json"
 SCORE_FIELDS = frozenset({
     "status", "basis", "scores", "labels", "selected", "summary_en", "summary_zh",
     "rules_version", "model", "relevance", "scored_at", "score_total", "error",
-    "kind", "title_zh", "reasons_zh"})
+    "kind", "title_zh", "reasons_zh", "summary_checked"})
 # A lower-priority source can only fill empty fields of a higher-priority record.
 SOURCE_PRIORITY = {"pubmed": 2, "crossref": 1, "preprint": 1}
 EMPTY = (None, "", [], {})
