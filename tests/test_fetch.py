@@ -53,14 +53,14 @@ class QueryTest(OfflineTestCase):
                          '("tumor microenvironment"[tiab] OR "TME"[tiab]) AND ("x"[tiab] OR "y z"[tiab])'
                          ' AND ("resistan*"[tiab])')
 
-    def test_configured_terms_are_unchanged(self):
-        """Word lists equal the old PubMed `extra` strings, group by group."""
+    def test_configured_terms_work_in_every_source(self):
         cfg = store.load_json(store.ROOT / "config" / "queries.json", None)
-        self.assertEqual(cfg["tracks"]["resistance"]["groups"],
-                         [["immunotherapy", "immune checkpoint"], ["resistance", "resistant"]])
-        self.assertEqual(cfg["tracks"]["omics"]["groups"],
-                         [["single-cell", "spatial transcriptomics", "spatial proteomics"]])
-        self.assertEqual(len(cfg["tme_terms"]), 13)
+        for group in [cfg["tme_terms"], *(g for t in cfg["tracks"].values() for g in t["groups"])]:
+            self.assertEqual(len(group), len(set(group)))
+            for term in group:
+                self.assertRegex(term, r"^[A-Za-z0-9][A-Za-z0-9 \-]+\*?$")  # a wildcard only at the end
+                # PubMed needs four characters before a wildcard; Europe PMC turns "phrase*" into singular and plural
+                self.assertTrue(not term.endswith("*") or len(term) > 4, term)
 
     def test_local_matching(self):
         self.assertTrue(fetch_pubmed.matches(["T cell*"], "CAR T-cells in mice"))

@@ -1,13 +1,13 @@
 {
- "tme_terms": ["tumor microenvironment","tumour microenvironment","tumor immune microenvironment","tumour immune microenvironment","tumor-associated macrophage","tumor-associated macrophages","tumour-associated macrophages","cancer-associated fibroblast","cancer-associated fibroblasts","tertiary lymphoid structure","tertiary lymphoid structures","tumor-infiltrating lymphocytes","tumour-infiltrating lymphocytes"],
+ "tme_terms": ["tumor microenvironment*","tumour microenvironment*","immune microenvironment*","tumor immune","tumour immune","tumor-associated macrophage*","tumour-associated macrophage*","tumor-associated neutrophil*","cancer-associated fibroblast*","tertiary lymphoid structure*","tumor-infiltrating","tumour-infiltrating","intratumor*","intratumour*","tumor stroma","tumour stroma","myeloid-derived suppressor"],
  "tracks": {
   "resistance": {
    "label": "Immunotherapy resistance",
-   "groups": [["immunotherapy","immune checkpoint"],["resistance","resistant"]]
+   "groups": [["immunotherap*","immune checkpoint*","checkpoint inhibitor*","checkpoint blockade","PD-1","PD-L1","CTLA-4","CAR-T","chimeric antigen receptor*"],["resistan*","respon*","refractory","efficacy","sensitiz*","immune evasion","immune escape","immunosuppress*"]]
   },
   "omics": {
    "label": "Single-cell & spatial",
-   "groups": [["single-cell","spatial transcriptomics","spatial proteomics"]]
+   "groups": [["single-cell","single-nucleus","single-nuclei","scRNA-seq","snRNA-seq","spatial transcriptomic*","spatial transcriptome*","spatially resolved","spatial proteomic*","spatial profiling","spatial multi-omic*","multiplexed imaging","multiplex immunofluorescence","imaging mass cytometry","mass cytometry"]]
   }
  },
  "crossref_journals": [

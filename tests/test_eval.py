@@ -46,7 +46,7 @@ class RecallTest(OfflineTestCase):
 
         def ids(query):
             queries.append(query)
-            return ["1", "2"] if "immunotherapy" in query else ["2"]
+            return ["1", "2"] if "immunotherap*" in query else ["2"]
         def article(pmid, title, abstract=""):
             return (f"<PubmedArticle><MedlineCitation><PMID>{pmid}</PMID><Article><ArticleTitle>{title}</ArticleTitle>"
                     f"<Abstract><AbstractText>{abstract}</AbstractText></Abstract></Article></MedlineCitation>"
@@ -59,13 +59,13 @@ class RecallTest(OfflineTestCase):
         self.assertEqual([r["found"] for r in rows], [1, 1, 0, 0, 0])
         self.assertEqual(rows[1]["found_in"], "resistance+omics")
         self.assertEqual(rows[2]["why_missed"], "TME term")
-        self.assertEqual(rows[3]["why_missed"], "no abstract in PubMed; resistance: resistance/resistant")
+        self.assertEqual(rows[3]["why_missed"], "no abstract in PubMed; resistance: " + "/".join(CFG["tracks"]["resistance"]["groups"][1]))
         self.assertEqual(rows[4]["why_missed"], "not in PubMed")
         self.assertTrue(all("1[uid] OR 2[uid]" in q and q.startswith("(") for q in queries))
 
     def test_daily_volume_counts_shared_papers_once(self):
         with mock.patch.object(fetch_pubmed, "search",
-                               lambda q, a, b: [str(i) for i in range(60)] if "immunotherapy" in q else ["1", "x"]):
+                               lambda q, a, b: [str(i) for i in range(60)] if "immunotherap*" in q else ["1", "x"]):
             volume = check_recall.daily_volume(CFG, date(2026, 12, 23))
         self.assertAlmostEqual(volume["any"], 61 / 30)
 

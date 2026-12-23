@@ -1,8 +1,8 @@
 """Turn the ticked candidate list into the recall benchmark. Usage: python scripts/make_gold.py
 
 Reads eval/gold_candidates.csv, where someone filled in `eligible_yes_no` (yes/no) and
-`track` (resistance, omics or both), from the top downwards. Takes the first 80 eligible
-papers and writes eval/gold.csv, split at random (fixed seed) into 50 "tune" and 30 "test",
+`track` (resistance, omics or both), from the top downwards. Takes the first 67 eligible
+papers and writes eval/gold.csv, split at random (fixed seed) into 37 "tune" and 30 "test",
 with both tracks spread over both parts. Refuses to overwrite an existing benchmark.
 """
 import csv
@@ -12,7 +12,7 @@ import sys
 import store
 
 SEED = 20261224
-SIZE, N_TEST = 80, 30
+SIZE, N_TEST = 67, 30  # 80 were planned; the selection stopped at 67, so there are fewer to tune with
 EVAL = store.ROOT / "eval"
 TRACKS = ("resistance", "omics", "both")
 YES, NO = {"yes", "y", "是", "1"}, {"no", "n", "否", "0", ""}

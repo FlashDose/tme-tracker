@@ -90,6 +90,7 @@ Write a short English summary of this paper for graduate students, postdocs and 
 
 - Write 3 or 4 sentences, 60 to 110 words in total: what was found, how strong the evidence is (model systems, sample sizes and validation, only as stated), and why it matters for the field.
 - Every statement must be supported by the text. Copy numbers, gene names, cell types, cancer types and species exactly. Say "in mice" or "in cell lines" only when the text says so. Describe each compared group as the text does. Do not turn an association into a cause.
+- When a result rests on fewer patients than the study covers in total, give both numbers and say in a few words why they differ, if the text says so (for example: 282 patients in six cohorts; survival analysed in the authors' own 54 with complete follow-up).
 - If the text gives only an abstract, do not describe methods or sample sizes it does not mention.
 - Use your own words. Do not reuse any run of 8 or more words from the paper, except names of genes, drugs, methods and datasets.
 - Mention a limitation only if the paper itself names it. Do not infer one from the design or the sample size.
