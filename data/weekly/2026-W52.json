@@ -1,0 +1,124 @@
+{
+ "from": "2026-12-21",
+ "generated_at": "2026-12-23T15:25:11Z",
+ "model": "deepseek-flash",
+ "new": 214,
+ "picks": [
+  "10.1016/j.xjidi.2026.100556",
+  "10.34133/cancomm.0085",
+  "10.34133/cancomm.0077",
+  "10.1002/advs.79118",
+  "10.1002/advs.79129",
+  "10.1002/advs.79355",
+  "10.1007/s00262-026-04556-z",
+  "10.1038/s41698-026-01687-5",
+  "10.1007/s00262-026-04519-4",
+  "10.1016/j.mtbio.2026.103925",
+  "10.1016/j.omton.2026.201383",
+  "10.1126/sciadv.aeh6188",
+  "10.1136/jitc-2026-015297",
+  "10.1136/jitc-2026-015935",
+  "10.1136/jitc-2026-015936",
+  "10.1186/s12931-026-03973-z",
+  "10.1186/s13578-026-01653-5",
+  "10.1007/s13402-026-01303-5",
+  "10.1016/j.bcp.2026.118751",
+  "10.1136/jitc-2026-016058",
+  "10.1186/s12967-026-09023-y",
+  "10.1186/s13578-026-01661-5",
+  "10.1002/advs.79383",
+  "10.1002/biof.70182",
+  "10.1136/jitc-2026-017040",
+  "10.1158/1078-0432.ccr-26-2645",
+  "10.1158/2159-8290.cd-26-0918",
+  "10.1186/s12967-026-09031-y",
+  "10.1186/s40478-026-02431-7",
+  "10.3389/fimmu.2026.2002677",
+  "10.64898/2026.12.12.773424",
+  "10.1002/cam4.72599",
+  "10.1016/j.canlet.2026.219038",
+  "10.1096/fj.202603121rr",
+  "10.1136/jitc-2026-015494",
+  "10.1136/jitc-2026-016145",
+  "10.3389/fimmu.2026.1875910",
+  "10.64898/2026.12.16.774533",
+  "10.1007/s13402-026-01283-6",
+  "10.1016/j.biomaterials.2026.124837",
+  "10.1158/0008-5472.can-26-2402",
+  "10.1158/2326-6066.cir-26-0803",
+  "10.1186/s12014-026-09629-w",
+  "10.64898/2026.12.13.773601"
+ ],
+ "preprints": [
+  "10.64898/2026.12.12.773424",
+  "10.64898/2026.12.16.774533",
+  "10.64898/2026.12.13.773601"
+ ],
+ "sections": {
+  "omics": [
+   {
+    "en": "Two papers this week link SPP1-associated macrophages to distinct tumor contexts: in papillary thyroid carcinoma SLC16A3+ macrophages express more SPP1, and in bladder cancer SPP1-associated macrophages mark the T1 vascular–immune transition.",
+    "papers": [
+     "10.34133/cancomm.0085",
+     "10.1186/s12967-026-09023-y"
+    ],
+    "zh": "本周有两篇论文将SPP1相关巨噬细胞与不同的肿瘤情境联系起来：在甲状腺乳头状癌中，SLC16A3+巨噬细胞表达更多的SPP1；在膀胱癌中，SPP1相关巨噬细胞标志着T1血管–免疫转换。"
+   },
+   {
+    "en": "Two papers this week describe POSTN+ fibroblast states: in lung adenocarcinoma a tumor-enriched C1 POSTN+ subset has high CAF activation scores, and in neuroblastoma POSTN+ CAFs form an oncofetal niche with C1q-expressing monocyte-derived macrophages.",
+    "papers": [
+     "10.3389/fimmu.2026.2002677",
+     "10.64898/2026.12.16.774533"
+    ],
+    "zh": "本周有两篇论文描述了POSTN+成纤维细胞状态：在肺腺癌中，一个肿瘤富集的C1 POSTN+亚群具有高CAF激活评分；在神经母细胞瘤中，POSTN+ CAF与表达C1q的单核细胞衍生巨噬细胞共同形成肿瘤–胚胎生态位。"
+   },
+   {
+    "en": "B cells show opposing roles: in pancreatic ductal adenocarcinoma they expand IL-4+ Th2 cells linked to fibroblast glycolysis and fibrosis, whereas in oral cancer memory B-cell density and plasmablast influx associate with better survival and checkpoint inhibitor response.",
+    "papers": [
+     "10.34133/cancomm.0077",
+     "10.1136/jitc-2026-015494"
+    ],
+    "zh": "B细胞表现出相反的作用：在胰腺导管腺癌中，它们扩增与成纤维细胞糖酵解和纤维化相关的IL-4+ Th2细胞；而在口腔癌中，记忆B细胞密度和浆母细胞流入与更好的生存和检查点抑制剂应答相关。"
+   },
+   {
+    "en": "SELENOP+ macrophages are linked to RSL3 and IKE resistance in lung squamous cell carcinoma, FAPα+ CAFs are linked to docetaxel resistance via IL-6/STAT3 in triple-negative breast cancer, and macrophage-organoid co-culture reduced 5-FU sensitivity in colorectal cancer.",
+    "papers": [
+     "10.1002/advs.79118",
+     "10.1016/j.mtbio.2026.103925",
+     "10.1016/j.bcp.2026.118751"
+    ],
+    "zh": "SELENOP+巨噬细胞与肺鳞状细胞癌中对RSL3和IKE的耐药相关，FAPα+ CAF在三阴性乳腺癌中通过IL-6/STAT3与多西他赛耐药相关，而巨噬细胞–类器官共培养降低了结直肠癌对5-FU的敏感性。"
+   }
+  ],
+  "resistance": [
+   {
+    "en": "In hepatocellular carcinoma and esophageal squamous cell carcinoma, tumor-cell PLCG2, CYP2S1 and NAGS programs promote myeloid recruitment or immunosuppression and are linked to checkpoint blockade resistance.",
+    "papers": [
+     "10.1002/advs.79355",
+     "10.1007/s00262-026-04556-z",
+     "10.1136/jitc-2026-015936"
+    ],
+    "zh": "在肝细胞癌和食管鳞状细胞癌中，肿瘤细胞的PLCG2、CYP2S1和NAGS程序促进髓系细胞募集或免疫抑制，并与checkpoint blockade耐药相关。"
+   },
+   {
+    "en": "In hepatocellular carcinoma, oral squamous cell carcinoma and bladder cancer, intratumoral tertiary lymphoid structures, CXCL13+ T follicular helper cells and B-cell/plasma-cell infiltration associate with better treatment response or survival.",
+    "papers": [
+     "10.1186/s12967-026-09023-y",
+     "10.1186/s12967-026-09031-y",
+     "10.1136/jitc-2026-015494"
+    ],
+    "zh": "在肝细胞癌、口腔鳞状细胞癌和膀胱癌中，瘤内三级淋巴结构、CXCL13+ T滤泡辅助细胞以及B细胞/浆细胞浸润与更好的治疗反应或生存相关。"
+   },
+   {
+    "en": "Two early-phase trials in microsatellite stable metastatic colorectal cancer and metastatic pancreatic ductal adenocarcinoma reported systemic immune changes despite median PFS around 2.9 months or no objective responses.",
+    "papers": [
+     "10.1136/jitc-2026-015935",
+     "10.1158/1078-0432.ccr-26-2645"
+    ],
+    "zh": "两项针对微卫星稳定转移性结直肠癌和转移性胰腺导管腺癌的早期试验报告了系统性免疫变化，尽管中位PFS约为2.9个月或没有客观缓解。"
+   }
+  ]
+ },
+ "to": "2026-12-27",
+ "week": "2026-W52"
+}
