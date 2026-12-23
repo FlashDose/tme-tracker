@@ -1,9 +1,11 @@
 import json
 import os
+import socket
 import threading
 import time
 import traceback
 import unittest
+import urllib.error
 from datetime import timedelta
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from unittest import mock
@@ -117,14 +119,25 @@ class RequestTest(OfflineTestCase):
         self.assertEqual(ask(c), "{}")
         self.assertEqual(clock.slept, [2])
 
-    def test_5xx_timeout_and_connection_errors_retry_three_times(self):
-        for failure in ((503, b"oops"), TimeoutError(), ConnectionResetError()):
+    def test_errors_that_cost_nothing_retry_three_times(self):
+        for failure in ((503, b"oops"), ConnectionRefusedError(), socket.gaierror(),
+                        urllib.error.URLError(socket.gaierror())):
             clock = Clock()
             c = client(sequence(failure, failure, failure, failure), clock)
             with self.assertRaises(llm.LLMError) as error:
                 ask(c)
             self.assertTrue(error.exception.transient)
             self.assertEqual((len(c.transport.requests), clock.slept), (4, [2, 4, 8]))
+            self.assertEqual(c.total_cost(), 0)
+
+    def test_errors_that_may_have_cost_money_retry_once(self):
+        for failure in (TimeoutError(), ConnectionResetError(), urllib.error.URLError(TimeoutError())):
+            clock = Clock()
+            c = client(sequence(failure, failure), clock)
+            with self.assertRaises(llm.LLMError) as error:
+                ask(c)
+            self.assertTrue(error.exception.transient)
+            self.assertEqual((len(c.transport.requests), clock.slept), (2, [2]))
 
     def test_many_failures_in_a_row_stop_the_run(self):
         c = client(lambda r: (500, b""))
@@ -192,6 +205,33 @@ class UsageTest(OfflineTestCase):
         c = client(sequence((500, json.dumps({"usage": USAGE}).encode()), reply("{}")))
         ask(c)
         self.assertEqual(self.rows()[0]["calls"], 2)
+
+    def test_request_with_unknown_outcome_is_booked_at_its_largest_cost(self):
+        for failure in (TimeoutError(), ConnectionResetError(), reply("{}", usage=None)):
+            llm.usage_path().unlink(missing_ok=True)
+            c = client(sequence(failure, reply("{}")))
+            ask(c, model=c.strong, max_tokens=16000)
+            row, = self.rows()
+            confirmed = (100 * 0.022 + 1000 * 0.66 + 200 * 1.98) / 1e6
+            self.assertEqual(row["unconfirmed_calls"], 1)
+            self.assertGreaterEqual(row["unconfirmed_cost"], 16000 * 1.98 / 1e6)
+            paid = 0 if isinstance(failure, tuple) else confirmed
+            self.assertAlmostEqual(row["cost"], paid + row["unconfirmed_cost"])
+
+    def test_unconfirmed_cost_counts_toward_the_cap(self):
+        c = client(lambda r: (_ for _ in ()).throw(TimeoutError()), prices=prices(build_cap=0.05))
+        with self.assertRaises(llm.StopRun) as stop:
+            ask(c, model=c.strong, max_tokens=16000)
+        self.assertEqual((stop.exception.reason, len(c.transport.requests)), ("budget", 1))
+
+    def test_lost_ledger_stops_calls_when_papers_were_already_processed(self):
+        store.save_papers({"10.1/a": {"doi": "10.1/a", "relevance": {"relevant": True}}})
+        c = client(lambda r: reply("{}"))
+        with self.assertRaises(llm.StopRun) as stop:
+            ask(c)
+        self.assertEqual((stop.exception.reason, c.transport.requests), ("config", []))
+        store.save_papers({"10.1/a": {"doi": "10.1/a"}})  # nothing processed yet: a first run
+        ask(client(lambda r: reply("{}")))
 
     def seed(self, cost, phase, date="2026-12-01"):
         store.save_json(llm.usage_path(), {"records": [{"date": date, "phase": phase, "cost": cost}]})
@@ -282,6 +322,10 @@ class Handler(BaseHTTPRequestHandler):
                     self.wfile.write(b"\n")
                     self.wfile.flush()
                     time.sleep(0.1)
+            if self.path == "/stall":  # part of an answer, then silence
+                self.wfile.write(b'{"ok"')
+                self.wfile.flush()
+                time.sleep(2)
             self.wfile.write(b'{"ok": 1}')
         except OSError:
             pass
@@ -317,6 +361,17 @@ class TransportTest(unittest.TestCase):
         start = time.monotonic()
         self.assertRaises(TimeoutError, self.post, "/slow", 0.4)
         self.assertLess(time.monotonic() - start, 1.5)
+
+    def test_total_timeout_when_the_answer_stalls(self):
+        start = time.monotonic()
+        with mock.patch.object(llm, "READ_TIMEOUT", 0.3):
+            self.assertRaises((TimeoutError, socket.timeout), self.post, "/stall", 0.6)
+        self.assertLess(time.monotonic() - start, 1.5)
+
+    def test_longest_request_ends_before_the_peak(self):
+        margin = store.load_json(llm.PRICES, None)["stop_minutes_before_peak"] * 60
+        # connecting (two addresses), waiting for the headers, or one last read after the deadline
+        self.assertLess(max(3 * llm.READ_TIMEOUT, llm.TIMEOUT) + llm.READ_TIMEOUT, margin)
 
 
 if __name__ == "__main__":

@@ -6,7 +6,8 @@ Usage: python scripts/fetch.py [--days N] [--only pubmed,preprint,crossref] [--f
 Every source runs on its own copy of the data, so a failed one changes nothing and does
 not stop the others. Without --days, a source looks back "days since its last success + 3"
 (at least 7), so an outage is caught up automatically.
-Exit code: 0 when at least one source worked (failures are printed), 1 when all failed.
+Exit code: 0 when at least one source worked (failures are printed), 1 when all failed,
+4 when another fetch or scoring process is running.
 """
 import argparse
 import copy
@@ -95,6 +96,15 @@ def main(argv=None):
     args = parse_args(argv)
     if args.check:
         return check()
+    try:
+        with store.exclusive():
+            return run(args)
+    except store.Busy as e:
+        print(e)
+        return 4
+
+
+def run(args):
     cfg = store.load_json(store.ROOT / "config" / "queries.json", None)
     papers, abstracts = store.load_papers(), store.load_abstracts()
     states = store.load_json(sources_path(), {})

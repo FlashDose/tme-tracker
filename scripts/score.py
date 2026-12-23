@@ -5,7 +5,8 @@ Usage: python3 scripts/score.py [--limit N] [--keys a,b] [--workers 6] [--estima
 
 Rules and prompts come from config/scoring.md. Every finished step is saved at once,
 so an interrupted run continues where it stopped without paying twice.
-Exit code 3 means the key or the balance needs attention; other stops exit with 0.
+Exit code 3 means the key, the balance or the settings need attention, 4 that another
+fetch or scoring process is running; other stops (peak hours, caps) exit with 0.
 """
 import argparse
 import json
@@ -30,6 +31,7 @@ NUMBERS = ("rules_version", "select_threshold", "third_run_gap", "signature_pena
 TRANSLATED = ("title", "summary") + CRITERIA
 SKIP_TYPES = {"Published Erratum", "Retraction Notice", "Retraction of Publication", "Comment"}
 REVIEW_TYPES = {"Review", "Systematic Review", "Meta-Analysis"}
+NEWS_TYPES = {"News", "Editorial"}  # listed as "other" without asking a model
 MAX_ATTEMPTS = 5
 MAX_REASON = 400
 MAX_TOKENS = {"relevance": 2000, "score": 16000, "summary": 2000, "translate": 2500}
@@ -307,6 +309,8 @@ def candidates(papers, keys=None, rescore=False):
     for key, paper in papers.items():
         if (keys is not None and key not in keys) or SKIP_TYPES & set(paper.get("types") or []):
             continue
+        if paper.get("retracted") or store.is_duplicate(paper, papers):
+            continue
         status = paper.get("status") or "pending"
         retry = status == "error" and (paper.get("error") or {}).get("attempts", 0) < MAX_ATTEMPTS
         if rescore or status == "pending" or retry:
@@ -370,10 +374,35 @@ def main(argv=None, client=None, log=print):
     if args.workers < 1 or (args.limit is not None and args.limit < 0):
         ap.error("--workers 至少为 1，--limit 不能为负")
 
+    if args.estimate:
+        return run(args, client, log)
+    try:
+        with store.exclusive():
+            return run(args, client, log)
+    except store.Busy as e:
+        log(str(e))
+        return 4
+
+
+def settle_news(papers):
+    """News and editorials need no model; they have no abstract to read anyway."""
+    changed = False
+    for paper in papers.values():
+        if NEWS_TYPES & set(paper.get("types") or []) and paper.get("status") in ("pending", "error"):
+            paper.update(kind="other", status="unscored")
+            paper.pop("error", None)
+            changed = True
+    if changed:
+        store.save_papers(papers)
+
+
+def run(args, client, log):
     numbers, prompts = load_rules()
     tracks = set(store.load_json(QUERIES, None)["tracks"])
     client = client or llm_module.LLM(ignore_peak=args.ignore_peak, log=log)
     papers = store.load_papers()
+    if not args.estimate:
+        settle_news(papers)
     keys = None
     if args.keys:
         keys = {k.strip().lower() for k in args.keys.split(",") if k.strip()}

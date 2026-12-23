@@ -14,9 +14,12 @@ Fields added for the extra sources:
   no_abstract_expired  status was set to "unscored" because no abstract arrived in time
 preprint_of and published_as are recomputed by link_preprints() on every run.
 """
+import contextlib
+import fcntl
 import json
 import os
 import re
+import time
 import unicodedata
 from datetime import date, timedelta
 from pathlib import Path
@@ -40,6 +43,31 @@ UNSCORED_AFTER_DAYS = 14
 PREPRINT_SERVERS = ("biorxiv", "medrxiv")
 # "RETRACTED"/"WITHDRAWN" in capitals, or followed by a colon or closing bracket.
 RETRACTED_TITLE = re.compile(r"^\s*\[?(?:(?:RETRACTED|WITHDRAWN)\b|(?i:retracted|withdrawn)(?i:\s+article)?\s*[:\]])")
+
+
+LOCK_WAIT = 60  # seconds to wait for another fetch or scoring process
+
+
+class Busy(Exception):
+    """Another process is working on data/."""
+
+
+@contextlib.contextmanager
+def exclusive():
+    """Let one process at a time change data/. The system drops the lock if the process dies."""
+    path = ABSTRACTS.parent / "lock"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w") as f:
+        deadline = time.monotonic() + LOCK_WAIT
+        while True:
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except BlockingIOError:
+                if time.monotonic() >= deadline:
+                    raise Busy("另一个抓取或打分程序正在运行，本次没有开始。等它结束后再试。") from None
+                time.sleep(0.5)
+        yield
 
 
 def load_json(path, default):

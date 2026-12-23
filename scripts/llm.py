@@ -19,8 +19,10 @@ import store
 PRICES = store.ROOT / "config" / "prices.json"
 ENV_FILE = store.ROOT / ".env"
 ENV_NAMES = ("LLM_BASE_URL", "LLM_API_KEY", "LLM_MODEL_FAST", "LLM_MODEL_STRONG")
-TIMEOUT = 300  # seconds per request; shorter than the margin before a peak
+TIMEOUT = 300  # seconds for a whole request, checked after every read
+READ_TIMEOUT = 120  # seconds for one wait; so no request outlasts the margin before a peak
 RETRIES = 3
+RETRIES_BILLED = 1  # after a failure that the service may still charge for
 MAX_FAILED_IN_A_ROW = 5  # requests that used up every retry; then the service is taken to be down
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
@@ -31,6 +33,14 @@ class StopRun(Exception):
     def __init__(self, reason, message=""):
         super().__init__(f"{reason}: {message}" if message else reason)
         self.reason = reason
+
+
+class SendError(Exception):
+    """One attempt failed. `billable`: the service may have done the work and charge for it."""
+
+    def __init__(self, message, billable):
+        super().__init__(message)
+        self.billable = billable
 
 
 class LLMError(Exception):
@@ -105,7 +115,7 @@ def http_transport(url, headers, body, timeout):
     deadline = time.monotonic() + timeout
     request = urllib.request.Request(url, body, headers, method="POST")
     try:
-        with urllib.request.build_opener(NoRedirect).open(request, timeout=timeout) as r:
+        with urllib.request.build_opener(NoRedirect).open(request, timeout=min(timeout, READ_TIMEOUT)) as r:
             chunks = []
             while True:
                 # The server may send blank keep-alive lines for a long time.
@@ -120,6 +130,12 @@ def http_transport(url, headers, body, timeout):
             return e.code, e.read()
         except (OSError, http.client.HTTPException):
             return e.code, b""
+
+
+def never_arrived(error):
+    """True when the request cannot have reached the service."""
+    cause = getattr(error, "reason", None) if isinstance(error, urllib.error.URLError) else error
+    return isinstance(cause, (ConnectionRefusedError, socket.gaierror))
 
 
 class LLM:
@@ -139,7 +155,11 @@ class LLM:
         self._reserved = 0.0
         self._failed_in_a_row = 0
         self._reminded = False
-        self._usage = store.load_json(usage_path(), {"records": []})
+        self._usage = store.load_json(usage_path(), None)
+        # Without the ledger the caps would start again from zero.
+        self._ledger_lost = self._usage is None and any(
+            p.get("relevance") or p.get("scores") for p in store.load_papers().values())
+        self._usage = self._usage or {"records": []}
 
     def next_allowed(self, now=None):
         now = now or self.clock()
@@ -163,6 +183,9 @@ class LLM:
         unpriced = [m for m in (self.fast, self.strong) if m not in self.prices["models"]]
         if unpriced:
             self._stop("config", "no price in config/prices.json for " + ", ".join(unpriced))
+        if self._ledger_lost:
+            self._stop("config", "data/usage.json is missing although papers were already processed; "
+                                 "restore it from git first")
         now = self.clock()
         if not self.ignore_peak and self.schedule.blocked(now):
             self._stop("peak", f"next allowed {self.schedule.next_allowed(now):%Y-%m-%d %H:%M} UTC")
@@ -192,7 +215,8 @@ class LLM:
             self._reserved += worst
         return worst
 
-    def _record(self, model, purpose, period, started, usage):
+    def _record(self, model, purpose, period, started, usage, unconfirmed=0.0):
+        """Add one request to the ledger. `unconfirmed`: assumed cost when the outcome is unknown."""
         def count(name):
             value = usage.get(name)
             return value if isinstance(value, int) else 0
@@ -201,7 +225,7 @@ class LLM:
         if "prompt_cache_hit_tokens" not in usage and "prompt_cache_miss_tokens" not in usage:
             miss = count("prompt_tokens")
         out = count("completion_tokens")
-        cost = self._cost(model, period, hit, miss, out)
+        cost = self._cost(model, period, hit, miss, out) + unconfirmed
         key = {"date": started.strftime("%Y-%m-%d"), "model": model, "purpose": purpose,
                "period": period, "phase": self.phase}
         stamp = started.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -217,6 +241,9 @@ class LLM:
             row["cache_miss_tokens"] += miss
             row["completion_tokens"] += out
             row["cost"] = round(row["cost"] + cost, 8)
+            if unconfirmed:
+                row["unconfirmed_calls"] = row.get("unconfirmed_calls", 0) + 1
+                row["unconfirmed_cost"] = round(row.get("unconfirmed_cost", 0) + unconfirmed, 8)
             row["first_call"], row["last_call"] = min(row["first_call"], stamp), max(row["last_call"], stamp)
             self.spent_now += cost
             store.save_json(usage_path(), self._usage)
@@ -228,22 +255,26 @@ class LLM:
                    "response_format": {"type": "json_object"},
                    "thinking": {"type": "enabled" if thinking else "disabled"}}
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8", "replace")
-        for attempt in range(RETRIES + 1):
+        attempt = 0
+        while True:
             self.check()
             started = self.clock()
             period = "peak" if self.schedule.is_peak(started) else "off_peak"
             # A token is at least one byte, so the body length bounds the input tokens.
             worst = self._reserve(model, period, len(body), max_tokens, started)
             try:
-                content, problem = self._send(body, model, purpose, period, started)
+                content = self._send(body, model, purpose, period, started, worst)
+                self._failed_in_a_row = 0
+                return content
+            except SendError as e:
+                problem, billable = str(e), e.billable
             finally:
                 with self._lock:
                     self._reserved -= worst
-            if problem is None:
-                self._failed_in_a_row = 0
-                return content
-            if attempt < RETRIES:
-                self.sleep(2 ** (attempt + 1))
+            attempt += 1
+            if attempt > (RETRIES_BILLED if billable else RETRIES):
+                break
+            self.sleep(2 ** attempt)
         with self._lock:
             self._failed_in_a_row += 1
             down = self._failed_in_a_row >= MAX_FAILED_IN_A_ROW
@@ -251,22 +282,27 @@ class LLM:
             self._stop("unavailable", f"{MAX_FAILED_IN_A_ROW} requests in a row failed, last: {problem}")
         raise LLMError(problem, transient=True)
 
-    def _send(self, body, model, purpose, period, started):
-        """(content, None) on success, (None, description) when worth retrying."""
+    def _send(self, body, model, purpose, period, started, worst):
+        """The content string, or SendError when another attempt is worthwhile."""
         url = self.settings["LLM_BASE_URL"].rstrip("/") + "/chat/completions"
         headers = {"Content-Type": "application/json",
                    "Authorization": "Bearer " + self.settings["LLM_API_KEY"]}
-        unsendable = None
+        unsendable = failure = None
         try:
             status, raw = self.transport(url, headers, body, TIMEOUT)
         except (TimeoutError, socket.timeout):
-            return None, "timeout"
+            failure = SendError("timeout", True)
         except (OSError, http.client.HTTPException) as e:
-            return None, "connection error: " + type(e).__name__
+            failure = SendError("connection error: " + type(e).__name__, not never_arrived(e))
         except Exception as e:
             unsendable = type(e).__name__
-        if unsendable:  # raised outside `except`: the original text could quote the request headers
+        # Raised outside `except`: the original text could quote the request headers.
+        if unsendable:
             self._stop("config", "request could not be sent: " + unsendable)
+        if failure:
+            if failure.billable:
+                self._record(model, purpose, period, started, {}, unconfirmed=worst)
+            raise failure
         try:
             data = json.loads(raw.decode("utf-8", "replace").strip())
         except ValueError:
@@ -274,13 +310,16 @@ class LLM:
         data = data if isinstance(data, dict) else {}
         if isinstance(data.get("usage"), dict):
             self._record(model, purpose, period, started, data["usage"])
+        elif status == 200:
+            self._record(model, purpose, period, started, {}, unconfirmed=worst)
         if status == 200:
             try:
-                return data["choices"][0]["message"]["content"] or "", None
+                return data["choices"][0]["message"]["content"] or ""
             except (KeyError, IndexError, TypeError):
-                return None, "unreadable response"
+                pass
+            raise SendError("unreadable response", True)
         if status == 429 or status >= 500:
-            return None, f"HTTP {status}"
+            raise SendError(f"HTTP {status}", False)
         if status in (401, 403):
             self._stop("auth", f"HTTP {status}")
         if status == 402:

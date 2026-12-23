@@ -107,12 +107,25 @@ class FlowTest(ScoreCase):
         self.add("10.1/a")
         self.add("10.1/b", types=["Review"], pmid="2", first_seen="2026-12-21")
         self.add("10.1/c", types=["Comment"], pmid="3")
+        self.add("10.1/d", types=["News"], pmid="4", abstract="")
+        self.add("10.1/e", types=["Editorial", "Journal Article"], pmid="5")
         no = dict(RELEVANT, relevant=False, sections=[])
         c, _ = self.run_score(Model(relevance=[no, RELEVANT]))
         self.assertEqual(self.steps(c), ["relevance", "relevance"])
         self.assertEqual(self.paper("10.1/a")["status"], "irrelevant")
         self.assertEqual((self.paper("10.1/b")["status"], self.paper("10.1/b")["kind"]), ("unscored", "review"))
         self.assertEqual(self.paper("10.1/c")["status"], "pending")
+        for key in ("10.1/d", "10.1/e"):  # settled without a call
+            self.assertEqual((self.paper(key)["status"], self.paper(key)["kind"]), ("unscored", "other"))
+
+    def test_retracted_papers_and_preprints_with_a_published_version_cost_nothing(self):
+        self.add("10.1/a", retracted=True)
+        self.add("10.1101/b", source="preprint", pmid="", preprint_of="10.1/c")
+        self.add("10.1/c", pmid="3", status="irrelevant")
+        c, _ = self.run_score()
+        self.assertEqual(c.transport.requests, [])
+        self.assertEqual((self.paper("10.1/a")["status"], self.paper("10.1101/b")["status"]),
+                         ("pending", "pending"))
 
     def test_no_material_stays_pending_without_calls(self):
         self.add(abstract="")
@@ -275,9 +288,21 @@ class StopTest(ScoreCase):
 
     def test_timeout_leaves_paper_pending(self):
         self.add()
-        self.run_score(Model(relevance=[TimeoutError()] * 4))
+        self.run_score(Model(relevance=[TimeoutError()] * 2))
         self.assertEqual(self.paper()["status"], "pending")
         self.assertNotIn("error", self.paper())
+
+
+    def test_second_process_does_not_start(self):
+        self.add()
+        with store.exclusive(), mock.patch.object(store, "LOCK_WAIT", 0):
+            c, code = self.run_score()
+            self.assertEqual((code, c.transport.requests), (4, []))
+            self.assertIn("另一个", "\n".join(self.lines))
+            _, code = self.run_score(None, "--estimate")  # read-only: needs no lock
+            self.assertEqual(code, 0)
+        _, code = self.run_score()  # released
+        self.assertEqual((code, self.paper()["status"]), (0, "scored"))
 
 
 class OptionTest(ScoreCase):
