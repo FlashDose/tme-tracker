@@ -11,11 +11,9 @@ Abstracts go to cache/ (git-ignored): they are never published.
 import argparse, json, os, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-PAPERS = ROOT / "data" / "papers.json"
-ABSTRACTS = ROOT / "cache" / "abstracts.json"
+import store
+
 API = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 
 
@@ -80,24 +78,13 @@ def parse(article):
     }, "\n".join(parts)
 
 
-def load(path):
-    return json.loads(path.read_text("utf-8")) if path.exists() else {}
-
-
-def save(path, data):
-    path.parent.mkdir(exist_ok=True)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
-    tmp.replace(path)
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=7, help="how many days to look back")
     days = ap.parse_args().days
     end = date.today() + timedelta(days=1)  # PubMed may already be on tomorrow's date
     start = date.today() - timedelta(days=days)
-    cfg = load(ROOT / "config" / "queries.json")
+    cfg = store.load_json(store.ROOT / "config" / "queries.json", None)
 
     tracks = {}
     for name in cfg["tracks"]:
@@ -106,26 +93,22 @@ def main():
         for pmid in found:
             tracks.setdefault(pmid, []).append(name)
 
-    papers, abstracts = load(PAPERS), load(ABSTRACTS)
-    before, pmids, parsed = len(papers), list(tracks), set()
+    papers, abstracts = store.load_papers(), store.load_abstracts()
+    new, pmids, parsed = 0, list(tracks), set()
     for i in range(0, len(pmids), 200):
         root = ET.fromstring(call("efetch.fcgi", {"db": "pubmed", "id": ",".join(pmids[i:i + 200]), "retmode": "xml"}))
         for article in root.findall("PubmedArticle"):
             paper, abstract = parse(article)
-            key = paper["doi"] or "pmid:" + paper["pmid"]
-            if paper["doi"] and "pmid:" + paper["pmid"] in papers:  # DOI was added later
-                papers[key] = papers.pop("pmid:" + paper["pmid"])
-                abstracts.pop("pmid:" + paper["pmid"], None)
-            old = papers.get(key, {})
-            paper["tracks"] = sorted(tracks[paper["pmid"]])
-            paper["first_seen"] = old.get("first_seen", date.today().isoformat())
-            papers[key] = {**old, **paper}
-            abstracts[key] = abstract
+            paper["tracks"], paper["source"] = tracks[paper["pmid"]], "pubmed"
+            key, is_new = store.merge(papers, paper, abstracts=abstracts)
+            if abstract or key not in abstracts:  # never replace an abstract with nothing
+                abstracts[key] = abstract
+            new += is_new
             parsed.add(paper["pmid"])
     missing = [p for p in pmids if p not in parsed]
-    save(PAPERS, papers)
-    save(ABSTRACTS, abstracts)
-    print(f"unique {len(pmids)}, new {len(papers) - before}, total {len(papers)}, not parsed {len(missing)} {missing[:5]}")
+    store.save_papers(papers)
+    store.save_abstracts(abstracts)
+    print(f"unique {len(pmids)}, new {new}, total {len(papers)}, not parsed {len(missing)} {missing[:5]}")
 
 
 if __name__ == "__main__":

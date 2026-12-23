@@ -18,6 +18,8 @@
   "journal": "Ann Clin Transl Neurol",
   "pmcid": "PMC13884347",
   "pmid": "43209321",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Identifying Glycolysis-Lactylation-Related Prognostic Genes in Glioblastoma via Multi-Omics Study.",
   "tracks": [
    "omics"
@@ -49,6 +51,8 @@
   "journal": "Adv Mater",
   "pmcid": "",
   "pmid": "43194710",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Self-Cascade High-Entropy Nanozymes Sensitized by Oxygen Vacancy-Doped MnO2 for Tumor-Specific Cuproptosis and cGAS-STING Multi-pathway Co-Activation Radio-Immunotherapy.",
   "tracks": [
    "resistance"
@@ -74,6 +78,8 @@
   "journal": "Adv Sci (Weinh)",
   "pmcid": "PMC13889907",
   "pmid": "43218767",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Biologically Informed Deep Learning Framework Decoding Immune Cell Differentiation for Patient Representation.",
   "tracks": [
    "omics"
@@ -102,6 +108,8 @@
   "journal": "Adv Sci (Weinh)",
   "pmcid": "PMC13875133",
   "pmid": "43194778",
+  "source": "pubmed",
+  "status": "pending",
   "title": "SELENOP+ Macrophages Drive Ferroptosis Resistance in Lung Squamous Cell Carcinoma via Phospholipid Metabolic Rewiring and Selenoprotein Signaling.",
   "tracks": [
    "omics"
@@ -135,6 +143,8 @@
   "journal": "Adv Sci (Weinh)",
   "pmcid": "PMC13889633",
   "pmid": "43218185",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m7G Reprogramming.",
   "tracks": [
    "omics"
@@ -169,6 +179,8 @@
   "journal": "Adv Sci (Weinh)",
   "pmcid": "PMC13875144",
   "pmid": "43194791",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Tumor Margin-Enriched PLCG2 Shapes an Immunosuppressive Microenvironment by Regulating CD36+ Macrophages.",
   "tracks": [
    "resistance"
@@ -208,6 +220,8 @@
   "journal": "Adv Sci (Weinh)",
   "pmcid": "PMC13889692",
   "pmid": "43218262",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Hypobaric Hypoxia Suppresses Tumor Growth Associated With Tricarboxylic Acid Cycle Remodeling and HIF-1α Suppression.",
   "tracks": [
    "omics"
@@ -232,6 +246,8 @@
   "journal": "Biofactors",
   "pmcid": "",
   "pmid": "43196245",
+  "source": "pubmed",
+  "status": "pending",
   "title": "ENPP1 Suppresses cGAMP-STING-Dependent CD8+ T-Cell Immunity and Limits Anti-PD-1 Efficacy in Triple-Negative Breast Cancer.",
   "tracks": [
    "omics"
@@ -254,6 +270,8 @@
   "journal": "Cancer Med",
   "pmcid": "PMC13878454",
   "pmid": "43200845",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Single-Cell and Bulk Transcriptomic Analyses of Cholesterol Metabolism-Related Genes With T-Cell States and a Prognostic Three-Gene Signature in Gastric Cancer.",
   "tracks": [
    "omics"
@@ -279,6 +297,8 @@
   "journal": "Cancer Med",
   "pmcid": "PMC13878540",
   "pmid": "43202365",
+  "source": "pubmed",
+  "status": "pending",
   "title": "CAR-T Cell Therapy in Pediatric CNS Tumors: Integrating Tumor Microenvironment and Molecular Biomarkers for Personalized Immunotherapy.",
   "tracks": [
    "resistance"
@@ -306,6 +326,8 @@
   "journal": "Cancer Med",
   "pmcid": "PMC13890371",
   "pmid": "43219786",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Proteomics and Single-Cell RNA Sequencing Reveal the Antitumor Mechanisms of Artesunate and Trametinib Combination Therapy in the KRAS-Mutant Lung Cancer Microenvironment.",
   "tracks": [
    "omics"
@@ -331,6 +353,8 @@
   "journal": "Cell Biol Int",
   "pmcid": "",
   "pmid": "43224896",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Tumor-Associated Macrophage-Mediated Radiotherapy Resistance in Hepatocellular Carcinoma.",
   "tracks": [
    "resistance"
@@ -353,6 +377,8 @@
   "journal": "Clin Transl Med",
   "pmcid": "PMC13892875",
   "pmid": "43221971",
+  "source": "pubmed",
+  "status": "pending",
   "title": "From surveillance to exhaustion: An evolutionary framework for immune-cell fate transitions in the tumour microenvironment.",
   "tracks": [
    "resistance"
@@ -379,6 +405,8 @@
   "journal": "J Extracell Vesicles",
   "pmcid": "PMC13881640",
   "pmid": "43206333",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Proteomics of CA125+ Extracellular Vesicles From Human Plasma for Stratified Diagnosis of Ovarian Cancer.",
   "tracks": [
    "omics"
@@ -404,6 +432,8 @@
   "journal": "MedComm (2020)",
   "pmcid": "PMC13878256",
   "pmid": "43208113",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Gliomas: Epidemiology, Etiology, Classification, Signal Pathways, and Therapy.",
   "tracks": [
    "omics",
@@ -424,6 +454,8 @@
   "journal": "J Pathol",
   "pmcid": "",
   "pmid": "43202535",
+  "source": "pubmed",
+  "status": "pending",
   "title": "FOXC2 transcription factor-driven remodeling of the tumor immune microenvironment: novel insights into the polarization of tumor-associated macrophages†.",
   "tracks": [
    "resistance"
@@ -448,7 +480,33 @@
   "journal": "Small",
   "pmcid": "",
   "pmid": "43217028",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Ginseng Exosome-Capped Gold Nanocluster-siCD47 Complex for Lung Cancer Immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1007/s00262-026-04519-4": {
+  "authors": [
+   "Zhang",
+   "Chen",
+   "Mu",
+   "Hou",
+   "Zhang"
+  ],
+  "doi": "10.1007/s00262-026-04519-4",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "Cancer Immunol Immunother",
+  "pmcid": "",
+  "pmid": "43226842",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Radiotherapy drives PD-1 expression on monocytes to attenuate anti-tumor immunity.",
   "tracks": [
    "resistance"
   ],
@@ -475,6 +533,8 @@
   "journal": "Cancer Immunol Immunother",
   "pmcid": "PMC13870004",
   "pmid": "43187790",
+  "source": "pubmed",
+  "status": "pending",
   "title": "CYP2S1: a novel regulator of PMN-MDSC recruitment and immunotherapy resistance in esophageal squamous cell carcinoma.",
   "tracks": [
    "omics",
@@ -499,6 +559,8 @@
   "journal": "Cancer Immunol Immunother",
   "pmcid": "PMC13877798",
   "pmid": "43199671",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Decoding macrophage polarization heterogeneity in post-chemotherapy AML microenvironments.",
   "tracks": [
    "omics"
@@ -524,6 +586,8 @@
   "journal": "J Cancer Res Clin Oncol",
   "pmcid": "",
   "pmid": "43222085",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrated single-cell and spatial transcriptomic analysis characterizes a TNBC-enriched EP5-associated malignant epithelial program and prioritizes REEP4 in breast cancer.",
   "tracks": [
    "omics"
@@ -548,6 +612,8 @@
   "journal": "Clin Exp Med",
   "pmcid": "PMC13877759",
   "pmid": "43197047",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Tumor organoids: bridging models and medicine.",
   "tracks": [
    "resistance"
@@ -570,6 +636,8 @@
   "journal": "Dig Dis Sci",
   "pmcid": "",
   "pmid": "43190837",
+  "source": "pubmed",
+  "status": "pending",
   "title": "USP9X Deubiquitinating SATB1 to Promote Fatty Acid Oxidation-Driven M2 Macrophage Polarization in Gastric Cancer.",
   "tracks": [
    "omics"
@@ -592,6 +660,8 @@
   "journal": "Curr Treat Options Oncol",
   "pmcid": "",
   "pmid": "43193763",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Beyond the Scalpel: Non-Surgical Management of Gallbladder Cancer-from Risk Stratification to Precision Therapeutics.",
   "tracks": [
    "resistance"
@@ -614,6 +684,8 @@
   "journal": "Med Oncol",
   "pmcid": "",
   "pmid": "43203402",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Circular RNAs (circRNAs) in cancer immunotherapy: immune sensing, T-cell programming, and translational opportunities.",
   "tracks": [
    "resistance"
@@ -636,6 +708,8 @@
   "journal": "Med Oncol",
   "pmcid": "",
   "pmid": "43216083",
+  "source": "pubmed",
+  "status": "pending",
   "title": "African ancestry and the prostate cancer immune microenvironment: evidence, mechanistic hypotheses, and implications for immunotherapy.",
   "tracks": [
    "omics"
@@ -659,6 +733,8 @@
   "journal": "Clin Transl Oncol",
   "pmcid": "",
   "pmid": "43197379",
+  "source": "pubmed",
+  "status": "pending",
   "title": "The immunometabolic-epigenetic triad in colorectal carcinogenesis: from active precancerous niche reprogramming to active liquid biopsy and targeted interception.",
   "tracks": [
    "omics",
@@ -693,6 +769,8 @@
   "journal": "Interdiscip Sci",
   "pmcid": "",
   "pmid": "43197155",
+  "source": "pubmed",
+  "status": "pending",
   "title": "TabPFN-Based Cross-Platform Transcriptomic Classification and Candidate Biomarker Prioritization in Lung Adenocarcinoma.",
   "tracks": [
    "omics"
@@ -718,6 +796,8 @@
   "journal": "Cell Oncol (Dordr)",
   "pmcid": "PMC13886152",
   "pmid": "43210292",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Single-cell transcriptomic analysis uncovers metabolic reprogramming and tumor-immune-stroma interactions in testicular mixed germ cell tumors.",
   "tracks": [
    "omics"
@@ -749,6 +829,8 @@
   "journal": "Cell Oncol (Dordr)",
   "pmcid": "",
   "pmid": "43224141",
+  "source": "pubmed",
+  "status": "pending",
   "title": "PLA2G2A drives gallbladder cancer progression by enhancing stemness and tumor immune suppression.",
   "tracks": [
    "omics"
@@ -780,6 +862,8 @@
   "journal": "Acta Biomater",
   "pmcid": "",
   "pmid": "43205687",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Engineering hydrogel-based immunomodulatory adjuvants to reverse breast cancer immunosuppression.",
   "tracks": [
    "resistance"
@@ -809,6 +893,8 @@
   "journal": "Asian J Pharm Sci",
   "pmcid": "PMC13889536",
   "pmid": "43219778",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Sequential-releasing nanoparticles for PD-L1+ efflux extracellular vesicle blocking-primed chemo-immunotherapy against triple-negative breast cancer.",
   "tracks": [
    "resistance"
@@ -831,8 +917,36 @@
   "journal": "Biochim Biophys Acta Rev Cancer",
   "pmcid": "",
   "pmid": "43211697",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Bispecific antibody co-targeting TGF-β/PD-L1: Mechanisms, engineering strategies, and preclinical insights.",
   "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.bbcan.2026.189767": {
+  "authors": [
+   "Yang",
+   "Zhu",
+   "Deng",
+   "Jiang",
+   "Miao"
+  ],
+  "doi": "10.1016/j.bbcan.2026.189767",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "Biochim Biophys Acta Rev Cancer",
+  "pmcid": "",
+  "pmid": "43228301",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Validation, challenge, and reconstruction: A re-examination of HGSOC progression models through scRNA-seq and ST.",
+  "tracks": [
+   "omics",
    "resistance"
   ],
   "types": [
@@ -860,6 +974,8 @@
   "journal": "Biochem Pharmacol",
   "pmcid": "",
   "pmid": "43217983",
+  "source": "pubmed",
+  "status": "pending",
   "title": "FAPα-positive cancer-associated fibroblasts promote tumor progression and docetaxel resistance by inhibiting ferroptosis and apoptosis via the IL-6/STAT3 axis in triple-negative breast cancer.",
   "tracks": [
    "omics"
@@ -885,6 +1001,8 @@
   "journal": "Biomater Adv",
   "pmcid": "",
   "pmid": "43205342",
+  "source": "pubmed",
+  "status": "pending",
   "title": "A CD44-targeted dual-responsive nanoplatform for selective modulation of senescence-associated B cells and enhanced cancer therapy.",
   "tracks": [
    "omics"
@@ -910,6 +1028,8 @@
   "journal": "Biomaterials",
   "pmcid": "",
   "pmid": "43198190",
+  "source": "pubmed",
+  "status": "pending",
   "title": "In situ-sprayed gel-mediated macrophage reprogramming potentiates PD-1 blockade for postsurgical OSCC treatment.",
   "tracks": [
    "omics"
@@ -940,6 +1060,8 @@
   "journal": "Cancer Lett",
   "pmcid": "",
   "pmid": "43198898",
+  "source": "pubmed",
+  "status": "pending",
   "title": "A lipid-driven macrophage-cancer cell crosstalk promotes lymph node metastasis in gallbladder carcinoma via the IGF2-INHBA axis.",
   "tracks": [
    "omics"
@@ -966,12 +1088,35 @@
   "journal": "Cancer Lett",
   "pmcid": "",
   "pmid": "43205815",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Akkermansia muciniphila extracellular vesicles suppress immune exclusion by disrupting the extracellular matrix via the glycolysis-Piezo1 axis.",
   "tracks": [
    "omics"
   ],
   "types": [
    "Journal Article"
+  ]
+ },
+ "10.1016/j.canlet.2026.219054": {
+  "authors": [
+   "Zhang",
+   "Chen"
+  ],
+  "doi": "10.1016/j.canlet.2026.219054",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "Cancer Lett",
+  "pmcid": "",
+  "pmid": "43228034",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Letter to the Editor on: \"MDK+ cancer-associated fibroblasts promote immunotherapy resistance through mitochondrial reprogramming in breast cancer\".",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Letter"
   ]
  },
  "10.1016/j.cellsig.2026.113083": {
@@ -992,6 +1137,8 @@
   "journal": "Cell Signal",
   "pmcid": "",
   "pmid": "43216704",
+  "source": "pubmed",
+  "status": "pending",
   "title": "ELOB (TCEB2) promotes aggressive phenotypes in pancreatic ductal adenocarcinoma and is regulated by SPP1-responsive receptor signaling.",
   "tracks": [
    "omics"
@@ -1011,6 +1158,8 @@
   "journal": "Comput Biol Chem",
   "pmcid": "",
   "pmid": "43192269",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Single-cell-informed prognostic modeling links CD8+ T-cell exhaustion and an immune-desert-like transcriptomic phenotype in cervical squamous cell carcinoma.",
   "tracks": [
    "omics"
@@ -1039,6 +1188,8 @@
   "journal": "Cancer Pathog Ther",
   "pmcid": "PMC13886312",
   "pmid": "43217055",
+  "source": "pubmed",
+  "status": "pending",
   "title": "MicroRNA (miRNA) dysregulation in virus-associated cancers: From molecular mechanisms to therapeutic breakthroughs.",
   "tracks": [
    "resistance"
@@ -1062,6 +1213,8 @@
   "journal": "ESMO Gastrointest Oncol",
   "pmcid": "PMC13884617",
   "pmid": "43214658",
+  "source": "pubmed",
+  "status": "pending",
   "title": "The overlooked host axis: biological sex, metabolic dysfunction and antitumor immunity in esophagogastric cancer.",
   "tracks": [
    "resistance"
@@ -1083,6 +1236,8 @@
   "journal": "ESMO Gastrointest Oncol",
   "pmcid": "PMC13884620",
   "pmid": "43214635",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Breaking the cold barrier: immunotherapy strategies in MSS/pMMR colon cancer.",
   "tracks": [
    "resistance"
@@ -1114,6 +1269,8 @@
   "journal": "Genes Dis",
   "pmcid": "PMC13889595",
   "pmid": "43225091",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Machine learning and single-cell approaches identify an NAD metabolism-related signature for predicting immunotherapy outcomes.",
   "tracks": [
    "omics"
@@ -1148,9 +1305,36 @@
   "journal": "Int J Biol Macromol",
   "pmcid": "",
   "pmid": "43205671",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Albumin-based glutathione-responsive nanoparticles with folate targeting for co-delivery of hesperidin and chlorin e6 against breast cancer.",
   "tracks": [
    "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.intimp.2026.117827": {
+  "authors": [
+   "Pan",
+   "Wang",
+   "Zhao",
+   "Zhu",
+   "Chen",
+   "Lin"
+  ],
+  "doi": "10.1016/j.intimp.2026.117827",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "Int Immunopharmacol",
+  "pmcid": "",
+  "pmid": "43227627",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Ginsenoside Rg3 suppresses vasculogenic mimicry in pancreatic cancer by inhibiting macrophage-derived ETS1-mediated WNT10A secretion.",
+  "tracks": [
+   "omics"
   ],
   "types": [
    "Journal Article"
@@ -1172,6 +1356,8 @@
   "journal": "Int Immunopharmacol",
   "pmcid": "",
   "pmid": "43223014",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Bavachin remodels the tumor microenvironment in triple-negative breast cancer with reduced predicted Ccl7-Ccr1 signaling between CAF_Sfrp2 and myeloid cells.",
   "tracks": [
    "omics"
@@ -1201,6 +1387,8 @@
   "journal": "Metabolism",
   "pmcid": "",
   "pmid": "43198778",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Indole-3-lactic acid suppresses triple-negative breast cancer via AHR-dependent and AHR-independent signaling pathways, and remodels the tumor microenvironment through tumor cell-derived CCL20.",
   "tracks": [
    "omics"
@@ -1231,6 +1419,8 @@
   "journal": "Mater Today Bio",
   "pmcid": "PMC13885127",
   "pmid": "43214836",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Reconstructing the colorectal cancer microenvironment through an integrated organoids-macrophages 3D model based on a patient-specific extracellular matrix hydrogel.",
   "tracks": [
    "omics"
@@ -1258,6 +1448,8 @@
   "journal": "Mater Today Bio",
   "pmcid": "PMC13889578",
   "pmid": "43225090",
+  "source": "pubmed",
+  "status": "pending",
   "title": "BIRC5 siRNA-encapsulated metal-phenolic nanodelivery system enhances ovarian cancer therapy by promoting apoptosis and potentiating antitumor immune response.",
   "tracks": [
    "resistance"
@@ -1285,6 +1477,8 @@
   "journal": "Neoplasia",
   "pmcid": "",
   "pmid": "43204975",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Identification and validation of a novel triaptosis-related gene signature for prognostic stratification, immune microenvironment profiling, and therapeutic insight in lung adenocarcinoma.",
   "tracks": [
    "resistance"
@@ -1318,6 +1512,8 @@
   "journal": "Mol Ther Oncol",
   "pmcid": "PMC13875562",
   "pmid": "43201966",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Surgical stress-induced hepatic regulatory T cells promote the development of colorectal liver metastases.",
   "tracks": [
    "omics"
@@ -1343,6 +1539,8 @@
   "journal": "Transl Oncol",
   "pmcid": "",
   "pmid": "43192257",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Platelet infiltration is associated with EMT, polyunsaturated fatty acid metabolic reprogramming and ferroptosis vulnerability in human tumors.",
   "tracks": [
    "omics"
@@ -1363,6 +1561,8 @@
   "journal": "Transl Oncol",
   "pmcid": "",
   "pmid": "43211263",
+  "source": "pubmed",
+  "status": "pending",
   "title": "BCAA metabolism unveils ACAT1-dependent CS acetylation as a metabolic checkpoint for immunosuppression in prostate cancer.",
   "tracks": [
    "omics"
@@ -1386,6 +1586,8 @@
   "journal": "Transl Oncol",
   "pmcid": "",
   "pmid": "43222881",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Identification of LAMC1 as a susceptibility-related gene in colorectal cancer through integrative analysis of GWAS, eQTL, bulk transcriptomic, and single-cell transcriptomic data.",
   "tracks": [
    "omics"
@@ -1408,6 +1610,8 @@
   "journal": "Transl Oncol",
   "pmcid": "",
   "pmid": "43216480",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrative single-cell, spatial transcriptomic, and pathomic analyses reveal stemness-associated malignant states and therapeutic vulnerabilities in clear cell renal cell carcinoma.",
   "tracks": [
    "omics"
@@ -1430,6 +1634,8 @@
   "journal": "Trends Cancer",
   "pmcid": "",
   "pmid": "43206189",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Prostaglandin E2 and galectins as convergent regulators of immune dysfunction in ovarian cancer.",
   "tracks": [
    "resistance"
@@ -1453,6 +1659,8 @@
   "journal": "Trends Cancer",
   "pmcid": "",
   "pmid": "43199297",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Tumor-infiltrating regulatory T cells: heterogeneity, adaptation, and therapeutic resistance.",
   "tracks": [
    "omics",
@@ -1461,6 +1669,28 @@
   "types": [
    "Journal Article",
    "Review"
+  ]
+ },
+ "10.1016/j.trecan.2026.12.004": {
+  "authors": [
+   "Mittal",
+   "Soni",
+   "Lenz"
+  ],
+  "doi": "10.1016/j.trecan.2026.12.004",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "Trends Cancer",
+  "pmcid": "",
+  "pmid": "43228673",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Emerging facets linking mitochondria to tumor-associated immune responses.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.1016/j.trsl.2026.12.003": {
@@ -1476,6 +1706,8 @@
   "journal": "Transl Res",
   "pmcid": "",
   "pmid": "43205772",
+  "source": "pubmed",
+  "status": "pending",
   "title": "A translational PROTAC approach to sensitize non-small cell lung cancer to immune checkpoint inhibitors.",
   "tracks": [
    "resistance"
@@ -1508,6 +1740,8 @@
   "journal": "JID Innov",
   "pmcid": "PMC13883082",
   "pmid": "43214400",
+  "source": "pubmed",
+  "status": "pending",
   "title": "CD109 downregulation in melanoma attenuates responses to immune checkpoint inhibitors by inducing resistance to tumor-infiltrating lymphocytes during the effector phase.",
   "tracks": [
    "resistance"
@@ -1533,6 +1767,8 @@
   "journal": "J Proteome Res",
   "pmcid": "",
   "pmid": "43190990",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Proteome-Derived Programs Define Adverse Tumor Microenvironment States in Head and Neck Squamous Cell Carcinoma.",
   "tracks": [
    "omics"
@@ -1553,6 +1789,8 @@
   "journal": "Oncogenesis",
   "pmcid": "",
   "pmid": "43223891",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Dynamic plasticity of cancer-associated fibroblasts during tumor progression: emerging concepts.",
   "tracks": [
    "omics"
@@ -1593,6 +1831,8 @@
   "journal": "Signal Transduct Target Ther",
   "pmcid": "",
   "pmid": "43223885",
+  "source": "pubmed",
+  "status": "pending",
   "title": "ADT-030, a novel PDE10 inhibitor, demonstrates potent antitumor activity in pancreatic ductal adenocarcinoma.",
   "tracks": [
    "omics"
@@ -1618,6 +1858,8 @@
   "journal": "Acta Pharmacol Sin",
   "pmcid": "",
   "pmid": "43199516",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Acquired resistance to anti-PD therapy: patterns of failure, mechanisms, and strategies.",
   "tracks": [
    "resistance"
@@ -1654,6 +1896,8 @@
   "journal": "Cell Mol Immunol",
   "pmcid": "",
   "pmid": "43223987",
+  "source": "pubmed",
+  "status": "pending",
   "title": "HELQ coordinates genomic stress and the immune microenvironment to govern chemo-immunotherapy.",
   "tracks": [
    "resistance"
@@ -1685,6 +1929,8 @@
   "journal": "NPJ Sci Food",
   "pmcid": "PMC13889843",
   "pmid": "43218558",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Identification of Kukoamine B from Lycii Radicis Cortex as a PD-L1 inhibitor against lung cancer.",
   "tracks": [
    "omics"
@@ -1723,6 +1969,8 @@
   "journal": "Nat Cell Biol",
   "pmcid": "",
   "pmid": "43187699",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Author Correction: SLC2A1+ tumour-associated macrophages spatially control CD8+ T cell function and drive resistance to immunotherapy in non-small-cell lung cancer.",
   "tracks": [
    "resistance"
@@ -1757,6 +2005,8 @@
   "journal": "NPJ Precis Oncol",
   "pmcid": "PMC13869769",
   "pmid": "43187606",
+  "source": "pubmed",
+  "status": "pending",
   "title": "A novel bispecific antibody targeting Frizzled7/PD-L1 overcomes NSCLC resistance to atezolizumab by reprogramming tumor microenvironment.",
   "tracks": [
    "resistance"
@@ -1780,6 +2030,8 @@
   "journal": "J Mater Chem B",
   "pmcid": "",
   "pmid": "43196264",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Macrocycle-based supramolecular systems for cancer immunotherapy: from immunotherapeutic delivery to direct immunomodulation.",
   "tracks": [
    "resistance"
@@ -1804,6 +2056,8 @@
   "journal": "Autoimmunity",
   "pmcid": "",
   "pmid": "43190639",
+  "source": "pubmed",
+  "status": "pending",
   "title": "A Treg-related prognostic signature and its immunotherapy relevance in lung adenocarcinoma.",
   "tracks": [
    "omics"
@@ -1823,6 +2077,8 @@
   "journal": "Gut Microbes",
   "pmcid": "PMC13885674",
   "pmid": "43193847",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Context-dependent microbial immune polarity shapes immunotherapy response in colorectal cancer.",
   "tracks": [
    "resistance"
@@ -1848,6 +2104,8 @@
   "journal": "Bioinformatics",
   "pmcid": "",
   "pmid": "43199797",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell.",
   "tracks": [
    "omics"
@@ -1874,6 +2132,8 @@
   "journal": "FASEB J",
   "pmcid": "",
   "pmid": "43191388",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Targeting the RBM15-UHRF1 Axis Enhances Oxaliplatin Efficacy and Potentiates Immune Checkpoint Blockade in Prostate Cancer.",
   "tracks": [
    "resistance"
@@ -1893,6 +2153,8 @@
   "journal": "Melanoma Res",
   "pmcid": "",
   "pmid": "43219316",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Perspective on the practical management of melanoma after anti-programmed cell death protein 1 therapy failure.",
   "tracks": [
    "resistance"
@@ -1913,6 +2175,8 @@
   "journal": "Curr Opin Pediatr",
   "pmcid": "",
   "pmid": "43191175",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Diffuse midline glioma: from deeper biologic understanding to clinical progress.",
   "tracks": [
    "resistance"
@@ -1948,6 +2212,8 @@
   "journal": "Br J Haematol",
   "pmcid": "",
   "pmid": "43194626",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Single-cell sequencing revealed the phenotypic shifts of the mononuclear phagocyte system in transformed follicular lymphoma.",
   "tracks": [
    "omics"
@@ -1971,7 +2237,34 @@
   "journal": "Int J Immunogenet",
   "pmcid": "",
   "pmid": "43196458",
+  "source": "pubmed",
+  "status": "pending",
   "title": "A Cellular Senescence-Related Prognostic Signature Defines Distinct Intercellular Communication and Immune States in Osteosarcoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1111/jcmm.71497": {
+  "authors": [
+   "Chen",
+   "Zhang",
+   "Chen",
+   "Qin",
+   "Sharma",
+   "Schmidt-Wolf"
+  ],
+  "doi": "10.1111/jcmm.71497",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "J Cell Mol Med",
+  "pmcid": "",
+  "pmid": "43228604",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "BAP1 Mutation-Associated Risk Stratification Emphasizes the Pivotal Role of ACADSB in Clear Cell Renal Cell Carcinoma.",
   "tracks": [
    "omics"
   ],
@@ -1996,6 +2289,8 @@
   "journal": "Scand J Immunol",
   "pmcid": "",
   "pmid": "43213274",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Immunotherapy for Liver Metastasis of Colorectal Cancer: Microenvironment Remodelling, Resistance Mechanisms and Clinical Translation.",
   "tracks": [
    "resistance"
@@ -2026,6 +2321,8 @@
   "journal": "Sci Adv",
   "pmcid": "PMC13876563",
   "pmid": "43197833",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Targeting CTHRC1 in tumor cells and cancer-associated fibroblasts reprograms the immune microenvironment to suppress TNBC progression.",
   "tracks": [
    "resistance"
@@ -2060,9 +2357,35 @@
   "journal": "Sci Transl Med",
   "pmcid": "",
   "pmid": "43197874",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Tissue-adhesive hydrogels sustain chemoimmunotherapy release to treat brain tumors in mice by stimulating innate and adaptive immunity.",
   "tracks": [
    "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1136/jitc-2026-015297": {
+  "authors": [
+   "Parker",
+   "Mitra",
+   "Erlichman",
+   "Li",
+   "Araya"
+  ],
+  "doi": "10.1136/jitc-2026-015297",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "J Immunother Cancer",
+  "pmcid": "",
+  "pmid": "43228454",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Antibiotics disrupt therapy-sustained innate immunity and impair HER2-targeted breast cancer treatment outcomes.",
+  "tracks": [
+   "omics"
   ],
   "types": [
    "Journal Article"
@@ -2088,6 +2411,8 @@
   "journal": "J Immunother Cancer",
   "pmcid": "PMC13875391",
   "pmid": "43193122",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Targeting an intratumoral Alternaria blocks the Dectin-1 axis to reverse immunosuppression and chemoresistance in pancreatic cancer.",
   "tracks": [
    "resistance"
@@ -2110,6 +2435,8 @@
   "journal": "J Immunother Cancer",
   "pmcid": "PMC13879445",
   "pmid": "43199071",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Future applications of radiomics in immuno-oncology drug development.",
   "tracks": [
    "resistance"
@@ -2161,6 +2488,8 @@
   "journal": "J Immunother Cancer",
   "pmcid": "PMC13875389",
   "pmid": "43193123",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Phase 1b study of personalized peptide vaccine with or without pembrolizumab in patients with microsatellite stable metastatic colorectal cancer.",
   "tracks": [
    "omics",
@@ -2199,6 +2528,8 @@
   "journal": "J Immunother Cancer",
   "pmcid": "PMC13879415",
   "pmid": "43199075",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Non-invasive CT-based deep learning prediction of tumor-immune subtypes and their association with neoadjuvant chemoimmunotherapy outcomes in bladder cancer: a multicenter cohort study.",
   "tracks": [
    "omics",
@@ -2207,6 +2538,36 @@
   "types": [
    "Journal Article",
    "Multicenter Study"
+  ]
+ },
+ "10.1136/jitc-2026-016545": {
+  "authors": [
+   "Dirie",
+   "Frampton",
+   "Suleman",
+   "Stratton",
+   "Miles",
+   "Rayner",
+   "Chouari",
+   "Bartlett",
+   "Annels",
+   "Abbassi-Ghadi"
+  ],
+  "doi": "10.1136/jitc-2026-016545",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "J Immunother Cancer",
+  "pmcid": "",
+  "pmid": "43228450",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Exercise and tumor-infiltrating lymphocytes: a systematic review with implications for cancer immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Systematic Review"
   ]
  },
  "10.1155/ijog-26-00591": {
@@ -2225,6 +2586,8 @@
   "journal": "Int J Genomics",
   "pmcid": "PMC13874723",
   "pmid": "43201575",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrating Cellular States and Spatial Niches Into Bulk Transcriptomic Biomarkers of Ovarian Cancer Immunotherapy Response.",
   "tracks": [
    "omics"
@@ -2249,6 +2612,8 @@
   "journal": "Int J Genomics",
   "pmcid": "PMC13891669",
   "pmid": "43225640",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrative Computational Analyses Suggest a Potential Rutin-TOP2A Association Linked to Immune and Metabolic Features in Glioma.",
   "tracks": [
    "omics"
@@ -2284,7 +2649,43 @@
   "journal": "Cancer Res",
   "pmcid": "",
   "pmid": "43226261",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Mono-ADP-Ribosylation Drives Immunosuppression and Cross-Resistance to Therapy Through Cancer Cell Intrinsic and Extrinsic Mechanisms.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1158/1078-0432.ccr-26-2645": {
+  "authors": [
+   "Greene",
+   "Alese",
+   "Phillips",
+   "Doxie",
+   "Coleman",
+   "Parihar",
+   "Kim",
+   "Robinson",
+   "Switchenko",
+   "Ji",
+   "Diab",
+   "Herting",
+   "Paulos",
+   "El-Rayes",
+   "Lesinski"
+  ],
+  "doi": "10.1158/1078-0432.ccr-26-2645",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "Clin Cancer Res",
+  "pmcid": "",
+  "pmid": "43226781",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma.",
   "tracks": [
    "resistance"
   ],
@@ -2315,6 +2716,8 @@
   "journal": "Cancer Immunol Res",
   "pmcid": "",
   "pmid": "43203842",
+  "source": "pubmed",
+  "status": "pending",
   "title": "CD56 identifies a cytotoxic MAIT cell state with enhanced metabolic fitness and antitumor activity against liver cancer.",
   "tracks": [
    "omics"
@@ -2336,6 +2739,8 @@
   "journal": "Cancer Inform",
   "pmcid": "PMC13878051",
   "pmid": "43207957",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Proteome-Wide Causal Inference Links Serum Proteins to Prostate Cancer and Nominates Candidate Targets.",
   "tracks": [
    "omics"
@@ -2359,6 +2764,8 @@
   "journal": "Tumour Biol",
   "pmcid": "",
   "pmid": "43208952",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Context-dependent Galectin-1 dysregulation across cancers reveals recurrent stromal associations and prognostic heterogeneity.",
   "tracks": [
    "omics"
@@ -2385,12 +2792,43 @@
   "journal": "Digit Health",
   "pmcid": "PMC13886426",
   "pmid": "43217203",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrative multi-omics framework identifies a prognostic signature associated with cuproptosis activity in cervical cancer.",
   "tracks": [
    "omics"
   ],
   "types": [
    "Journal Article"
+  ]
+ },
+ "10.1186/s11671-026-05102-7": {
+  "authors": [
+   "Khafaga",
+   "Ahmed",
+   "Mosbah",
+   "Elhosary",
+   "Azab",
+   "Ali",
+   "Abdelaziz",
+   "Hussein",
+   "Ibrahim"
+  ],
+  "doi": "10.1186/s11671-026-05102-7",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-23",
+  "journal": "Discov Nano",
+  "pmcid": "",
+  "pmid": "43226906",
+  "source": "pubmed",
+  "status": "pending",
+  "title": "Engineered nanozymes catalyze antitumor immunity in breast cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
   ]
  },
  "10.1186/s11671-026-05221-1": {
@@ -2406,6 +2844,8 @@
   "journal": "Discov Nano",
   "pmcid": "PMC13881940",
   "pmid": "43206626",
+  "source": "pubmed",
+  "status": "pending",
   "title": "The impact of hypoxia on cancer biology and emerging nanotherapeutic strategies for cancer treatment.",
   "tracks": [
    "resistance"
@@ -2441,6 +2881,8 @@
   "journal": "Clin Proteomics",
   "pmcid": "PMC13878829",
   "pmid": "43206668",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Histology resolved proteomic characterization of the triple negative breast cancer tumor immune microenvironment.",
   "tracks": [
    "omics"
@@ -2463,6 +2905,8 @@
   "journal": "BMC Gastroenterol",
   "pmcid": "PMC13890913",
   "pmid": "43224171",
+  "source": "pubmed",
+  "status": "pending",
   "title": "STX1A as a potential prognostic biomarker in colorectal cancer: expression characterization, immune microenvironment analysis, and in vitro functional evaluation.",
   "tracks": [
    "resistance"
@@ -2488,6 +2932,8 @@
   "journal": "BMC Cancer",
   "pmcid": "PMC13891282",
   "pmid": "43224259",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Single-cell analysis identifies an LDL metabolism-associated myeloid signature and tumor cell-intrinsic ITGA5 in HNSCC.",
   "tracks": [
    "omics"
@@ -2512,6 +2958,8 @@
   "journal": "BMC Med Genomics",
   "pmcid": "PMC13866339",
   "pmid": "43188214",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrated pan-cancer and spatial transcriptomic analyses suggest context-dependent roles of the ESCRT-associated protein CHMP2A in cancer.",
   "tracks": [
    "omics"
@@ -2534,6 +2982,8 @@
   "journal": "J Biomed Sci",
   "pmcid": "",
   "pmid": "43224376",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Emerging frontiers in cancer immunotherapy.",
   "tracks": [
    "resistance"
@@ -2562,6 +3012,8 @@
   "journal": "Respir Res",
   "pmcid": "PMC13883956",
   "pmid": "43206932",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Iron modulate the efficacy of immune checkpoint inhibitors in non-small cell lung cancer by activating PLK1 to regulate the NF-ĸB pathway.",
   "tracks": [
    "resistance"
@@ -2590,6 +3042,8 @@
   "journal": "Cancer Cell Int",
   "pmcid": "",
   "pmid": "43224461",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Bulk and single-cell RNA-sequencing analyses along with machine learning methods identify macrophage signatures in colorectal cancer.",
   "tracks": [
    "omics"
@@ -2613,6 +3067,8 @@
   "journal": "Cancer Cell Int",
   "pmcid": "PMC13875966",
   "pmid": "43194130",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Fibroblast-associated migrasome programs define TSPAN4-driven progression and clinical risk stratification in gastric cancer.",
   "tracks": [
    "omics"
@@ -2638,6 +3094,8 @@
   "journal": "Cancer Cell Int",
   "pmcid": "PMC13871518",
   "pmid": "43188201",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Metabolic modulators as gatekeepers of immunotherapy response in colorectal cancer.",
   "tracks": [
    "resistance"
@@ -2666,6 +3124,8 @@
   "journal": "Cancer Cell Int",
   "pmcid": "",
   "pmid": "43224436",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Machine learning-driven single-cell and bulk RNA sequencing integration unveils key genes modulating radiosensitivity and tumor progression in esophageal squamous cell carcinoma.",
   "tracks": [
    "omics"
@@ -2693,6 +3153,8 @@
   "journal": "J Nanobiotechnology",
   "pmcid": "PMC13891060",
   "pmid": "43218540",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Temporally programmed engineered bacteria orchestrate tumor microenvironment remodeling and nitroxidative amplification for enhanced cuproptosis immunotherapy.",
   "tracks": [
    "resistance"
@@ -2715,6 +3177,8 @@
   "journal": "World J Surg Oncol",
   "pmcid": "PMC13884478",
   "pmid": "43212596",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Multi-omics identification and experimental validation of a histidine metabolism-related prognostic signature in lung adenocarcinoma.",
   "tracks": [
    "omics"
@@ -2740,6 +3204,8 @@
   "journal": "Cell Commun Signal",
   "pmcid": "PMC13884595",
   "pmid": "43206962",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Myeloid cell collaboration network in the cancer-immunity cycle: origins, plasticity, and therapy.",
   "tracks": [
    "resistance"
@@ -2762,6 +3228,8 @@
   "journal": "J Transl Med",
   "pmcid": "PMC13884067",
   "pmid": "43206971",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Single-cell transcriptomic profiling of muscle-invasive bladder cancer reveals differentiation-dependent ADC target dynamics and tumor-immune checkpoint interactions.",
   "tracks": [
    "omics"
@@ -2796,6 +3264,8 @@
   "journal": "J Transl Med",
   "pmcid": "PMC13871737",
   "pmid": "43194108",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Stage-spanning single-cell mapping reveals a T1 vascular-immune barrier linked to BCG response in bladder cancer.",
   "tracks": [
    "omics"
@@ -2828,6 +3298,8 @@
   "journal": "J Transl Med",
   "pmcid": "PMC13891375",
   "pmid": "43218570",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Intratumoral CXCL13 + T follicular helper cells are associated with the formation and maturation of tertiary lymphoid structures in unresectable hepatocellular carcinoma treated with triple therapy.",
   "tracks": [
    "omics"
@@ -2848,6 +3320,8 @@
   "journal": "J Exp Clin Cancer Res",
   "pmcid": "PMC13883827",
   "pmid": "43212557",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Engineering mRNA therapeutics to overcome multilayered tumor immune evasion.",
   "tracks": [
    "resistance"
@@ -2881,6 +3355,8 @@
   "journal": "Cell Biosci",
   "pmcid": "PMC13884504",
   "pmid": "43212638",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Targeting CD276 inhibits gastric cancer progression and synergizes with anti-PD-1 therapy to enhance T-cell immunity.",
   "tracks": [
    "resistance"
@@ -2908,6 +3384,8 @@
   "journal": "Cell Biosci",
   "pmcid": "PMC13884468",
   "pmid": "43212604",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Epigenetic divergence of the AKAP12-LMOD1 axis drives opposing epithelial and stromal functions in colorectal cancer.",
   "tracks": [
    "omics"
@@ -2957,6 +3435,8 @@
   "journal": "Exp Hematol Oncol",
   "pmcid": "PMC13866350",
   "pmid": "43188306",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Galectin-9-induced procoagulant activity drives the formation of early metastatic niches in pancreatic ductal adenocarcinoma.",
   "tracks": [
    "omics"
@@ -2989,6 +3469,8 @@
   "journal": "Exp Hematol Oncol",
   "pmcid": "PMC13891058",
   "pmid": "43224522",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Overcoming breast cancer drug resistance and metastasis: mechanisms and emerging therapeutic strategies.",
   "tracks": [
    "omics",
@@ -3016,6 +3498,8 @@
   "journal": "Bioresour Bioprocess",
   "pmcid": "PMC13877781",
   "pmid": "43197146",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Bioresource-derived Guage Jiedu prescription confers coordinated therapeutic benefits in a diabetes-associated breast cancer model: an exploratory study integrating extraction standardization, network pharmacology, and multi-omics.",
   "tracks": [
    "omics"
@@ -3041,6 +3525,8 @@
   "journal": "Int J Nanomedicine",
   "pmcid": "PMC13878199",
   "pmid": "43208058",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Orbital-Coupling-Engineered PtSn Nanozyme-Mediated Chemodynamic/NIR-II Photothermal Therapy Enhances Immunomodulatory Effects for Breast Cancer.",
   "tracks": [
    "resistance"
@@ -3068,6 +3554,8 @@
   "journal": "Int J Nanomedicine",
   "pmcid": "PMC13888883",
   "pmid": "43219463",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Cancer-Associated Fibroblasts as a Stromal-Immune Hub in Cervical Cancer: From Spatial Heterogeneity to Precision Nanotherapy.",
   "tracks": [
    "omics"
@@ -3092,6 +3580,8 @@
   "journal": "Onco Targets Ther",
   "pmcid": "PMC13879381",
   "pmid": "43208449",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrated Bulk and Single-Cell RNA Sequencing Analysis Identifies an E2F-Related Two-Gene Prognostic Signature in Colorectal Cancer.",
   "tracks": [
    "omics"
@@ -3114,6 +3604,8 @@
   "journal": "Comb Chem High Throughput Screen",
   "pmcid": "",
   "pmid": "43202567",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrated Genetic and Transcriptomic Analyses Nominate ANXA1 as an Immune-stromal Candidate in Pancreatic Neuroendocrine Neoplasms.",
   "tracks": [
    "omics"
@@ -3136,6 +3628,8 @@
   "journal": "Oncol Res",
   "pmcid": "PMC13890091",
   "pmid": "43225305",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Spatial Multi-Omics Dissecting Drug Resistance and Therapeutic Vulnerability in Ovarian Cancer: Insights Primarily from High-Grade Serous Carcinoma.",
   "tracks": [
    "omics",
@@ -3158,6 +3652,8 @@
   "journal": "Oncol Res",
   "pmcid": "PMC13890239",
   "pmid": "43225345",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Salmonella-Based Cancer Therapy: Strain-Dependent Immune Modulation, Tumor-Cell Responses, and Translational Challenges.",
   "tracks": [
    "resistance"
@@ -3179,6 +3675,8 @@
   "journal": "Oncol Res",
   "pmcid": "PMC13890107",
   "pmid": "43225285",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Cancer-Associated Fibroblasts in Gastric Cancer Peritoneal Metastasis.",
   "tracks": [
    "omics",
@@ -3200,6 +3698,8 @@
   "journal": "Oncol Res",
   "pmcid": "PMC13890163",
   "pmid": "43225344",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Lineage Transdifferentiation and Immune Heterogeneity: Mechanistic Insights into NEPC Development, Signaling and Drug Resistance.",
   "tracks": [
    "resistance"
@@ -3221,6 +3721,8 @@
   "journal": "Oncol Res",
   "pmcid": "PMC13890082",
   "pmid": "43225297",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Extracellular Vesicles as Regulators of Immune Checkpoint Networks in Cancer: Beyond PD-L1.",
   "tracks": [
    "resistance"
@@ -3248,6 +3750,8 @@
   "journal": "Front Cell Dev Biol",
   "pmcid": "PMC13871163",
   "pmid": "43195542",
+  "source": "pubmed",
+  "status": "pending",
   "title": "FARSB is associated with glycolysis-related readouts and an immune-quiet-like transcriptional state in gastric cancer.",
   "tracks": [
    "omics"
@@ -3272,6 +3776,8 @@
   "journal": "Front Cell Dev Biol",
   "pmcid": "PMC13874168",
   "pmid": "43201274",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Machine learning-driven ferroptosis modeling identifies RPGRIP1L as a target in breast cancer prognosis and non-apoptotic cell death.",
   "tracks": [
    "omics"
@@ -3295,6 +3801,8 @@
   "journal": "Front Cardiovasc Med",
   "pmcid": "PMC13877349",
   "pmid": "43207677",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Glycolytic reprogramming and immune ecosystem remodelling in the nasopharyngeal carcinoma tumour microenvironment at single-cell resolution, with a parallel preclinical radiation-induced cardiac injury context.",
   "tracks": [
    "omics"
@@ -3325,6 +3833,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13864443",
   "pmid": "43189228",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Spatial immune proteomics of residual triple-negative breast cancer after neoadjuvant chemotherapy: an exploratory biomarker study of 68 cases.",
   "tracks": [
    "omics"
@@ -3346,6 +3856,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13870999",
   "pmid": "43195416",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Immune evasion in colorectal cancer: microenvironmental networks, antigen recognition and metabolic reprogramming.",
   "tracks": [
    "omics"
@@ -3367,6 +3879,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13873784",
   "pmid": "43201111",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Bidirectional regulation between ferroptosis and the tumor microenvironment: a bibliometric and visualized analysis.",
   "tracks": [
    "resistance"
@@ -3394,6 +3908,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13878590",
   "pmid": "43208282",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Cytokine-mediated inflammation in breast cancer: links to immune evasion, metastasis, and drug resistance.",
   "tracks": [
    "resistance"
@@ -3417,6 +3933,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13875480",
   "pmid": "43201951",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Circular RNAs in the breast cancer tumor microenvironment: mechanisms, biomarker potential, and therapeutic perspectives.",
   "tracks": [
    "resistance"
@@ -3439,6 +3957,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13875344",
   "pmid": "43201876",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Unleashing the cGAS-STING axis in boron neutron capture therapy (BNCT): synergies with immunotherapy.",
   "tracks": [
    "resistance"
@@ -3468,6 +3988,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13864442",
   "pmid": "43189194",
+  "source": "pubmed",
+  "status": "pending",
   "title": "BTNL9 suppresses lung adenocarcinoma progression and is associated with tumor immune microenvironment remodeling and mitochondrial metabolic reprogramming.",
   "tracks": [
    "omics"
@@ -3493,6 +4015,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13873658",
   "pmid": "43201001",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Immune-inflammatory signaling and immunosuppressive programs in glioblastoma: integrated transcriptomic analysis and experimental evidence.",
   "tracks": [
    "omics"
@@ -3516,6 +4040,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13873613",
   "pmid": "43200957",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrated single-nucleus and spatial transcriptomics associate LRRC15 with an activated POSTN+ fibroblast program in lung adenocarcinoma: functional evidence from TGF-β1-treated MRC-5 fibroblasts.",
   "tracks": [
    "omics"
@@ -3535,6 +4061,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13871093",
   "pmid": "43195485",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Overcoming immunotherapy resistance in NSCLC: nanomedicine-driven reprogramming of myeloid cells.",
   "tracks": [
    "resistance"
@@ -3559,6 +4087,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13865998",
   "pmid": "43189896",
+  "source": "pubmed",
+  "status": "pending",
   "title": "The age dimension of osteosarcoma immunity: life-course mechanisms and age-adapted immunotherapy.",
   "tracks": [
    "omics"
@@ -3581,6 +4111,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13875406",
   "pmid": "43201856",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Microenvironmental barriers and engineering solutions to NK cell therapy in glioblastoma.",
   "tracks": [
    "resistance"
@@ -3603,6 +4135,8 @@
   "journal": "Front Immunol",
   "pmcid": "PMC13877817",
   "pmid": "43207917",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Clinical and translational evidence for adenosine pathway blockade combined with immune checkpoint inhibitors in cancer: a systematic review and meta-analysis.",
   "tracks": [
    "resistance"
@@ -3624,6 +4158,8 @@
   "journal": "Front Med (Lausanne)",
   "pmcid": "PMC13873736",
   "pmid": "43201021",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Integrative single-cell, spatial and machine-learning analyses of CANX, GRN and immune heterogeneity in hepatocellular carcinoma.",
   "tracks": [
    "omics"
@@ -3649,6 +4185,8 @@
   "journal": "Front Microbiol",
   "pmcid": "PMC13870912",
   "pmid": "43195446",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Microbial metabolite-adaptive immunity crosstalk in colorectal cancer: mechanisms and therapeutic perspectives.",
   "tracks": [
    "resistance"
@@ -3681,6 +4219,8 @@
   "journal": "Front Mol Biosci",
   "pmcid": "PMC13870995",
   "pmid": "43195457",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Oncolytic virus immunotherapy for hepatocellular, gastric, and colorectal cancers.",
   "tracks": [
    "resistance"
@@ -3701,6 +4241,8 @@
   "journal": "Front Oncol",
   "pmcid": "PMC13870682",
   "pmid": "43195374",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Mechanisms of ferroptosis escape in castration-resistant prostate cancer and clinical targeting strategies.",
   "tracks": [
    "resistance"
@@ -3725,6 +4267,8 @@
   "journal": "Front Oncol",
   "pmcid": "PMC13873662",
   "pmid": "43201004",
+  "source": "pubmed",
+  "status": "pending",
   "title": "SYK expression in gastric cancer: integrated public-cohort associations and exploratory cell-based transcriptomic findings.",
   "tracks": [
    "omics"
@@ -3747,6 +4291,8 @@
   "journal": "Front Oncol",
   "pmcid": "PMC13875663",
   "pmid": "43201977",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Tertiary lymphoid structures in head and neck cancer: from spatial immunity to imaging biomarkers.",
   "tracks": [
    "omics"
@@ -3771,6 +4317,8 @@
   "journal": "Front Oncol",
   "pmcid": "PMC13865915",
   "pmid": "43189859",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Correction: Residual disease as a therapy-remodeled ecosystem: spatial niches, tumor persistence, and relapse in solid tumors.",
   "tracks": [
    "omics"
@@ -3794,6 +4342,8 @@
   "journal": "Front Pharmacol",
   "pmcid": "PMC13889810",
   "pmid": "43225201",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Metabolic reprogramming in glioma temozolomide resistance: a bibliometric analysis.",
   "tracks": [
    "resistance"
@@ -3824,6 +4374,8 @@
   "journal": "Front Pharmacol",
   "pmcid": "PMC13870684",
   "pmid": "43195408",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Immune checkpoint inhibitor resistance in colorectal cancer: selected mechanisms and pharmacological strategies.",
   "tracks": [
    "resistance"
@@ -3850,6 +4402,8 @@
   "journal": "Front Toxicol",
   "pmcid": "PMC13889761",
   "pmid": "43225145",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Plastic-related chemical exposures remodel the tumor microenvironment in triple-negative breast cancer: an integrative network toxicology, multi-omics, machine-learning, and mechanistic study.",
   "tracks": [
    "omics"
@@ -3869,6 +4423,8 @@
   "journal": "Oral (Basel)",
   "pmcid": "PMC13881066",
   "pmid": "43213609",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Tumor Microenvironment Gene Regulation in Oral Squamous Cell Carcinoma: A Systematic Review.",
   "tracks": [
    "omics"
@@ -3899,6 +4455,8 @@
   "journal": "Cancer Commun (Lond)",
   "pmcid": "PMC13882104",
   "pmid": "43214019",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Targeting Glycolytic GARP+ Fibroblasts Alleviates B Cell-Th2 Crosstalk-Driven Fibrosis in Pancreatic Ductal Adenocarcinoma.",
   "tracks": [
    "omics"
@@ -3924,6 +4482,8 @@
   "journal": "Cancer Commun (Lond)",
   "pmcid": "PMC13874476",
   "pmid": "43201466",
+  "source": "pubmed",
+  "status": "pending",
   "title": "MCT4-Dependent Lactate Signaling Is Linked to SPP1+ Tumor-Associated Macrophages in Papillary Thyroid Carcinoma.",
   "tracks": [
    "omics"
@@ -3949,6 +4509,8 @@
   "journal": "Pak J Pharm Sci",
   "pmcid": "",
   "pmid": "43219941",
+  "source": "pubmed",
+  "status": "pending",
   "title": "A machine learning-based senescence scoring system reveals immunosuppressive tumor microenvironment remodeling and predicts prognosis in head and neck squamous cell carcinoma.",
   "tracks": [
    "omics"
@@ -3972,6 +4534,8 @@
   "journal": "Mol Med Rep",
   "pmcid": "",
   "pmid": "43209140",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Ferroptosis in oral cancer: Molecular mechanisms and therapeutic translation (Review).",
   "tracks": [
    "resistance"
@@ -3994,6 +4558,8 @@
   "journal": "Mol Med Rep",
   "pmcid": "",
   "pmid": "43209126",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Akkermansia muciniphila‑immune checkpoint axis in genitourinary cancers: From molecular crosstalk to therapeutic potentiation (Review).",
   "tracks": [
    "resistance"
@@ -4017,6 +4583,8 @@
   "journal": "Oncol Rep",
   "pmcid": "",
   "pmid": "43209132",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Anti‑angiogenic therapy reprograms the tumor immune microenvironment and enhances immunotherapy in colorectal cancer (Review).",
   "tracks": [
    "resistance"
@@ -4039,6 +4607,8 @@
   "journal": "Am J Cancer Res",
   "pmcid": "PMC13874766",
   "pmid": "43201584",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Elevated SMC1B promotes prostate cancer aggressiveness in epithelial cells: an integrated MR, single-cell, and experimental study.",
   "tracks": [
    "omics"
@@ -4061,6 +4631,8 @@
   "journal": "Cureus",
   "pmcid": "PMC13865536",
   "pmid": "43189655",
+  "source": "pubmed",
+  "status": "pending",
   "title": "Regulatory T-cell Infiltration as a Potential Prognostic Marker in Breast Cancer: Correlation With Molecular Subtypes and Tumour Aggressiveness.",
   "tracks": [
    "resistance"
