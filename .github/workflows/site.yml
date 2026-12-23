@@ -30,7 +30,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_again.outputs.page_url }}
     outputs:
       update: ${{ steps.plan.outputs.update }}
       problems: ${{ steps.problems.outputs.text }}
@@ -126,8 +126,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         if: steps.plan.outputs.publish == 'true'
         with: { path: docs }
+      # Now and then GitHub does not list the uploaded pages yet and the first attempt fails.
       - id: deploy
         if: steps.plan.outputs.publish == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Wait before publishing again
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - id: deploy_again
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v5
 
       - name: Collect problems
