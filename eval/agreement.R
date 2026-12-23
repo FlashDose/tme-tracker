@@ -1,7 +1,7 @@
 # Do two judges make the same select / not select decisions?
 # Usage: Rscript eval/agreement.R          compares the model with the AI reference
 #        Rscript eval/agreement.R user     compares the model with your own labels
-# Run python3 scripts/export_decisions.py first.
+# After a change of model or rules, run python3 scripts/score_eval.py first.
 
 # Wilson interval; the warning concerns the p-value, which is not used
 wilson <- function(x, n) as.numeric(suppressWarnings(prop.test(x, n, correct = FALSE))$conf.int)

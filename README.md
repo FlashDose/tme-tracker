@@ -33,7 +33,7 @@ Search terms are in `config/queries.json`, the prompts of the weekly report in `
 ## Evaluation
 
 ```bash
-python3 scripts/export_decisions.py     # then: Rscript eval/agreement.R
+python3 scripts/score_eval.py           # after a change of model or rules; then: Rscript eval/agreement.R
 Rscript eval/agreement.R user           # against your own labels in eval/labels_user.csv
 python3 scripts/make_gold.py            # benchmark from the ticked eval/gold_candidates.csv
 python3 scripts/check_recall.py         # then: Rscript eval/recall.R   (add --split test once, at the end)

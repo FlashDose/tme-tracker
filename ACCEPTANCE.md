@@ -34,10 +34,6 @@ bash deploy/install_timer.sh
 **标注前不要看网站**，首页会直接告诉你哪些入选了。打开 `eval/labels_user.csv`，点链接读摘要，在 `select_yes_no` 一列填 `yes` 或 `no`（你会不会推荐同行读这篇）。填完运行：
 
 ```bash
-python3 scripts/export_decisions.py
-```
-
-```bash
 Rscript eval/agreement.R user
 ```
 

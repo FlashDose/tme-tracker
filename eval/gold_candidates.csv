@@ -1,129 +1,129 @@
 order,pmid,doi,title,journal,year,source_review_pmid,eligible_yes_no,track
-1,38975886,10.1158/2159-8290.cd-24-0137,ROR2 Regulates Cellular Plasticity in Pancreatic Neoplasia and Adenocarcinoma.,Cancer Discov,2024,41933186,,
-2,39448203,10.1136/jitc-2024-009963,VHL missense mutation delineate aggressive clear cell renal cell carcinoma subtype with favorable immunotherapeutic response.,J Immunother Cancer,2024,41219991,,
-3,39058763,10.1126/sciimmunol.adk3981,Timing and location dictate monocyte fate and their transition to tumor-associated macrophages.,Sci Immunol,2024,42010317,,
-4,39137726,10.1016/j.ccell.2024.07.006,CCL19-producing fibroblasts promote tertiary lymphoid structure formation enhancing anti-tumor IgG response in colorectal cancer liver metastasis.,Cancer Cell,2024,41219991,,
-5,39888676,10.1158/2326-6066.cir-24-0979,Tertiary Lymphoid Structures Are Associated with Enhanced Macrophage Activation and Immune Checkpoint Expression and Predict Outcome in Cervical Cancer.,Cancer Immunol Res,2025,41219991,,
-6,39237300,10.1101/gr.279126.124,A Bayesian framework for inferring dynamic intercellular interactions from time-series single-cell data.,Genome Res,2024,41933186,,
-7,38040418,10.1136/jitc-2023-006667,Heterogeneity in tertiary lymphoid structures predicts distinct prognosis and immune microenvironment characterizations of clear cell renal cell carcinoma.,J Immunother Cancer,2023,41219991,,
-8,40346775,10.1002/eji.202551804,VSIG4-Expressing Macrophages Contribute to Antiparasitic and Antimetastatic Responses in the Peritoneal Cavity.,Eur J Immunol,2025,42010317,,
-9,38109551,10.1073/pnas.2310221120,Hyperactive Rac stimulates cannibalism of living target cells and enhances CAR-M-mediated cancer cell killing.,Proc Natl Acad Sci U S A,2023,42010317,,
-10,38441961,10.1172/jci.insight.165544,TGF-β1 induces PD-1 expression in macrophages through SMAD3/STAT3 cooperative signaling in chronic inflammation.,JCI Insight,2024,40514448,,
-11,38875320,10.1126/sciimmunol.adh5462,Overexpression of Malat1 drives metastasis through inflammatory reprogramming of the tumor microenvironment.,Sci Immunol,2024,42010317,,
-12,39455893,10.1038/s41590-024-01992-w,Immunotherapy response induces divergent tertiary lymphoid structure morphologies in hepatocellular carcinoma.,Nat Immunol,2024,41219991,,
-13,38683144,10.1158/2159-8290.cd-23-0428,Senescence Defines a Distinct Subset of Myofibroblasts That Orchestrates Immunosuppression in Pancreatic Cancer.,Cancer Discov,2024,42349429,,
-14,38758808,10.1126/sciimmunol.adi5374,TREM2 deficiency reprograms intestinal macrophages and microbiota to enhance anti-PD-1 tumor immunotherapy.,Sci Immunol,2024,42010317,,
-15,38678021,10.1038/s41467-024-47949-3,Macrophage-fibroblast JAK/STAT dependent crosstalk promotes liver metastatic outgrowth in pancreatic cancer.,Nat Commun,2024,42349429,,
-16,38552005,10.1158/2159-8290.cd-23-1300,Spatially Segregated Macrophage Populations Predict Distinct Outcomes in Colon Cancer.,Cancer Discov,2024,40514448;42010317,,
-17,38717149,10.1158/2767-9764.crc-24-0205,LYVE-1-expressing Macrophages Modulate the Hyaluronan-containing Extracellular Matrix in the Mammary Stroma and Contribute to Mammary Tumor Growth.,Cancer Res Commun,2024,42010317,,
-18,40102688,10.1038/s41588-025-02120-6,Quantitative characterization of cell niches in spatially resolved omics data.,Nat Genet,2025,41933186,,
-19,39753140,10.1016/j.ccell.2024.12.006,Infiltrating plasma cells maintain glioblastoma stem cells through IgG-Tumor binding.,Cancer Cell,2025,41219991,,
-20,39049036,10.1186/s12967-024-05409-y,Spatial dynamics of tertiary lymphoid aggregates in head and neck cancer: insights into immunotherapy response.,J Transl Med,2024,41219991,,
-21,39870619,10.1038/s41421-024-00747-z,Stromal architecture and fibroblast subpopulations with opposing effects on outcomes in hepatocellular carcinoma.,Cell Discov,2025,42349429,,
-22,38118422,10.1016/j.xcrm.2023.101256,FLT3L-dependent dendritic cells control tumor immunity by modulating Treg and NK cell homeostasis.,Cell Rep Med,2023,40514448,,
-23,39988347,10.1136/jitc-2024-010947,Targeted delivery of CCL3 reprograms macrophage antigen presentation and enhances the efficacy of immune checkpoint blockade therapy in hepatocellular carcinoma.,J Immunother Cancer,2025,41219991,,
-24,38759655,10.1016/j.ccell.2024.04.012,Integrative molecular and spatial analysis reveals evolutionary dynamics and tumor-immune interplay of in situ and invasive acral melanoma.,Cancer Cell,2024,41933186,,
-25,38428410,10.1016/j.ccell.2024.02.001,Multi-omic profiling of follicular lymphoma reveals changes in tissue architecture and enhanced stromal remodeling in high-risk patients.,Cancer Cell,2024,40514448,,
-26,39137402,10.1158/0008-5472.can-23-2716,LTβR Agonism Promotes Antitumor Immune Responses via Modulation of the Tumor Microenvironment.,Cancer Res,2024,41219991,,
-27,41544628,10.1016/j.ccell.2025.12.018,Single-cell screens identify ADAM12 as a fibroblast checkpoint impeding anti-tumor immunity.,Cancer Cell,2026,42349429,,
-28,39551185,10.1016/j.annonc.2024.11.008,Tumor and blood B-cell abundance outperforms established immune checkpoint blockade response prediction signatures in head and neck cancer.,Ann Oncol,2024,41219991,,
-29,38622132,10.1038/s41467-024-47185-9,Microenvironmental reorganization in brain tumors following radiotherapy and recurrence revealed by hyperplexed immunofluorescence imaging.,Nat Commun,2024,40514448,,
-30,40269162,10.1038/s41586-025-08927-x,Spatial mapping of transcriptomic plasticity in metastatic pancreatic cancer.,Nature,2025,42349429,,
-31,41372623,10.1038/s41592-025-02899-6,Novae: a graph-based foundation model for spatial transcriptomics data.,Nat Methods,2025,41933186,,
-32,40307254,10.1038/s41467-025-59326-9,CAR macrophages with built-In CD47 blocker combat tumor antigen heterogeneity and activate T cells via cross-presentation.,Nat Commun,2025,42010317,,
-33,40591598,10.1073/pnas.2425452122,Clustered macrophages cooperate to eliminate tumors via coordinated intrudopodia.,Proc Natl Acad Sci U S A,2025,42010317,,
-34,38159908,10.1016/j.annonc.2023.12.011,B-cell infiltration is associated with survival outcomes following programmed cell death protein 1 inhibition in head and neck squamous cell carcinoma.,Ann Oncol,2023,41219991,,
-35,39545417,10.1172/jci179527,Inducible CCR2+ nonclassical monocytes mediate the regression of cancer metastasis.,J Clin Invest,2024,42010317,,
-36,39572525,10.1038/s41392-024-02029-2,Neoadjuvant oncolytic virus orienx010 and toripalimab in resectable acral melanoma: a phase Ib trial.,Signal Transduct Target Ther,2024,41219991,,
-37,39739621,10.1002/advs.202410998,Tertiary Lymphoid Structures are Linked to Enhanced Antitumor Immunity and Better Prognosis in Muscle-Invasive Bladder Cancer.,Adv Sci (Weinh),2024,41219991,,
-38,39513934,10.7554/elife.101221,FABP4-mediated lipid accumulation and lipolysis in tumor-associated macrophages promote breast cancer metastasis.,Elife,2024,42010317,,
-39,38630822,10.1126/sciadv.adk8805,Spatiotemporal architecture of immune cells and cancer-associated fibroblasts in high-grade serous ovarian carcinoma.,Sci Adv,2024,41219991,,
-40,41083897,10.1038/s41592-025-02808-x,Deep generative modeling of sample-level heterogeneity in single-cell genomics.,Nat Methods,2025,41933186,,
-41,38332180,10.1038/s41416-024-02598-7,Synergistic induction of tertiary lymphoid structures by chemoimmunotherapy in bladder cancer.,Br J Cancer,2024,41219991,,
-42,39426955,10.1038/s41467-024-53262-w,Spatial dynamics of CD39+CD8+ exhausted T cell reveal tertiary lymphoid structures-mediated response to PD-1 blockade in esophageal cancer.,Nat Commun,2024,41219991,,
-43,39789182,10.1038/s43018-024-00896-w,Immunogenomic determinants of exceptional response to immune checkpoint inhibition in renal cell carcinoma.,Nat Cancer,2025,41219991,,
-44,39862865,10.1016/j.immuni.2025.01.002,Spatially restricted and ontogenically distinct hepatic macrophages are required for tissue repair.,Immunity,2025,42010317,,
-45,39956331,10.1053/j.gastro.2025.01.244,TREM2 Depletion in Pancreatic Cancer Elicits Pathogenic Inflammation and Accelerates Tumor Progression via Enriching IL-1β+ Macrophages.,Gastroenterology,2025,42010317,,
-46,40122596,10.1136/gutjnl-2024-333638,Endothelial-like cancer-associated fibroblasts facilitate pancreatic cancer metastasis via vasculogenic mimicry and paracrine signalling.,Gut,2025,42349429,,
-47,38861924,10.1016/j.ccell.2024.05.013,Interruption of the intratumor CD8+ T cell:Treg crosstalk improves the efficacy of PD-1 immunotherapy.,Cancer Cell,2024,40514448,,
-48,39747845,10.1038/s41467-024-55430-4,Trigger inducible tertiary lymphoid structure formation using covalent organic frameworks for cancer immunotherapy.,Nat Commun,2025,41219991,,
-49,40081947,10.1136/jitc-2024-011030,Targeting MARCO in combination with anti-CTLA-4 leads to enhanced melanoma regression and immune cell infiltration via macrophage reprogramming.,J Immunother Cancer,2025,42010317,,
-50,39255773,10.1016/j.ccell.2024.08.011,"Classifying cancer-associated fibroblasts-The good, the bad, and the target.",Cancer Cell,2024,42349429,,
-51,38783148,10.1038/s41587-024-02235-x,Mapping variant effects on anti-tumor hallmarks of primary human T cells with base-editing screens.,Nat Biotechnol,2024,41933186,,
-52,37941134,10.1093/neuonc/noad214,TREM2 mediates MHCII-associated CD4+ T-cell response against gliomas.,Neuro Oncol,2024,42010317,,
-53,38157863,10.1016/j.ccell.2023.12.002,EGFR-activated myofibroblasts promote metastasis of pancreatic cancer.,Cancer Cell,2023,42349429,,
-54,40139188,10.1016/j.immuni.2025.02.027,Metallophilic marginal zone macrophages cross-prime CD8+ T cell-mediated protective immunity against blood-borne tumors.,Immunity,2025,42010317,,
-55,39925708,10.1016/j.bioactmat.2025.01.018,Engineered bacterial membrane biomimetic covalent organic framework as nano-immunopotentiator for cancer immunotherapy.,Bioact Mater,2025,41219991,,
-56,41670631,10.1007/s00259-026-07804-7,Assessment of liver fibrosis and tumor burden in hepatocellular carcinoma using [18F]AlF-NOTA-FAPI-04 PET/CT: a prospective study.,Eur J Nucl Med Mol Imaging,2026,42349429,,
-57,39888328,10.1084/jem.20232123,"Periductal fibroblasts participate in liver homeostasis, fibrosis, and tumorigenesis.",J Exp Med,2025,42349429,,
-58,38229179,10.1002/advs.202306515,Spatial Transcriptomic and Metabolomic Landscapes of Oral Submucous Fibrosis-Derived Oral Squamous Cell Carcinoma and its Tumor Microenvironment.,Adv Sci (Weinh),2024,41219991,,
-59,39244216,10.1136/jitc-2024-009603,Intratumoral CXCL13+ CD160+ CD8+ T cells promote the formation of tertiary lymphoid structures to enhance the efficacy of immunotherapy in advanced gastric cancer.,J Immunother Cancer,2024,41219991,,
-60,38222314,10.1002/mco2.461,Unveiling the impact of tertiary lymphoid structures on immunotherapeutic responses of clear cell renal cell carcinoma.,MedComm (2020),2024,41219991,,
-61,38955417,10.1136/jitc-2024-009243,Mapping the complexity and diversity of tertiary lymphoid structures in primary and peritoneal metastatic gastric cancer.,J Immunother Cancer,2024,41219991,,
-62,39926286,10.3389/fonc.2025.1480461,Mature tertiary lymphoid structure associated CD103+ CD8+ Trm cells determined improved anti-tumor immune in breast cancer.,Front Oncol,2025,41219991,,
-63,38762674,10.1038/s41416-024-02712-9,HLA-A+ tertiary lymphoid structures with reactivated tumor infiltrating lymphocytes are associated with a positive immunotherapy response in esophageal squamous cell carcinoma.,Br J Cancer,2024,41219991,,
-64,38561380,10.1038/s41467-024-47068-z,Deciphering the spatial landscape and plasticity of immunosuppressive fibroblasts in breast cancer.,Nat Commun,2024,42349429,,
-65,39294496,10.1038/s41588-024-01914-4,Spatial transcriptomic analysis of primary and metastatic pancreatic cancers highlights tumor microenvironmental heterogeneity.,Nat Genet,2024,41933186,,
-66,39658657,10.1038/s41588-024-01998-y,Multi-omic profiling highlights factors associated with resistance to immuno-chemotherapy in non-small-cell lung cancer.,Nat Genet,2024,41219991,,
-67,39473903,10.1002/mco2.762,Reduced intestinal-to-diffuse conversion and immunosuppressive responses underlie superiority of neoadjuvant immunochemotherapy in gastric adenocarcinoma.,MedComm (2020),2024,41219991,,
-68,39236155,10.1126/science.adn0327,Hematopoietic aging promotes cancer by fueling IL-1⍺-driven emergency myelopoiesis.,Science,2024,42010317,,
-69,40038297,10.1038/s41467-025-57465-7,Antigen-presenting cancer associated fibroblasts enhance antitumor immunity and predict immunotherapy response.,Nat Commun,2025,42349429;41219991,,
-70,41687608,10.1016/j.ccell.2026.01.012,Lipid oxidation reprogramming in cancer-associated fibroblasts enhances CD8+ T cell cytotoxicity and therapeutic response.,Cancer Cell,2026,42349429,,
-71,39467150,10.1002/advs.202309631,Deciphering the Multifaceted Immune Landscape of Unresectable Primary Liver Cancer to Predict Immunotherapy Response.,Adv Sci (Weinh),2024,41219991,,
-72,39547231,10.1016/j.ccell.2024.10.012,Pericancerous cross-presentation to cytotoxic T lymphocytes impairs immunotherapeutic efficacy in hepatocellular carcinoma.,Cancer Cell,2024,41933186,,
-73,39138551,10.1186/s13073-024-01367-8,Spatial multiomics reveals a subpopulation of fibroblasts associated with cancer stemness in human hepatocellular carcinoma.,Genome Med,2024,42349429,,
-74,39920391,10.1038/s41591-025-03495-z,CAR-macrophage therapy for HER2-overexpressing advanced solid tumors: a phase 1 trial.,Nat Med,2025,42010317,,
-75,38640932,10.1016/j.ccell.2024.03.013,Identification of hypoxic macrophages in glioblastoma with therapeutic potential for vasculature normalization.,Cancer Cell,2024,41933186,,
-76,38514799,10.1038/s41587-024-02173-8,Starfysh integrates spatial transcriptomic and histologic data to reveal heterogeneous tumor-immune hubs.,Nat Biotechnol,2024,41933186,,
-77,39334513,10.1186/s40364-024-00656-z,Functional heterogeneity of cancer-associated fibroblasts with distinct neoadjuvant immunotherapy plus chemotherapy response in esophageal squamous cell carcinoma.,Biomark Res,2024,42349429,,
-78,40029549,10.1007/s13402-025-01052-x,Spatial distribution of tertiary lymphoid structures in the molecular and clinical context of non-small cell lung cancer.,Cell Oncol (Dordr),2025,41219991,,
-79,39627554,10.1038/s43018-024-00862-6,Unique structural configuration of EV-DNA primes Kupffer cell-mediated antitumor immunity to prevent metastatic progression.,Nat Cancer,2024,41219991,,
-80,38917789,10.1016/j.cell.2024.05.055,Open-ST: High-resolution spatial transcriptomics in 3D.,Cell,2024,40514448,,
-81,39163092,10.1158/1078-0432.ccr-24-1594,Chemotherapy Drives Tertiary Lymphoid Structures That Correlate with ICI-Responsive TCF1+CD8+ T Cells in Metastatic Ovarian Cancer.,Clin Cancer Res,2025,41219991,,
-82,39769051,10.3390/ijms252413286,Artificial Tertiary Lymphoid Structures: Exploring Mesenchymal Stromal Cells as a Platform for Immune Niche Formation.,Int J Mol Sci,2024,41219991,,
-83,40056907,10.1016/j.xcrm.2025.102017,Interferon-γ-stimulated antigen-presenting cancer-associated fibroblasts hinder neoadjuvant chemoimmunotherapy efficacy in lung cancer.,Cell Rep Med,2025,42349429,,
-84,39455892,10.1038/s41590-024-01990-y,Involuted TLS as a harbinger of HCC regression.,Nat Immunol,2024,41219991,,
-85,41521297,10.1186/s13058-025-02183-7,Spatial and temporal dynamics of cancer-associated fibroblast niches in breast cancer.,Breast Cancer Res,2026,42349429,,
-86,40097400,10.1038/s41392-025-02173-3,Monocyte-lineage tumor infiltration predicts immunoradiotherapy response in advanced pretreated soft-tissue sarcoma: phase 2 trial results.,Signal Transduct Target Ther,2025,41219991,,
-87,38867043,10.1038/s41586-024-07529-3,Obesity induces PD-1 on macrophages to suppress anti-tumour immunity.,Nature,2024,40514448,,
-88,39592577,10.1038/s41467-024-54145-w,Spatial transcriptomics reveals substantial heterogeneity in triple-negative breast cancer with potential clinical implications.,Nat Commun,2024,41219991,,
-89,39909044,10.1016/j.xcrm.2025.101934,Spatially resolved transcriptomics reveal the determinants of primary resistance to immunotherapy in NSCLC with mature tertiary lymphoid structures.,Cell Rep Med,2025,41219991,,
-90,39446585,10.1016/j.celrep.2024.114875,Comparing neoantigen cancer vaccines and immune checkpoint therapy unveils an effective vaccine and anti-TREM2 macrophage-targeting dual therapy.,Cell Rep,2024,42010317,,
-91,40532697,10.1016/j.cell.2025.05.027,STAMP: Single-cell transcriptomics analysis and multimodal profiling through imaging.,Cell,2025,41933186,,
-92,39633050,10.1038/s41586-024-08290-3,Evolution of myeloid-mediated immunotherapy resistance in prostate cancer.,Nature,2024,40514448,,
-93,38259481,10.3389/fimmu.2023.1334408,Low-dose radiotherapy promotes the formation of tertiary lymphoid structures in lung adenocarcinoma.,Front Immunol,2023,41219991,,
-94,40078998,10.3389/fimmu.2025.1534928,Development of a tertiary lymphoid structure-based prognostic model for breast cancer: integrating single-cell sequencing and machine learning to enhance patient outcomes.,Front Immunol,2025,41219991,,
-95,40702172,10.1038/s41586-025-09188-4,Humoral determinants of checkpoint immunotherapy.,Nature,2025,41219991,,
-96,40037357,10.1016/j.xcrm.2025.101989,Inflammatory reprogramming of the solid tumor microenvironment by infiltrating clonal hematopoiesis is associated with adverse outcomes.,Cell Rep Med,2025,42010317,,
-97,39122940,10.1038/s41592-024-02364-w,A thousand and one tumors: the promise of AI for cancer biology.,Nat Methods,2024,41933186,,
-98,40037925,10.1136/jitc-2024-011126,Transfer learning radiomic model predicts intratumoral tertiary lymphoid structures in hepatocellular carcinoma: a multicenter study.,J Immunother Cancer,2025,41219991,,
-99,40047249,10.1080/19490976.2025.2473511,Alcaligenes faecalis promotes colitis to colorectal cancer transition through IgA+ B cell suppression and vinculin acetylation.,Gut Microbes,2025,41219991,,
-100,38833363,10.1097/js9.0000000000001684,Deciphering tertiary lymphoid structure heterogeneity reveals prognostic signature and therapeutic potentials for colorectal cancer: a multicenter retrospective cohort study.,Int J Surg,2024,41219991,,
-101,39889712,10.1016/j.xcrm.2025.101931,"CAR T cells, CAR NK cells, and CAR macrophages exhibit distinct traits in glioma models but are similarly enhanced when combined with cytokines.",Cell Rep Med,2025,42010317,,
-102,38683161,10.1158/2159-8290.cd-23-0426,Senescent CAFs Mediate Immunosuppression and Drive Breast Cancer Progression.,Cancer Discov,2024,42349429,,
-103,39331720,10.1126/sciadv.adp4942,SpaTopic: A statistical learning framework for exploring tumor spatial architecture from spatially resolved transcriptomic data.,Sci Adv,2024,41219991,,
-104,39303725,10.1016/j.ccell.2024.08.020,Cross-tissue human fibroblast atlas reveals myofibroblast subtypes with distinct roles in immune modulation.,Cancer Cell,2024,42349429,,
-105,39970209,10.1126/sciadv.adr1299,Intratumoral antigen-presenting cell activation by a nanovesicle for the concurrent tertiary lymphoid structure de novo neogenesis.,Sci Adv,2025,41219991,,
-106,39992403,10.1158/2159-8290.cd-24-0991,Presence of Tertiary Lymphoid Structures and Exhausted Tissue-Resident T Cells Determines Clinical Response to PD-1 Blockade in Renal Cell Carcinoma.,Cancer Discov,2025,41219991,,
-107,38497601,10.1021/acsnano.4c01180,Biomimetic Tertiary Lymphoid Structures with Microporous Annealed Particle Scaffolds for Cancer Postoperative Therapy.,ACS Nano,2024,41219991,,
-108,38287014,10.1038/s41467-024-45240-z,Semi-supervised integration of single-cell transcriptomics data.,Nat Commun,2024,41933186,,
-109,39067874,10.1136/jitc-2024-009232,Density of tertiary lymphoid structures predicts clinical outcome in breast cancer brain metastasis.,J Immunother Cancer,2024,41219991,,
-110,39661055,10.1158/2326-6066.cir-24-0299,"Tertiary Lymphoid Structures in Pancreatic Cancer are Structurally Homologous, Share Gene Expression Patterns and B-cell Clones with Secondary Lymphoid Organs, but Show Increased T-cell Activation.",Cancer Immunol Res,2025,41219991,,
-111,39173635,10.1016/j.xcrm.2024.101695,Spatial transcriptomic validation of a biomimetic model of fibrosis enables re-evaluation of a therapeutic antibody targeting LOXL2.,Cell Rep Med,2024,42349429,,
-112,39414943,10.1038/s42003-024-07043-2,"snPATHO-seq, a versatile FFPE single-nucleus RNA sequencing method to unlock pathology archives.",Commun Biol,2024,41933186,,
-113,38056464,10.1016/j.xcrm.2023.101307,Bexmarilimab-induced macrophage activation leads to treatment benefit in solid tumors: The phase I/II first-in-human MATINS trial.,Cell Rep Med,2023,42010317,,
-114,39321806,10.1016/j.immuni.2024.08.015,Interleukin-34-orchestrated tumor-associated macrophage reprogramming is required for tumor immune escape driven by p53 inactivation.,Immunity,2024,42010317,,
-115,40166933,10.1172/jci181517,ACAT1 regulates tertiary lymphoid structures and correlates with immunotherapy response in non-small cell lung cancer.,J Clin Invest,2025,41219991,,
-116,40009215,10.1007/s00262-025-03975-8,A tumor-binding antibody with cross-reactivity to viral antigens.,Cancer Immunol Immunother,2025,41219991,,
-117,40069827,10.1186/s13046-025-03341-7,Single-cell transcriptomics analysis reveals that the tumor-infiltrating B cells determine the indolent fate of papillary thyroid carcinoma.,J Exp Clin Cancer Res,2025,41219991,,
-118,38915088,10.1186/s13059-024-03299-3,scHolography: a computational method for single-cell spatial neighborhood reconstruction and analysis.,Genome Biol,2024,41933186,,
-119,38091953,10.1016/j.immuni.2023.11.008,Single-cell functional genomics reveals determinants of sensitivity and resistance to natural killer cells in blood cancers.,Immunity,2023,41933186,,
-120,38458196,10.1016/j.xcrm.2024.101448,An immune cell map of human lung adenocarcinoma development reveals an anti-tumoral role of the Tfh-dependent tertiary lymphoid structure.,Cell Rep Med,2024,41219991,,
-121,39804971,10.1158/0008-5472.can-24-2274,Myeloid Cells Induce Infiltration and Activation of B Cells and CD4+ T Follicular Helper Cells to Sensitize Brain Metastases to Combination Immunotherapy.,Cancer Res,2025,41219991,,
-122,38908856,10.1136/jitc-2023-008613,Integrated analysis of tertiary lymphoid structures and immune infiltration in ccRCC microenvironment revealed their clinical significances: a multicenter cohort study.,J Immunother Cancer,2024,41219991,,
-123,40931076,10.1038/s41586-025-09493-y,Myeloid progenitor dysregulation fuels immunosuppressive macrophages in tumours.,Nature,2025,42010317,,
-124,39313646,10.1038/s41587-024-02411-z,"Coordinated, multicellular patterns of transcriptional variation that stratify patient cohorts are revealed by tensor decomposition.",Nat Biotechnol,2024,41933186,,
-125,37922365,10.1158/2326-6066.cir-23-0350,Bexmarilimab Activates Human Tumor-Associated Macrophages to Support Adaptive Immune Responses in Interferon-Poor Immune Microenvironments.,Cancer Immunol Res,2024,42010317,,
+1,38975886,10.1158/2159-8290.cd-24-0137,ROR2 Regulates Cellular Plasticity in Pancreatic Neoplasia and Adenocarcinoma.,Cancer Discov,2024,41933186,no,
+2,39448203,10.1136/jitc-2024-009963,VHL missense mutation delineate aggressive clear cell renal cell carcinoma subtype with favorable immunotherapeutic response.,J Immunother Cancer,2024,41219991,no,
+3,39058763,10.1126/sciimmunol.adk3981,Timing and location dictate monocyte fate and their transition to tumor-associated macrophages.,Sci Immunol,2024,42010317,yes,omics
+4,39137726,10.1016/j.ccell.2024.07.006,CCL19-producing fibroblasts promote tertiary lymphoid structure formation enhancing anti-tumor IgG response in colorectal cancer liver metastasis.,Cancer Cell,2024,41219991,yes,omics
+5,39888676,10.1158/2326-6066.cir-24-0979,Tertiary Lymphoid Structures Are Associated with Enhanced Macrophage Activation and Immune Checkpoint Expression and Predict Outcome in Cervical Cancer.,Cancer Immunol Res,2025,41219991,no,
+6,39237300,10.1101/gr.279126.124,A Bayesian framework for inferring dynamic intercellular interactions from time-series single-cell data.,Genome Res,2024,41933186,no,
+7,38040418,10.1136/jitc-2023-006667,Heterogeneity in tertiary lymphoid structures predicts distinct prognosis and immune microenvironment characterizations of clear cell renal cell carcinoma.,J Immunother Cancer,2023,41219991,no,
+8,40346775,10.1002/eji.202551804,VSIG4-Expressing Macrophages Contribute to Antiparasitic and Antimetastatic Responses in the Peritoneal Cavity.,Eur J Immunol,2025,42010317,no,
+9,38109551,10.1073/pnas.2310221120,Hyperactive Rac stimulates cannibalism of living target cells and enhances CAR-M-mediated cancer cell killing.,Proc Natl Acad Sci U S A,2023,42010317,no,
+10,38441961,10.1172/jci.insight.165544,TGF-β1 induces PD-1 expression in macrophages through SMAD3/STAT3 cooperative signaling in chronic inflammation.,JCI Insight,2024,40514448,no,
+11,38875320,10.1126/sciimmunol.adh5462,Overexpression of Malat1 drives metastasis through inflammatory reprogramming of the tumor microenvironment.,Sci Immunol,2024,42010317,no,
+12,39455893,10.1038/s41590-024-01992-w,Immunotherapy response induces divergent tertiary lymphoid structure morphologies in hepatocellular carcinoma.,Nat Immunol,2024,41219991,yes,resistance
+13,38683144,10.1158/2159-8290.cd-23-0428,Senescence Defines a Distinct Subset of Myofibroblasts That Orchestrates Immunosuppression in Pancreatic Cancer.,Cancer Discov,2024,42349429,no,
+14,38758808,10.1126/sciimmunol.adi5374,TREM2 deficiency reprograms intestinal macrophages and microbiota to enhance anti-PD-1 tumor immunotherapy.,Sci Immunol,2024,42010317,yes,resistance
+15,38678021,10.1038/s41467-024-47949-3,Macrophage-fibroblast JAK/STAT dependent crosstalk promotes liver metastatic outgrowth in pancreatic cancer.,Nat Commun,2024,42349429,no,
+16,38552005,10.1158/2159-8290.cd-23-1300,Spatially Segregated Macrophage Populations Predict Distinct Outcomes in Colon Cancer.,Cancer Discov,2024,40514448;42010317,yes,omics
+17,38717149,10.1158/2767-9764.crc-24-0205,LYVE-1-expressing Macrophages Modulate the Hyaluronan-containing Extracellular Matrix in the Mammary Stroma and Contribute to Mammary Tumor Growth.,Cancer Res Commun,2024,42010317,no,
+18,40102688,10.1038/s41588-025-02120-6,Quantitative characterization of cell niches in spatially resolved omics data.,Nat Genet,2025,41933186,no,
+19,39753140,10.1016/j.ccell.2024.12.006,Infiltrating plasma cells maintain glioblastoma stem cells through IgG-Tumor binding.,Cancer Cell,2025,41219991,yes,omics
+20,39049036,10.1186/s12967-024-05409-y,Spatial dynamics of tertiary lymphoid aggregates in head and neck cancer: insights into immunotherapy response.,J Transl Med,2024,41219991,yes,both
+21,39870619,10.1038/s41421-024-00747-z,Stromal architecture and fibroblast subpopulations with opposing effects on outcomes in hepatocellular carcinoma.,Cell Discov,2025,42349429,yes,omics
+22,38118422,10.1016/j.xcrm.2023.101256,FLT3L-dependent dendritic cells control tumor immunity by modulating Treg and NK cell homeostasis.,Cell Rep Med,2023,40514448,yes,resistance
+23,39988347,10.1136/jitc-2024-010947,Targeted delivery of CCL3 reprograms macrophage antigen presentation and enhances the efficacy of immune checkpoint blockade therapy in hepatocellular carcinoma.,J Immunother Cancer,2025,41219991,yes,resistance
+24,38759655,10.1016/j.ccell.2024.04.012,Integrative molecular and spatial analysis reveals evolutionary dynamics and tumor-immune interplay of in situ and invasive acral melanoma.,Cancer Cell,2024,41933186,yes,omics
+25,38428410,10.1016/j.ccell.2024.02.001,Multi-omic profiling of follicular lymphoma reveals changes in tissue architecture and enhanced stromal remodeling in high-risk patients.,Cancer Cell,2024,40514448,no,
+26,39137402,10.1158/0008-5472.can-23-2716,LTβR Agonism Promotes Antitumor Immune Responses via Modulation of the Tumor Microenvironment.,Cancer Res,2024,41219991,yes,resistance
+27,41544628,10.1016/j.ccell.2025.12.018,Single-cell screens identify ADAM12 as a fibroblast checkpoint impeding anti-tumor immunity.,Cancer Cell,2026,42349429,yes,omics
+28,39551185,10.1016/j.annonc.2024.11.008,Tumor and blood B-cell abundance outperforms established immune checkpoint blockade response prediction signatures in head and neck cancer.,Ann Oncol,2024,41219991,yes,resistance
+29,38622132,10.1038/s41467-024-47185-9,Microenvironmental reorganization in brain tumors following radiotherapy and recurrence revealed by hyperplexed immunofluorescence imaging.,Nat Commun,2024,40514448,yes,omics
+30,40269162,10.1038/s41586-025-08927-x,Spatial mapping of transcriptomic plasticity in metastatic pancreatic cancer.,Nature,2025,42349429,yes,omics
+31,41372623,10.1038/s41592-025-02899-6,Novae: a graph-based foundation model for spatial transcriptomics data.,Nat Methods,2025,41933186,no,
+32,40307254,10.1038/s41467-025-59326-9,CAR macrophages with built-In CD47 blocker combat tumor antigen heterogeneity and activate T cells via cross-presentation.,Nat Commun,2025,42010317,yes,resistance
+33,40591598,10.1073/pnas.2425452122,Clustered macrophages cooperate to eliminate tumors via coordinated intrudopodia.,Proc Natl Acad Sci U S A,2025,42010317,no,
+34,38159908,10.1016/j.annonc.2023.12.011,B-cell infiltration is associated with survival outcomes following programmed cell death protein 1 inhibition in head and neck squamous cell carcinoma.,Ann Oncol,2023,41219991,yes,resistance
+35,39545417,10.1172/jci179527,Inducible CCR2+ nonclassical monocytes mediate the regression of cancer metastasis.,J Clin Invest,2024,42010317,no,
+36,39572525,10.1038/s41392-024-02029-2,Neoadjuvant oncolytic virus orienx010 and toripalimab in resectable acral melanoma: a phase Ib trial.,Signal Transduct Target Ther,2024,41219991,no,
+37,39739621,10.1002/advs.202410998,Tertiary Lymphoid Structures are Linked to Enhanced Antitumor Immunity and Better Prognosis in Muscle-Invasive Bladder Cancer.,Adv Sci (Weinh),2024,41219991,yes,omics
+38,39513934,10.7554/elife.101221,FABP4-mediated lipid accumulation and lipolysis in tumor-associated macrophages promote breast cancer metastasis.,Elife,2024,42010317,no,
+39,38630822,10.1126/sciadv.adk8805,Spatiotemporal architecture of immune cells and cancer-associated fibroblasts in high-grade serous ovarian carcinoma.,Sci Adv,2024,41219991,yes,omics
+40,41083897,10.1038/s41592-025-02808-x,Deep generative modeling of sample-level heterogeneity in single-cell genomics.,Nat Methods,2025,41933186,no,
+41,38332180,10.1038/s41416-024-02598-7,Synergistic induction of tertiary lymphoid structures by chemoimmunotherapy in bladder cancer.,Br J Cancer,2024,41219991,yes,resistance
+42,39426955,10.1038/s41467-024-53262-w,Spatial dynamics of CD39+CD8+ exhausted T cell reveal tertiary lymphoid structures-mediated response to PD-1 blockade in esophageal cancer.,Nat Commun,2024,41219991,yes,both
+43,39789182,10.1038/s43018-024-00896-w,Immunogenomic determinants of exceptional response to immune checkpoint inhibition in renal cell carcinoma.,Nat Cancer,2025,41219991,yes,resistance
+44,39862865,10.1016/j.immuni.2025.01.002,Spatially restricted and ontogenically distinct hepatic macrophages are required for tissue repair.,Immunity,2025,42010317,no,
+45,39956331,10.1053/j.gastro.2025.01.244,TREM2 Depletion in Pancreatic Cancer Elicits Pathogenic Inflammation and Accelerates Tumor Progression via Enriching IL-1β+ Macrophages.,Gastroenterology,2025,42010317,no,
+46,40122596,10.1136/gutjnl-2024-333638,Endothelial-like cancer-associated fibroblasts facilitate pancreatic cancer metastasis via vasculogenic mimicry and paracrine signalling.,Gut,2025,42349429,no,
+47,38861924,10.1016/j.ccell.2024.05.013,Interruption of the intratumor CD8+ T cell:Treg crosstalk improves the efficacy of PD-1 immunotherapy.,Cancer Cell,2024,40514448,yes,resistance
+48,39747845,10.1038/s41467-024-55430-4,Trigger inducible tertiary lymphoid structure formation using covalent organic frameworks for cancer immunotherapy.,Nat Commun,2025,41219991,yes,resistance
+49,40081947,10.1136/jitc-2024-011030,Targeting MARCO in combination with anti-CTLA-4 leads to enhanced melanoma regression and immune cell infiltration via macrophage reprogramming.,J Immunother Cancer,2025,42010317,yes,resistance
+50,39255773,10.1016/j.ccell.2024.08.011,"Classifying cancer-associated fibroblasts-The good, the bad, and the target.",Cancer Cell,2024,42349429,no,
+51,38783148,10.1038/s41587-024-02235-x,Mapping variant effects on anti-tumor hallmarks of primary human T cells with base-editing screens.,Nat Biotechnol,2024,41933186,no,
+52,37941134,10.1093/neuonc/noad214,TREM2 mediates MHCII-associated CD4+ T-cell response against gliomas.,Neuro Oncol,2024,42010317,no,
+53,38157863,10.1016/j.ccell.2023.12.002,EGFR-activated myofibroblasts promote metastasis of pancreatic cancer.,Cancer Cell,2023,42349429,no,
+54,40139188,10.1016/j.immuni.2025.02.027,Metallophilic marginal zone macrophages cross-prime CD8+ T cell-mediated protective immunity against blood-borne tumors.,Immunity,2025,42010317,no,
+55,39925708,10.1016/j.bioactmat.2025.01.018,Engineered bacterial membrane biomimetic covalent organic framework as nano-immunopotentiator for cancer immunotherapy.,Bioact Mater,2025,41219991,yes,resistance
+56,41670631,10.1007/s00259-026-07804-7,Assessment of liver fibrosis and tumor burden in hepatocellular carcinoma using [18F]AlF-NOTA-FAPI-04 PET/CT: a prospective study.,Eur J Nucl Med Mol Imaging,2026,42349429,no,
+57,39888328,10.1084/jem.20232123,"Periductal fibroblasts participate in liver homeostasis, fibrosis, and tumorigenesis.",J Exp Med,2025,42349429,no,
+58,38229179,10.1002/advs.202306515,Spatial Transcriptomic and Metabolomic Landscapes of Oral Submucous Fibrosis-Derived Oral Squamous Cell Carcinoma and its Tumor Microenvironment.,Adv Sci (Weinh),2024,41219991,yes,omics
+59,39244216,10.1136/jitc-2024-009603,Intratumoral CXCL13+ CD160+ CD8+ T cells promote the formation of tertiary lymphoid structures to enhance the efficacy of immunotherapy in advanced gastric cancer.,J Immunother Cancer,2024,41219991,yes,both
+60,38222314,10.1002/mco2.461,Unveiling the impact of tertiary lymphoid structures on immunotherapeutic responses of clear cell renal cell carcinoma.,MedComm (2020),2024,41219991,yes,resistance
+61,38955417,10.1136/jitc-2024-009243,Mapping the complexity and diversity of tertiary lymphoid structures in primary and peritoneal metastatic gastric cancer.,J Immunother Cancer,2024,41219991,yes,omics
+62,39926286,10.3389/fonc.2025.1480461,Mature tertiary lymphoid structure associated CD103+ CD8+ Trm cells determined improved anti-tumor immune in breast cancer.,Front Oncol,2025,41219991,no,
+63,38762674,10.1038/s41416-024-02712-9,HLA-A+ tertiary lymphoid structures with reactivated tumor infiltrating lymphocytes are associated with a positive immunotherapy response in esophageal squamous cell carcinoma.,Br J Cancer,2024,41219991,yes,both
+64,38561380,10.1038/s41467-024-47068-z,Deciphering the spatial landscape and plasticity of immunosuppressive fibroblasts in breast cancer.,Nat Commun,2024,42349429,yes,omics
+65,39294496,10.1038/s41588-024-01914-4,Spatial transcriptomic analysis of primary and metastatic pancreatic cancers highlights tumor microenvironmental heterogeneity.,Nat Genet,2024,41933186,yes,omics
+66,39658657,10.1038/s41588-024-01998-y,Multi-omic profiling highlights factors associated with resistance to immuno-chemotherapy in non-small-cell lung cancer.,Nat Genet,2024,41219991,yes,both
+67,39473903,10.1002/mco2.762,Reduced intestinal-to-diffuse conversion and immunosuppressive responses underlie superiority of neoadjuvant immunochemotherapy in gastric adenocarcinoma.,MedComm (2020),2024,41219991,yes,resistance
+68,39236155,10.1126/science.adn0327,Hematopoietic aging promotes cancer by fueling IL-1⍺-driven emergency myelopoiesis.,Science,2024,42010317,no,
+69,40038297,10.1038/s41467-025-57465-7,Antigen-presenting cancer associated fibroblasts enhance antitumor immunity and predict immunotherapy response.,Nat Commun,2025,42349429;41219991,yes,resistance
+70,41687608,10.1016/j.ccell.2026.01.012,Lipid oxidation reprogramming in cancer-associated fibroblasts enhances CD8+ T cell cytotoxicity and therapeutic response.,Cancer Cell,2026,42349429,no,
+71,39467150,10.1002/advs.202309631,Deciphering the Multifaceted Immune Landscape of Unresectable Primary Liver Cancer to Predict Immunotherapy Response.,Adv Sci (Weinh),2024,41219991,yes,resistance
+72,39547231,10.1016/j.ccell.2024.10.012,Pericancerous cross-presentation to cytotoxic T lymphocytes impairs immunotherapeutic efficacy in hepatocellular carcinoma.,Cancer Cell,2024,41933186,yes,both
+73,39138551,10.1186/s13073-024-01367-8,Spatial multiomics reveals a subpopulation of fibroblasts associated with cancer stemness in human hepatocellular carcinoma.,Genome Med,2024,42349429,yes,omics
+74,39920391,10.1038/s41591-025-03495-z,CAR-macrophage therapy for HER2-overexpressing advanced solid tumors: a phase 1 trial.,Nat Med,2025,42010317,no,
+75,38640932,10.1016/j.ccell.2024.03.013,Identification of hypoxic macrophages in glioblastoma with therapeutic potential for vasculature normalization.,Cancer Cell,2024,41933186,yes,omics
+76,38514799,10.1038/s41587-024-02173-8,Starfysh integrates spatial transcriptomic and histologic data to reveal heterogeneous tumor-immune hubs.,Nat Biotechnol,2024,41933186,yes,omics
+77,39334513,10.1186/s40364-024-00656-z,Functional heterogeneity of cancer-associated fibroblasts with distinct neoadjuvant immunotherapy plus chemotherapy response in esophageal squamous cell carcinoma.,Biomark Res,2024,42349429,yes,both
+78,40029549,10.1007/s13402-025-01052-x,Spatial distribution of tertiary lymphoid structures in the molecular and clinical context of non-small cell lung cancer.,Cell Oncol (Dordr),2025,41219991,no,
+79,39627554,10.1038/s43018-024-00862-6,Unique structural configuration of EV-DNA primes Kupffer cell-mediated antitumor immunity to prevent metastatic progression.,Nat Cancer,2024,41219991,no,
+80,38917789,10.1016/j.cell.2024.05.055,Open-ST: High-resolution spatial transcriptomics in 3D.,Cell,2024,40514448,yes,omics
+81,39163092,10.1158/1078-0432.ccr-24-1594,Chemotherapy Drives Tertiary Lymphoid Structures That Correlate with ICI-Responsive TCF1+CD8+ T Cells in Metastatic Ovarian Cancer.,Clin Cancer Res,2025,41219991,yes,resistance
+82,39769051,10.3390/ijms252413286,Artificial Tertiary Lymphoid Structures: Exploring Mesenchymal Stromal Cells as a Platform for Immune Niche Formation.,Int J Mol Sci,2024,41219991,no,
+83,40056907,10.1016/j.xcrm.2025.102017,Interferon-γ-stimulated antigen-presenting cancer-associated fibroblasts hinder neoadjuvant chemoimmunotherapy efficacy in lung cancer.,Cell Rep Med,2025,42349429,yes,both
+84,39455892,10.1038/s41590-024-01990-y,Involuted TLS as a harbinger of HCC regression.,Nat Immunol,2024,41219991,no,
+85,41521297,10.1186/s13058-025-02183-7,Spatial and temporal dynamics of cancer-associated fibroblast niches in breast cancer.,Breast Cancer Res,2026,42349429,yes,omics
+86,40097400,10.1038/s41392-025-02173-3,Monocyte-lineage tumor infiltration predicts immunoradiotherapy response in advanced pretreated soft-tissue sarcoma: phase 2 trial results.,Signal Transduct Target Ther,2025,41219991,yes,resistance
+87,38867043,10.1038/s41586-024-07529-3,Obesity induces PD-1 on macrophages to suppress anti-tumour immunity.,Nature,2024,40514448,yes,resistance
+88,39592577,10.1038/s41467-024-54145-w,Spatial transcriptomics reveals substantial heterogeneity in triple-negative breast cancer with potential clinical implications.,Nat Commun,2024,41219991,yes,both
+89,39909044,10.1016/j.xcrm.2025.101934,Spatially resolved transcriptomics reveal the determinants of primary resistance to immunotherapy in NSCLC with mature tertiary lymphoid structures.,Cell Rep Med,2025,41219991,yes,both
+90,39446585,10.1016/j.celrep.2024.114875,Comparing neoantigen cancer vaccines and immune checkpoint therapy unveils an effective vaccine and anti-TREM2 macrophage-targeting dual therapy.,Cell Rep,2024,42010317,yes,resistance
+91,40532697,10.1016/j.cell.2025.05.027,STAMP: Single-cell transcriptomics analysis and multimodal profiling through imaging.,Cell,2025,41933186,no,
+92,39633050,10.1038/s41586-024-08290-3,Evolution of myeloid-mediated immunotherapy resistance in prostate cancer.,Nature,2024,40514448,yes,both
+93,38259481,10.3389/fimmu.2023.1334408,Low-dose radiotherapy promotes the formation of tertiary lymphoid structures in lung adenocarcinoma.,Front Immunol,2023,41219991,yes,resistance
+94,40078998,10.3389/fimmu.2025.1534928,Development of a tertiary lymphoid structure-based prognostic model for breast cancer: integrating single-cell sequencing and machine learning to enhance patient outcomes.,Front Immunol,2025,41219991,no,
+95,40702172,10.1038/s41586-025-09188-4,Humoral determinants of checkpoint immunotherapy.,Nature,2025,41219991,no,
+96,40037357,10.1016/j.xcrm.2025.101989,Inflammatory reprogramming of the solid tumor microenvironment by infiltrating clonal hematopoiesis is associated with adverse outcomes.,Cell Rep Med,2025,42010317,no,
+97,39122940,10.1038/s41592-024-02364-w,A thousand and one tumors: the promise of AI for cancer biology.,Nat Methods,2024,41933186,no,
+98,40037925,10.1136/jitc-2024-011126,Transfer learning radiomic model predicts intratumoral tertiary lymphoid structures in hepatocellular carcinoma: a multicenter study.,J Immunother Cancer,2025,41219991,yes,resistance
+99,40047249,10.1080/19490976.2025.2473511,Alcaligenes faecalis promotes colitis to colorectal cancer transition through IgA+ B cell suppression and vinculin acetylation.,Gut Microbes,2025,41219991,no,
+100,38833363,10.1097/js9.0000000000001684,Deciphering tertiary lymphoid structure heterogeneity reveals prognostic signature and therapeutic potentials for colorectal cancer: a multicenter retrospective cohort study.,Int J Surg,2024,41219991,no,
+101,39889712,10.1016/j.xcrm.2025.101931,"CAR T cells, CAR NK cells, and CAR macrophages exhibit distinct traits in glioma models but are similarly enhanced when combined with cytokines.",Cell Rep Med,2025,42010317,yes,resistance
+102,38683161,10.1158/2159-8290.cd-23-0426,Senescent CAFs Mediate Immunosuppression and Drive Breast Cancer Progression.,Cancer Discov,2024,42349429,no,
+103,39331720,10.1126/sciadv.adp4942,SpaTopic: A statistical learning framework for exploring tumor spatial architecture from spatially resolved transcriptomic data.,Sci Adv,2024,41219991,yes,omics
+104,39303725,10.1016/j.ccell.2024.08.020,Cross-tissue human fibroblast atlas reveals myofibroblast subtypes with distinct roles in immune modulation.,Cancer Cell,2024,42349429,yes,omics
+105,39970209,10.1126/sciadv.adr1299,Intratumoral antigen-presenting cell activation by a nanovesicle for the concurrent tertiary lymphoid structure de novo neogenesis.,Sci Adv,2025,41219991,no,
+106,39992403,10.1158/2159-8290.cd-24-0991,Presence of Tertiary Lymphoid Structures and Exhausted Tissue-Resident T Cells Determines Clinical Response to PD-1 Blockade in Renal Cell Carcinoma.,Cancer Discov,2025,41219991,yes,both
+107,38497601,10.1021/acsnano.4c01180,Biomimetic Tertiary Lymphoid Structures with Microporous Annealed Particle Scaffolds for Cancer Postoperative Therapy.,ACS Nano,2024,41219991,no,
+108,38287014,10.1038/s41467-024-45240-z,Semi-supervised integration of single-cell transcriptomics data.,Nat Commun,2024,41933186,no,
+109,39067874,10.1136/jitc-2024-009232,Density of tertiary lymphoid structures predicts clinical outcome in breast cancer brain metastasis.,J Immunother Cancer,2024,41219991,no,
+110,39661055,10.1158/2326-6066.cir-24-0299,"Tertiary Lymphoid Structures in Pancreatic Cancer are Structurally Homologous, Share Gene Expression Patterns and B-cell Clones with Secondary Lymphoid Organs, but Show Increased T-cell Activation.",Cancer Immunol Res,2025,41219991,no,
+111,39173635,10.1016/j.xcrm.2024.101695,Spatial transcriptomic validation of a biomimetic model of fibrosis enables re-evaluation of a therapeutic antibody targeting LOXL2.,Cell Rep Med,2024,42349429,no,
+112,39414943,10.1038/s42003-024-07043-2,"snPATHO-seq, a versatile FFPE single-nucleus RNA sequencing method to unlock pathology archives.",Commun Biol,2024,41933186,no,
+113,38056464,10.1016/j.xcrm.2023.101307,Bexmarilimab-induced macrophage activation leads to treatment benefit in solid tumors: The phase I/II first-in-human MATINS trial.,Cell Rep Med,2023,42010317,yes,resistance
+114,39321806,10.1016/j.immuni.2024.08.015,Interleukin-34-orchestrated tumor-associated macrophage reprogramming is required for tumor immune escape driven by p53 inactivation.,Immunity,2024,42010317,yes,resistance
+115,40166933,10.1172/jci181517,ACAT1 regulates tertiary lymphoid structures and correlates with immunotherapy response in non-small cell lung cancer.,J Clin Invest,2025,41219991,yes,resistance
+116,40009215,10.1007/s00262-025-03975-8,A tumor-binding antibody with cross-reactivity to viral antigens.,Cancer Immunol Immunother,2025,41219991,no,
+117,40069827,10.1186/s13046-025-03341-7,Single-cell transcriptomics analysis reveals that the tumor-infiltrating B cells determine the indolent fate of papillary thyroid carcinoma.,J Exp Clin Cancer Res,2025,41219991,yes,omics
+118,38915088,10.1186/s13059-024-03299-3,scHolography: a computational method for single-cell spatial neighborhood reconstruction and analysis.,Genome Biol,2024,41933186,no,
+119,38091953,10.1016/j.immuni.2023.11.008,Single-cell functional genomics reveals determinants of sensitivity and resistance to natural killer cells in blood cancers.,Immunity,2023,41933186,no,
+120,38458196,10.1016/j.xcrm.2024.101448,An immune cell map of human lung adenocarcinoma development reveals an anti-tumoral role of the Tfh-dependent tertiary lymphoid structure.,Cell Rep Med,2024,41219991,yes,omics
+121,39804971,10.1158/0008-5472.can-24-2274,Myeloid Cells Induce Infiltration and Activation of B Cells and CD4+ T Follicular Helper Cells to Sensitize Brain Metastases to Combination Immunotherapy.,Cancer Res,2025,41219991,yes,resistance
+122,38908856,10.1136/jitc-2023-008613,Integrated analysis of tertiary lymphoid structures and immune infiltration in ccRCC microenvironment revealed their clinical significances: a multicenter cohort study.,J Immunother Cancer,2024,41219991,no,
+123,40931076,10.1038/s41586-025-09493-y,Myeloid progenitor dysregulation fuels immunosuppressive macrophages in tumours.,Nature,2025,42010317,yes,resistance
+124,39313646,10.1038/s41587-024-02411-z,"Coordinated, multicellular patterns of transcriptional variation that stratify patient cohorts are revealed by tensor decomposition.",Nat Biotechnol,2024,41933186,no,
+125,37922365,10.1158/2326-6066.cir-23-0350,Bexmarilimab Activates Human Tumor-Associated Macrophages to Support Adaptive Immune Responses in Interferon-Poor Immune Microenvironments.,Cancer Immunol Res,2024,42010317,yes,both
 126,40275395,10.1186/s13059-025-03554-1,InSituCor: exploring spatially correlated genes conditional on the cell type landscape.,Genome Biol,2025,41933186,,
 127,41258075,10.1038/s12276-025-01573-3,Single-cell transcriptomic profiling reveals liver fibrosis in colorectal cancer liver metastasis.,Exp Mol Med,2025,42349429,,
 128,39267037,10.1186/s12967-024-05613-w,Spatial transcriptomics reveals tumor-derived SPP1 induces fibroblast chemotaxis and activation in the hepatocellular carcinoma microenvironment.,J Transl Med,2024,42349429,,

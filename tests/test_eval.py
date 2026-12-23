@@ -7,9 +7,12 @@ from unittest import mock
 from base import ROOT, OfflineTestCase, store
 
 import check_recall
-import export_decisions
 import fetch_pubmed
+import llm
 import make_gold
+import score_eval
+from llm_fakes import client
+from test_score import ABSTRACT, Model
 
 CFG = store.load_json(ROOT / "config" / "queries.json", None)
 
@@ -72,9 +75,39 @@ class DecisionTest(unittest.TestCase):
         sample = [{"key": k, "split": "test"} for k in "abcd"]
         papers = {"a": {"status": "scored", "selected": True, "score_total": 5, "rules_version": "2"},
                   "b": {"status": "irrelevant"}, "c": {"status": "pending", "score_total": 4}}
-        rows = export_decisions.decisions(sample, papers)
+        rows = score_eval.decisions(sample, papers)
         self.assertEqual([r["selected"] for r in rows], ["yes", "no", "", ""])
         self.assertEqual(rows[2]["total"], "")
+
+
+class ScoreEvalTest(OfflineTestCase):
+    SAMPLE = [{"key": "10.1/a", "split": "tune", "title": "t"}]
+
+    def setUp(self):
+        super().setUp()
+        store.save_papers({"10.1/a": {"doi": "10.1/a", "title": "t", "types": ["Journal Article"], "status": "scored",
+                                      "selected": False, "score_total": 1, "relevance": {"relevant": False}}})
+        self.before = store.PAPERS.read_bytes()
+        store.save_abstracts({"10.1/a": ABSTRACT})
+        store.save_json(llm.usage_path(), {"records": []})
+
+    def test_scores_afresh_and_leaves_the_site_data_alone(self):
+        c = client(Model())
+        rows = score_eval.run(self.SAMPLE, c, log=lambda *a: None)
+        self.assertEqual((rows[0]["selected"], rows[0]["total"]), ("yes", 5))
+        self.assertEqual(len(c.transport.requests), 3)  # relevance and two scores, no summary
+        self.assertEqual(store.PAPERS.read_bytes(), self.before)
+
+    def test_file_is_written_only_after_a_complete_run(self):
+        folder = store.PAPERS.parent
+        with open(folder / "sample.csv", "w", encoding="utf-8", newline="") as f:
+            csv.writer(f).writerows([["key", "split", "title"], ["10.1/a", "tune", "t"]])
+        out = folder / "model_decisions.csv"
+        with mock.patch.object(score_eval, "EVAL", folder):
+            code = score_eval.main(client(Model(relevance=[(402, b"")])), log=lambda *a: None)
+            self.assertEqual((code, out.exists()), (1, False))
+            code = score_eval.main(client(Model()), log=lambda *a: None)
+            self.assertEqual((code, out.read_text("utf-8").splitlines()[1]), (0, "10.1/a,tune,yes,5,3"))
 
 
 if __name__ == "__main__":
