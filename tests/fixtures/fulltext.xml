@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<article>
+<front><article-meta>
+<contrib-group><contrib><name><surname>AUTHORNAME</surname></name><aff>AFFILIATIONTEXT</aff></contrib></contrib-group>
+<aff id="a1">SECONDAFFILIATION</aff>
+<abstract><sec><title>Background</title><p>Invented abstract of a fictional study.</p></sec></abstract>
+<abstract abstract-type="graphical"><p>GRAPHICALONLY</p></abstract>
+</article-meta></front>
+<body>
+<sec sec-type="intro"><title>Introduction</title>
+<p>INTROMARK fictional background<xref ref-type="bibr" rid="r1">17</xref>.</p>
+<p>Invented introduction sentence number 0 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 1 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 2 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 3 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 4 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 5 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 6 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 7 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 8 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 9 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 10 describes a made-up experiment for testing the parser only.</p>
+<p>Invented introduction sentence number 11 describes a made-up experiment for testing the parser only.</p>
+</sec>
+<sec sec-type="methods"><title>Materials and methods</title><p>METHODMARK fictional protocol.</p>
+<p>Invented method sentence number 0 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 1 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 2 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 3 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 4 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 5 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 6 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 7 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 8 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 9 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 10 describes a made-up experiment for testing the parser only.</p>
+<p>Invented method sentence number 11 describes a made-up experiment for testing the parser only.</p>
+
+<sec><title>Data and code availability</title><p>DATAMARK deposited under FAKE0001.</p></sec></sec>
+<sec><title>Imaginary cells shape an imaginary niche</title><p>RESULTMARK fictional observation with <italic>inline</italic> markup.</p>
+<p>Invented result sentence number 0 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 1 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 2 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 3 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 4 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 5 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 6 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 7 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 8 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 9 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 10 describes a made-up experiment for testing the parser only.</p>
+<p>Invented result sentence number 11 describes a made-up experiment for testing the parser only.</p>
+<fig><label>Figure 1</label><caption><p>CAPTIONMARK fictional figure.</p></caption></fig></sec>
+<sec sec-type="discussion"><title>Discussion</title><p>DISCUSSMARK fictional interpretation.</p>
+<p>Invented discussion sentence number 0 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 1 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 2 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 3 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 4 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 5 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 6 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 7 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 8 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 9 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 10 describes a made-up experiment for testing the parser only.</p>
+<p>Invented discussion sentence number 11 describes a made-up experiment for testing the parser only.</p>
+</sec>
+<sec><title>Author contributions</title><p>CONTRIBMARK</p></sec>
+<sec><title>Declarations</title><sec><title>Ethics approval</title><p>ETHICSMARK</p></sec>
+<sec><title>Availability of data and materials</title><p>NESTEDDATAMARK from a fictional archive.</p></sec></sec>
+<sec sec-type="fn-group"><title>Footnotes</title><fn-group><fn><p>FOOTMARK</p></fn>
+<fn><p>Data availability statement: FNDATAMARK on request.</p></fn></fn-group></sec>
+<sec sec-type="contrib-info"><title>Contributor Information</title><p>EMAILMARK</p></sec>
+<sec sec-type="ref-list"><title>References</title><sec><p>BODYREFMARK</p></sec></sec>
+<sec sec-type="associated-data"><title>Associated Data</title><sec><title>Supplementary Materials</title><p>SUPPMARK</p></sec></sec>
+</body>
+<back>
+<sec sec-type="COI-statement"><title>Declaration of interests</title><p>COIMARK</p></sec>
+<notes notes-type="data-availability"><title>Availability</title><p>BACKDATAMARK at a fictional repository.</p></notes>
+<fn-group><fn fn-type="COI-statement"><p>FNMARK</p></fn></fn-group>
+<ref-list><title>References</title><ref id="r1"><mixed-citation>REFERENCEMARK</mixed-citation></ref></ref-list>
+</back>
+</article>

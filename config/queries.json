@@ -1,13 +1,28 @@
 {
-  "tme_terms": ["tumor microenvironment","tumour microenvironment","tumor immune microenvironment","tumour immune microenvironment","tumor-associated macrophage","tumor-associated macrophages","tumour-associated macrophages","cancer-associated fibroblast","cancer-associated fibroblasts","tertiary lymphoid structure","tertiary lymphoid structures","tumor-infiltrating lymphocytes","tumour-infiltrating lymphocytes"],
-  "tracks": {
-    "resistance": {
-      "label": "Immunotherapy resistance",
-      "extra": "(immunotherapy[tiab] OR \"immune checkpoint\"[tiab]) AND (resistance[tiab] OR resistant[tiab])"
-    },
-    "omics": {
-      "label": "Single-cell & spatial",
-      "extra": "\"single-cell\"[tiab] OR \"spatial transcriptomics\"[tiab] OR \"spatial proteomics\"[tiab]"
-    }
+ "tme_terms": ["tumor microenvironment","tumour microenvironment","tumor immune microenvironment","tumour immune microenvironment","tumor-associated macrophage","tumor-associated macrophages","tumour-associated macrophages","cancer-associated fibroblast","cancer-associated fibroblasts","tertiary lymphoid structure","tertiary lymphoid structures","tumor-infiltrating lymphocytes","tumour-infiltrating lymphocytes"],
+ "tracks": {
+  "resistance": {
+   "label": "Immunotherapy resistance",
+   "groups": [["immunotherapy","immune checkpoint"],["resistance","resistant"]]
+  },
+  "omics": {
+   "label": "Single-cell & spatial",
+   "groups": [["single-cell","spatial transcriptomics","spatial proteomics"]]
   }
+ },
+ "crossref_journals": [
+  {"name": "Cancer Cell", "issn": "1535-6108"},
+  {"name": "Cancer Discovery", "issn": "2159-8290"},
+  {"name": "Nature Cancer", "issn": "2662-1347"},
+  {"name": "Cancer Immunology Research", "issn": "2326-6066"},
+  {"name": "Journal for ImmunoTherapy of Cancer", "issn": "2051-1426"},
+  {"name": "Immunity", "issn": "1074-7613"},
+  {"name": "Nature Immunology", "issn": "1529-2908"},
+  {"name": "Science Immunology", "issn": "2470-9468"},
+  {"name": "Nature Medicine", "issn": "1078-8956"},
+  {"name": "Nature", "issn": "0028-0836"},
+  {"name": "Science", "issn": "0036-8075"},
+  {"name": "Cell", "issn": "0092-8674"}
+ ],
+ "crossref_title_terms": ["tumor*","tumour*","antitumor*","antitumour*","cancer*","anticancer","carcinoma*","adenocarcinoma*","carcinogen*","sarcoma*","osteosarcoma*","melanoma*","glioma*","glioblastoma*","neuroblastoma*","medulloblastoma*","leukemia*","leukaemia*","lymphoma*","myeloma*","mesothelioma*","neoplas*","malignan*","metasta*","oncogen*","oncolog*","immunotherap*","immuno-oncology","checkpoint*","PD-1","PD-L1","CTLA-4","LAG-3","TIM-3","TIGIT","CAR-T","macrophage*","fibroblast*","myeloid","monocyte*","neutrophil*","lymphocyte*","Treg*","microenvironment*","MDSC*","HNSCC","NSCLC","PDAC","T cell*","B cell*","NK cell*","natural killer","dendritic cell*","suppressor cell*","regulatory T","tertiary lymphoid","immune evasion","immune escape"]
 }

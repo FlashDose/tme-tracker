@@ -2,11 +2,23 @@
 
 papers.json is a dict keyed by lower-case DOI, or "pmid:<id>" when there is no DOI.
 Tests redirect PAPERS and ABSTRACTS to a temporary directory.
+
+Fields added for the extra sources:
+  has_abstract   an abstract was available when the record was fetched (cache/ is not kept
+                 between GitHub runs, so this cannot be read from the cache)
+  retracted      true for retracted papers and withdrawn preprints (absent otherwise)
+  preprint_of    on the PREPRINT record: key of its published version in this file
+  published_as   on the PUBLISHED record: key of its preprint in this file ("appeared as")
+  published_ref  on a preprint: "pmid:<id>" of the published version named by Europe PMC
+  preprint_ref   on a published record: DOI of its preprint named by Crossref
+  no_abstract_expired  status was set to "unscored" because no abstract arrived in time
+preprint_of and published_as are recomputed by link_preprints() on every run.
 """
 import json
 import os
 import re
-from datetime import date
+import unicodedata
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -16,10 +28,18 @@ ABSTRACTS = ROOT / "cache" / "abstracts.json"
 # Written by scoring only. Fetching never sets or overwrites these.
 SCORE_FIELDS = frozenset({
     "status", "basis", "scores", "labels", "selected", "summary_en", "summary_zh",
-    "rules_version", "model", "relevance", "scored_at", "score_total", "error"})
+    "rules_version", "model", "relevance", "scored_at", "score_total", "error",
+    "kind", "title_zh", "reasons_zh"})
 # A lower-priority source can only fill empty fields of a higher-priority record.
 SOURCE_PRIORITY = {"pubmed": 2, "crossref": 1, "preprint": 1}
 EMPTY = (None, "", [], {})
+DEFAULTS = {"pmid": "", "doi": "", "pmcid": "", "title": "", "journal": "", "authors": [],
+            "types": [], "entered": "", "tracks": [], "has_abstract": False}
+TRUE_WINS = ("has_abstract", "retracted")  # once true, a later record cannot undo it
+UNSCORED_AFTER_DAYS = 14
+PREPRINT_SERVERS = ("biorxiv", "medrxiv")
+# "RETRACTED"/"WITHDRAWN" in capitals, or followed by a colon or closing bracket.
+RETRACTED_TITLE = re.compile(r"^\s*\[?(?:(?:RETRACTED|WITHDRAWN)\b|(?i:retracted|withdrawn)(?i:\s+article)?\s*[:\]])")
 
 
 def load_json(path, default):
@@ -64,7 +84,7 @@ def save_abstracts(abstracts):
 
 def normalize_doi(doi):
     doi = (doi or "").strip().lower()
-    return re.sub(r"^(https?://(dx\.)?doi\.org/|doi:)", "", doi).strip()
+    return re.sub(r"^((https?://)?((dx|www)\.)?doi\.org/|doi:)", "", doi).strip()
 
 
 def key_for(record):
@@ -110,7 +130,7 @@ def _combine(base, new):
             continue
         if field not in out or (value not in EMPTY and (wins or out[field] in EMPTY)):
             out[field] = value
-    out["tracks"] = sorted(set(base.get("tracks") or []) | set(new.get("tracks") or []))
+    _join(out, base, new)
     out["source"] = (new if wins else base).get("source") or "pubmed"
     return out
 
@@ -131,9 +151,17 @@ def merge(papers, record, today=None, abstracts=None):
     if pmid:
         found += [k for k, p in papers.items() if k != wanted and str(p.get("pmid") or "") == pmid]
 
+    # One DOI, two PMIDs: the record stored first keeps its PMID and bibliographic data.
+    stored_pmid = str(papers[wanted].get("pmid") or "") if wanted in papers else ""
+    if pmid and stored_pmid and pmid != stored_pmid:
+        kept = _fill(papers[wanted], {f: v for f, v in record.items()
+                                      if f not in SCORE_FIELDS and f not in ("first_seen", "source")})
+        papers[wanted] = _with_defaults(kept)
+        return wanted, False
+
     old = {}
     for k in sorted(found, key=lambda k: -_priority(papers[k])):  # stable: `wanted` wins ties
-        old = _combine(papers[k], {}) if not old else _fill(old, papers[k])
+        old = _fill(old, papers[k]) if old else dict(papers[k])
     if found:
         scored = papers[max(found, key=lambda k: _progress(papers[k]))]
         old = {f: v for f, v in old.items() if f not in SCORE_FIELDS}
@@ -143,6 +171,7 @@ def merge(papers, record, today=None, abstracts=None):
     seen = [papers[k]["first_seen"] for k in found if papers[k].get("first_seen")]
     merged["first_seen"] = min(seen) if seen else (today or date.today().isoformat())
     merged.setdefault("status", "pending")
+    merged = _with_defaults(merged)
 
     key = key_for(merged)
     for k in found:
@@ -159,5 +188,98 @@ def _fill(first, other):
     for field, value in other.items():
         if out.get(field) in EMPTY:
             out[field] = value
-    out["tracks"] = sorted(set(first.get("tracks") or []) | set(other.get("tracks") or []))
+    _join(out, first, other)
     return out
+
+
+def _join(out, a, b):
+    """Fields that combine both records: tracks (union) and the true-wins flags."""
+    out["tracks"] = sorted(set(a.get("tracks") or []) | set(b.get("tracks") or []))
+    for field in TRUE_WINS:
+        if a.get(field) or b.get(field):
+            out[field] = True
+
+
+def _with_defaults(paper):
+    for field, default in DEFAULTS.items():
+        if paper.get(field) is None:
+            paper[field] = type(default)()
+    return paper
+
+
+def is_preprint(p):
+    return (p.get("source") == "preprint" or "Preprint" in (p.get("types") or [])
+            or (p.get("journal") or "").lower() in PREPRINT_SERVERS)
+
+
+def is_duplicate(p, papers):
+    """A preprint whose published version is also stored: skip it when showing lists."""
+    return p.get("preprint_of") in papers
+
+
+def is_featured(p, papers):
+    """Selected by scoring, not retracted and not a duplicate preprint."""
+    return p.get("selected") is True and not p.get("retracted") and not is_duplicate(p, papers)
+
+
+def _plain(text):
+    text = unicodedata.normalize("NFKD", text or "").casefold()
+    return "".join(c for c in text if c.isalnum())
+
+
+def _title_author(p):
+    title, authors = _plain(p.get("title")), p.get("authors") or []
+    # Very short titles ("Reply", "Editorial") say nothing about identity.
+    return (title, _plain(authors[0])) if len(title) >= 25 and authors else None
+
+
+def link_preprints(papers):
+    """Set preprint_of / published_as from stored references, then from title + first author."""
+    for p in papers.values():
+        p.pop("preprint_of", None)
+        p.pop("published_as", None)
+    preprints = sorted(k for k, p in papers.items() if is_preprint(p))
+    published = sorted(k for k, p in papers.items() if not is_preprint(p))
+    by_pmid = {"pmid:" + str(papers[k]["pmid"]): k for k in published if papers[k].get("pmid")}
+    by_title, by_ref = {}, {}
+    for k in published:
+        match = _title_author(papers[k])
+        if match:
+            by_title.setdefault(match, k)
+        ref = normalize_doi(papers[k].get("preprint_ref"))
+        if ref:
+            by_ref.setdefault(ref, k)
+    for k in preprints:
+        p = papers[k]
+        target = by_pmid.get(p.get("published_ref")) or by_ref.get(k) or by_title.get(_title_author(p))
+        if target:
+            p["preprint_of"] = target
+            papers[target].setdefault("published_as", k)
+
+
+def mark_retracted_titles(papers):
+    for p in papers.values():
+        if RETRACTED_TITLE.match(p.get("title") or ""):
+            p["retracted"] = True
+
+
+def expire_unscored(papers, today=None):
+    """The only place where fetching changes `status`.
+
+    pending without an abstract 14 days after first_seen becomes unscored;
+    if an abstract arrives later, the paper goes back to pending.
+    Returns (expired, revived).
+    """
+    limit = (date.fromisoformat(today) if today else date.today()) - timedelta(days=UNSCORED_AFTER_DAYS)
+    expired = revived = 0
+    for p in papers.values():
+        if (p.get("status") == "pending" and p.get("has_abstract") is False
+                and p.get("first_seen") and p["first_seen"] <= limit.isoformat()):
+            p["status"], p["no_abstract_expired"] = "unscored", True
+            expired += 1
+        elif p.get("no_abstract_expired") and p.get("has_abstract"):
+            if p.get("status") == "unscored":
+                p["status"] = "pending"
+                revived += 1
+            del p["no_abstract_expired"]
+    return expired, revived

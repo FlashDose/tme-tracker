@@ -1,0 +1,111 @@
+{
+ "version": "6.9",
+ "hitCount": 3,
+ "resultList": {
+  "result": [
+   {
+    "id": "PPR1398653",
+    "source": "PPR",
+    "doi": "10.64898/2026.12.16.774533",
+    "title": "Macrophage-fibroblast oncofetal hubs shape an immunosuppressive microenvironment in high-risk neuroblastoma",
+    "authorList": {
+     "author": [
+      {
+       "lastName": "Villar"
+      },
+      {
+       "lastName": "De la Calle FABREGAT"
+      },
+      {
+       "lastName": "ELSHAER"
+      }
+     ]
+    },
+    "abstractText": "<h4>Background: </h4> Placeholder abstract 1 written for tests, with <i>inline markup</i>.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "bioRxiv",
+     "yearOfPublication": 2026
+    },
+    "firstIndexDate": "2026-12-21"
+   },
+   {
+    "id": "PPR984481",
+    "source": "PPR",
+    "doi": "10.1101/2025.02.26.640272",
+    "title": "Exploring vulnerable building blocks in protein-protein interaction networks of breast tumor and adjacent normal tissues",
+    "authorList": {
+     "author": [
+      {
+       "lastName": "Kumar"
+      },
+      {
+       "lastName": "Agarwal"
+      },
+      {
+       "lastName": "Vindal"
+      }
+     ]
+    },
+    "abstractText": "<h4>Background: </h4> Placeholder abstract 2 written for tests, with <i>inline markup</i>.",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "bioRxiv",
+     "yearOfPublication": 2025
+    },
+    "commentCorrectionList": {
+     "commentCorrection": [
+      {
+       "source": "MED",
+       "id": "40850172",
+       "reference": "Computational biology and chemistry. 2026 Feb;120(Pt 1):108647",
+       "type": "Preprint of",
+       "note": "CrossRef Pre-print loader",
+       "orderIn": 10001
+      }
+     ]
+    },
+    "firstIndexDate": "2025-03-12"
+   },
+   {
+    "id": "PPR1371171",
+    "source": "PPR",
+    "doi": "10.64898/2026.11.16.766923",
+    "title": "WITHDRAWN: Will they survive? The critical status of Asiatic cheetahs in Iran",
+    "authorList": {
+     "author": [
+      {
+       "lastName": "Taktehrani"
+      },
+      {
+       "lastName": "Shah Hosseini"
+      },
+      {
+       "lastName": "Gholikhani"
+      }
+     ]
+    },
+    "pubTypeList": {
+     "pubType": [
+      "Preprint",
+      "Preprint-withdrawal"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "bioRxiv",
+     "yearOfPublication": 2026
+    },
+    "firstIndexDate": "2026-11-19",
+    "abstractText": "<h4>Withdrawal Statement</h4> Placeholder abstract 3 written for tests."
+   }
+  ]
+ }
+}

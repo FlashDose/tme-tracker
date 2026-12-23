@@ -1,0 +1,180 @@
+{
+ "status": "ok",
+ "message": {
+  "total-results": 7,
+  "items": [
+   {
+    "DOI": "10.1126/science.ads2079",
+    "title": [
+     "Distinct tricarboxylic acid cycle dependencies in normal lung tissue and lung adenocarcinoma"
+    ],
+    "author": [
+     {
+      "family": "Bosc"
+     },
+     {
+      "family": "Kong"
+     },
+     {
+      "family": "Chakrabarty"
+     }
+    ],
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Placeholder abstract 1 written for tests.</jats:p>",
+    "created": {
+     "date-time": "2026-12-10T18:58:12Z"
+    }
+   },
+   {
+    "DOI": "10.1126/science.aei5238",
+    "title": [
+     "Structural basis of CO\n                    <sub>2</sub>\n                    /HCO\n                    <sub>3</sub>\n                    <sup>−</sup>\n                    perception by plant protein kinase heterodimer"
+    ],
+    "author": [
+     {
+      "family": "Hosaka"
+     },
+     {
+      "family": "Ohyama"
+     },
+     {
+      "family": "Kasera"
+     }
+    ],
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Placeholder abstract 2 written for tests.</jats:p>",
+    "created": {
+     "date-time": "2026-12-10T18:58:12Z"
+    }
+   },
+   {
+    "DOI": "10.1126/science.aed1271",
+    "title": [
+     "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in\n                    <i>BAP1</i>\n                    -deficient cancers"
+    ],
+    "author": [
+     {
+      "family": "Yang"
+     },
+     {
+      "family": "Yang"
+     },
+     {
+      "family": "Wu"
+     }
+    ],
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Placeholder abstract 3 written for tests.</jats:p>",
+    "created": {
+     "date-time": "2026-12-10T19:02:12Z"
+    }
+   },
+   {
+    "DOI": "10.1038/d41586-026-04166-w",
+    "title": [
+     "Rest Ye Merry, Scientists: a song for this year's science news"
+    ],
+    "author": [
+     {
+      "family": "Hunsberger"
+     },
+     {
+      "family": "Petrić Howe"
+     },
+     {
+      "family": "Clarke"
+     }
+    ],
+    "created": {
+     "date-time": "2026-12-20T23:02:21Z"
+    }
+   },
+   {
+    "DOI": "10.1038/s41586-026-11555-8",
+    "title": [
+     "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes"
+    ],
+    "author": [
+     {
+      "family": "Kim"
+     },
+     {
+      "family": "Gardner"
+     },
+     {
+      "family": "Cullen"
+     }
+    ],
+    "created": {
+     "date-time": "2026-12-21T11:02:07Z"
+    },
+    "update-to": [
+     {
+      "DOI": "10.1038/s41586-026-11165-4",
+      "type": "correction",
+      "label": "Correction",
+      "source": "publisher",
+      "updated": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         21
+        ]
+       ],
+       "date-time": "2026-12-21T00:00:00Z",
+       "timestamp": 1797811200000
+      }
+     }
+    ]
+   },
+   {
+    "DOI": "10.1016/j.ccell.2026.11.013",
+    "title": [
+     "Oncohematopoiesis: Tumor-remodeled hematopoiesis as a new systemic hallmark of cancer immunity"
+    ],
+    "author": [
+     {
+      "family": "Zhu"
+     },
+     {
+      "family": "Jin"
+     },
+     {
+      "family": "Sun"
+     }
+    ],
+    "created": {
+     "date-time": "2026-12-22T15:57:40Z"
+    }
+   },
+   {
+    "DOI": "10.1038/s41591-026-04453-z",
+    "title": [
+     "Neoadjuvant stereotactic body radiation therapy with durvalumab and oleclumab in ER+HER2− breast cancer: a randomized phase 2 trial"
+    ],
+    "author": [
+     {
+      "family": "De Caluwé"
+     },
+     {
+      "family": "Desmoulins"
+     },
+     {
+      "family": "Cao"
+     }
+    ],
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Placeholder abstract 7 written for tests.</jats:p>",
+    "created": {
+     "date-time": "2026-06-25T09:02:22Z"
+    },
+    "relation": {
+     "has-preprint": [
+      {
+       "id-type": "doi",
+       "id": "10.21203/rs.3.rs-7159624/v1",
+       "asserted-by": "object"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

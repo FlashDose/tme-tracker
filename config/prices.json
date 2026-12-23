@@ -23,6 +23,7 @@
     ]
   },
   "stop_minutes_before_peak": 10,
+  "phase": "build",
   "monthly_cap": 30,
   "build_cap": 10,
   "models": {
