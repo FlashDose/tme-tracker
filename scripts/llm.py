@@ -111,8 +111,31 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def http_transport(url, headers, body, timeout):
-    """POST and return (status, body). `timeout` limits the whole request, not one read."""
-    deadline = time.monotonic() + timeout
+    """POST and return (status, body), or TimeoutError when that takes longer than `timeout`.
+
+    The socket timeout only limits one wait, so a slow trickle could go on for very long.
+    The request therefore runs in a thread of its own, which is abandoned at the deadline.
+    """
+    result = []
+
+    def work():
+        try:
+            result.append((True, post(url, headers, body, timeout)))
+        except Exception as e:
+            result.append((False, e))
+    thread = threading.Thread(target=work, daemon=True)
+    thread.start()
+    thread.join(timeout)
+    if not result:
+        raise TimeoutError("request took too long")
+    ok, value = result[0]
+    if ok:
+        return value
+    raise value
+
+
+def post(url, headers, body, timeout):
+    deadline = time.monotonic() + timeout  # ends an abandoned request, too
     request = urllib.request.Request(url, body, headers, method="POST")
     try:
         with urllib.request.build_opener(NoRedirect).open(request, timeout=min(timeout, READ_TIMEOUT)) as r:
@@ -308,7 +331,7 @@ class LLM:
         except ValueError:
             data = None
         data = data if isinstance(data, dict) else {}
-        if isinstance(data.get("usage"), dict):
+        if isinstance(data.get("usage"), dict) and data["usage"]:
             self._record(model, purpose, period, started, data["usage"])
         elif status == 200:
             self._record(model, purpose, period, started, {}, unconfirmed=worst)

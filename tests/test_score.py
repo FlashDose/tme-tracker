@@ -169,6 +169,19 @@ class FlowTest(ScoreCase):
         self.assertNotIn("summary_en", p)
         self.assertNotIn("summary", self.steps(c))
 
+    def test_exact_limits(self):
+        for a, b, total, labels in (((1, 1, 1, 1), (1, 1, 1, 1), 4, []), ((2, 1, 1, 0), (1, 1, 1, 1), 4, ["human_functional"]),
+                                    ((1, 1, 1, 1), (1, 1, 1, 0), 3.5, [])):
+            self.add()
+            self.run_score(Model(score=[scoring(a), scoring(b)]))
+            p = self.paper()
+            self.assertEqual((p["score_total"], p["selected"], p["labels"]), (total, total >= 4, labels))
+
+    def test_preprint_found_through_pubmed_has_the_same_extra_rule(self):
+        self.add(types=["Journal Article", "Preprint"])
+        self.run_score(Model(score=[scoring((1, 1, 2, 2)), scoring((1, 1, 2, 2))]))
+        self.assertEqual((self.paper()["score_total"], self.paper()["selected"]), (6, False))
+
     def test_preprint_needs_one_of_the_first_two_criteria(self):
         self.add("10.1/a", source="preprint")
         self.add("10.1/b", source="preprint", pmid="2", first_seen="2026-12-21")
@@ -189,6 +202,20 @@ class ValidationTest(ScoreCase):
                 c, _ = self.run_score(Model(score=[bad]))
                 self.assertEqual(self.steps(c).count("score"), 3)
                 self.assertEqual(self.paper()["status"], "scored")
+
+    def test_half_a_character_does_not_break_the_run(self):
+        self.add()
+        broken = '{"relevant": true, "sections": ["omics"], "kind": "original", "confidence": "high", "reason": "x \\ud800"}'
+        c, code = self.run_score(Model(relevance=[broken]))
+        self.assertEqual((code, self.steps(c)[:2], self.paper()["status"]), (0, ["relevance", "relevance"], "scored"))
+
+    def test_reasons_that_copy_the_abstract_are_not_stored(self):
+        self.add()
+        copy = scoring()
+        copy["clinical"]["reason"] = ABSTRACT[:120]
+        c, _ = self.run_score(Model(relevance=[dict(RELEVANT, reason=ABSTRACT[:120])], score=[copy]))
+        self.assertEqual(self.steps(c), ["relevance", "relevance", "score", "score", "score", "summary", "translate"])
+        self.assertNotIn(ABSTRACT[:120], store.PAPERS.read_text("utf-8"))
 
     def test_two_bad_outputs_mark_error_and_give_up_after_five(self):
         self.add()
@@ -256,6 +283,26 @@ class StopTest(ScoreCase):
         c, _ = self.run_score()
         self.assertEqual(self.steps(c), ["score", "summary", "translate"])
         self.assertEqual(self.paper()["status"], "scored")
+
+    def test_partial_results_of_older_rules_are_not_continued(self):
+        self.add()
+        self.run_score(Model(score=[scoring(), (402, b"")]))
+        papers = store.load_papers()
+        papers["10.1/a"]["scores"]["rules_version"] = papers["10.1/a"]["relevance"]["rules_version"] = "old"
+        store.save_papers(papers)
+        c, _ = self.run_score()
+        self.assertEqual(self.steps(c)[:3], ["relevance", "score", "score"])
+
+    def test_missing_full_text_on_the_second_day_is_no_error(self):
+        self.add(pmcid="PMC1")
+        with mock.patch.object(material, "get", return_value=(FIXTURES / "fulltext.xml").read_bytes()):
+            self.run_score(Model(score=[scoring(), (402, b"")]))
+        material.fulltext_dir().joinpath("PMC1.xml").unlink(missing_ok=True)
+        for f in material.fulltext_dir().glob("*"):
+            f.unlink()
+        with mock.patch.object(material, "get", side_effect=OSError), mock.patch("time.sleep"):
+            c, _ = self.run_score()
+        self.assertEqual((c.transport.requests, self.paper()["status"], "error" in self.paper()), ([], "pending", False))
 
     def test_interrupted_at_translation_keeps_summary(self):
         self.add()

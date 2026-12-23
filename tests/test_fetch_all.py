@@ -54,6 +54,13 @@ class RunTest(OfflineTestCase):
     def states(self):
         return store.load_json(fetch.sources_path(), {})
 
+    def test_waits_for_a_scoring_run(self):
+        with store.exclusive(), mock.patch.object(store, "LOCK_WAIT", 0):
+            self.assertEqual(self.run_fetch()[0], 4)
+            with mock.patch("sys.argv", ["fetch_pubmed.py"]), self.assertRaises(SystemExit):
+                fetch_pubmed.main()
+        self.assertEqual(self.starts, {})
+
     def test_updated_within(self):
         self.assertEqual(self.run_fetch("--updated-within", "12")[0], 1)  # never
         self.run_fetch("--fail", "crossref")

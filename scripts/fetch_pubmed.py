@@ -198,6 +198,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=7, help="how many days to look back")
     days = ap.parse_args().days
+    try:
+        with store.exclusive():  # or a scoring run that is saving its results would be overwritten
+            run(days)
+    except store.Busy as e:
+        raise SystemExit(str(e))
+
+
+def run(days):
     end = date.today() + timedelta(days=1)  # PubMed may already be on tomorrow's date
     start = date.today() - timedelta(days=days)
     cfg = store.load_json(store.ROOT / "config" / "queries.json", None)

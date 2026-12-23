@@ -207,7 +207,7 @@ class UsageTest(OfflineTestCase):
         self.assertEqual(self.rows()[0]["calls"], 2)
 
     def test_request_with_unknown_outcome_is_booked_at_its_largest_cost(self):
-        for failure in (TimeoutError(), ConnectionResetError(), reply("{}", usage=None)):
+        for failure in (TimeoutError(), ConnectionResetError(), reply("{}", usage=None), reply("{}", usage={})):
             llm.usage_path().unlink(missing_ok=True)
             c = client(sequence(failure, reply("{}")))
             ask(c, model=c.strong, max_tokens=16000)
@@ -314,10 +314,20 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Location", "/ok")
             self.end_headers()
             return
-        self.send_response(429 if self.path == "/429" else 200)
+        if self.path == "/slow-headers":
+            try:
+                self.wfile.write(b"HTTP/1.0 200 OK\r\n")
+                for i in range(20):
+                    self.wfile.write(b"X-Wait: 1\r\n")
+                    self.wfile.flush()
+                    time.sleep(0.1)
+            except OSError:
+                pass
+            return
+        self.send_response({"/429": 429, "/slow-error": 500}.get(self.path, 200))
         self.end_headers()
         try:
-            if self.path == "/slow":  # keep-alive blank lines, never finishing in time
+            if self.path in ("/slow", "/slow-error"):  # keep-alive blank lines, never finishing in time
                 for _ in range(20):
                     self.wfile.write(b"\n")
                     self.wfile.flush()
@@ -370,8 +380,13 @@ class TransportTest(unittest.TestCase):
 
     def test_longest_request_ends_before_the_peak(self):
         margin = store.load_json(llm.PRICES, None)["stop_minutes_before_peak"] * 60
-        # connecting (two addresses), waiting for the headers, or one last read after the deadline
-        self.assertLess(max(3 * llm.READ_TIMEOUT, llm.TIMEOUT) + llm.READ_TIMEOUT, margin)
+        self.assertLess(llm.TIMEOUT, margin)
+
+    def test_total_timeout_when_headers_or_an_error_text_trickle_in(self):
+        for path in ("/slow-headers", "/slow-error"):
+            start = time.monotonic()
+            self.assertRaises((TimeoutError, socket.timeout), self.post, path, 0.4)
+            self.assertLess(time.monotonic() - start, 0.8)
 
 
 if __name__ == "__main__":

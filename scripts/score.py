@@ -94,10 +94,16 @@ def require(condition, message):
 
 
 def is_text(value, limit):
-    return isinstance(value, str) and 0 < len(value.strip()) and len(value) <= limit
+    """Usable text; half of a surrogate pair (valid JSON, but no character) could not be saved."""
+    return (isinstance(value, str) and 0 < len(value.strip()) and len(value) <= limit
+            and not re.search("[\ud800-\udfff]", value))
 
 
-def check_relevance(data, tracks):
+def not_copied(source, *reasons):
+    require(all(longest_copy(r, source)[0] < COPY_ERROR for r in reasons), "a reason copies a sentence of the paper")
+
+
+def check_relevance(data, tracks, source=""):
     require(isinstance(data.get("relevant"), bool), "relevant must be true or false")
     sections = data.get("sections")
     require(isinstance(sections, list) and all(isinstance(s, str) and s in tracks for s in sections),
@@ -106,12 +112,13 @@ def check_relevance(data, tracks):
     require(data.get("kind") in ("original", "review", "other"), "unknown kind")
     require(data.get("confidence") in ("high", "medium", "low"), "confidence must be high, medium or low")
     require(is_text(data.get("reason"), MAX_REASON), "reason missing or too long")
+    not_copied(source, data["reason"])
     out = {k: data[k] for k in ("relevant", "kind", "confidence", "reason")}
     out["sections"] = sorted(set(sections))
     return out
 
 
-def check_score(data):
+def check_score(data, source=""):
     out = {}
     for name in CRITERIA:
         item = data.get(name)
@@ -122,6 +129,7 @@ def check_score(data):
         out[name] = {"score": score, "reason": item["reason"].strip()}
     require(isinstance(data.get("signature_only"), bool), "signature_only must be true or false")
     out["signature_only"] = data["signature_only"]
+    not_copied(source, *(out[c]["reason"] for c in CRITERIA))
     return out
 
 
@@ -227,15 +235,17 @@ class Scorer:
                 return  # nothing to read yet: stays pending, costs nothing
 
         # Partial results from other rules are not continued.
-        scores = paper.get("scores") or {}
-        if scores and scores.get("rules_version") != self.numbers["rules_version"]:
+        started = paper.get("scores") or paper.get("relevance")
+        if started and started.get("rules_version") != self.numbers["rules_version"]:
             self.save(key, drop=("scores", "summary_en", "relevance", "basis"))
 
         relevance = paper.get("relevance")
         if not relevance:
             text, basis = (abstract, "abstract") if abstract else (full[0][:8000], full[1])
-            relevance = self.ask("relevance", self.llm.fast, wrap(paper_text(paper, text, basis)),
-                                 lambda d: check_relevance(d, self.tracks))
+            source = paper_text(paper, text, basis)
+            relevance = self.ask("relevance", self.llm.fast, wrap(source),
+                                 lambda d: check_relevance(d, self.tracks, source))
+            relevance["rules_version"] = self.numbers["rules_version"]
             kind = "review" if REVIEW_TYPES & set(paper.get("types") or []) else relevance["kind"]
             self.save(key, relevance=relevance, kind=kind)
         first_basis = "abstract" if abstract else full[1]
@@ -248,8 +258,8 @@ class Scorer:
         text, basis = full
         if paper.get("scores") and paper.get("basis") != basis:
             # Later steps must read what the first scoring run read.
-            require(paper.get("basis") == "abstract" and abstract,
-                    "full text used for the first score run is not available now")
+            if not (paper.get("basis") == "abstract" and abstract):
+                raise LLMError("the full text read by the first run is not available now", transient=True)
             text, basis = abstract, "abstract"
         source = paper_text(paper, text, basis)
         user = wrap(source)
@@ -257,7 +267,7 @@ class Scorer:
         runs = list((paper.get("scores") or {}).get("runs") or [])
         while len(runs) < 2 or (len(runs) == 2 and
                                 abs(runs[0]["total"] - runs[1]["total"]) >= self.numbers["third_run_gap"]):
-            run = self.ask("score", self.llm.strong, user, check_score, thinking=True)
+            run = self.ask("score", self.llm.strong, user, lambda d: check_score(d, source), thinking=True)
             total = sum(run[c]["score"] for c in CRITERIA)
             if run["signature_only"]:
                 total = max(0, total - self.numbers["signature_penalty"])
@@ -271,7 +281,7 @@ class Scorer:
         mean = {c: round(statistics.mean(r[c]["score"] for r in runs), 3) for c in CRITERIA}
         labels = [c for c in CRITERIA if mean[c] >= self.numbers["label_min_mean"]]
         selected = total >= self.numbers["select_threshold"] and (
-            paper.get("source") != "preprint" or bool({"human_functional", "new_finding"} & set(labels)))
+            not store.is_preprint(paper) or bool({"human_functional", "new_finding"} & set(labels)))
         shown = min(range(len(runs)), key=lambda i: abs(runs[i]["total"] - total))
         self.save(key, scores={"runs": runs, "rules_version": self.numbers["rules_version"],
                                "mean": mean, "shown_run": shown},
