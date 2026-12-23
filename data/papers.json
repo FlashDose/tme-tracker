@@ -1,0 +1,4072 @@
+{
+ "10.1002/acn3.70599": {
+  "authors": [
+   "Cheng",
+   "Wang",
+   "Tang",
+   "Tian",
+   "Hu",
+   "Du",
+   "Dai",
+   "Niu",
+   "Yuan",
+   "Pan"
+  ],
+  "doi": "10.1002/acn3.70599",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Ann Clin Transl Neurol",
+  "pmcid": "PMC13884347",
+  "pmid": "43209321",
+  "title": "Identifying Glycolysis-Lactylation-Related Prognostic Genes in Glioblastoma via Multi-Omics Study.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/adma.76130": {
+  "authors": [
+   "Yan",
+   "Zhang",
+   "Wang",
+   "Zhang",
+   "Zhang",
+   "Xu",
+   "Zhou",
+   "Zhao",
+   "Chen",
+   "Zhao",
+   "Li",
+   "Hu",
+   "Geng",
+   "Guo"
+  ],
+  "doi": "10.1002/adma.76130",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Adv Mater",
+  "pmcid": "",
+  "pmid": "43194710",
+  "title": "Self-Cascade High-Entropy Nanozymes Sensitized by Oxygen Vacancy-Doped MnO2 for Tumor-Specific Cuproptosis and cGAS-STING Multi-pathway Co-Activation Radio-Immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/advs.79060": {
+  "authors": [
+   "Zhao",
+   "Wu",
+   "Shi",
+   "Li",
+   "Xue",
+   "Li",
+   "Cheng",
+   "Han"
+  ],
+  "doi": "10.1002/advs.79060",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "Adv Sci (Weinh)",
+  "pmcid": "PMC13889907",
+  "pmid": "43218767",
+  "title": "Biologically Informed Deep Learning Framework Decoding Immune Cell Differentiation for Patient Representation.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/advs.79118": {
+  "authors": [
+   "Xu",
+   "Xu",
+   "Liu",
+   "Lou",
+   "Li",
+   "Xu",
+   "Huang",
+   "Pan",
+   "Wang",
+   "Xue",
+   "Chen"
+  ],
+  "doi": "10.1002/advs.79118",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Adv Sci (Weinh)",
+  "pmcid": "PMC13875133",
+  "pmid": "43194778",
+  "title": "SELENOP+ Macrophages Drive Ferroptosis Resistance in Lung Squamous Cell Carcinoma via Phospholipid Metabolic Rewiring and Selenoprotein Signaling.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/advs.79129": {
+  "authors": [
+   "Weng",
+   "Lin",
+   "Gan",
+   "Yuan",
+   "Zhang",
+   "Xie",
+   "Wan",
+   "Chen",
+   "Han",
+   "Cai",
+   "Xu",
+   "Liu",
+   "Wang",
+   "Huang",
+   "Luo",
+   "Yu"
+  ],
+  "doi": "10.1002/advs.79129",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "Adv Sci (Weinh)",
+  "pmcid": "PMC13889633",
+  "pmid": "43218185",
+  "title": "Premature Accumulation of Senescent Fibroblasts in Early-Onset Colorectal Cancer Promotes Progression via METTL1-Dependent m7G Reprogramming.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/advs.79355": {
+  "authors": [
+   "Chu",
+   "Zhang",
+   "Han",
+   "Wang",
+   "Wang",
+   "Tao",
+   "Chu",
+   "Ye",
+   "Wei",
+   "Zha",
+   "Cheng",
+   "Zhang",
+   "Wu",
+   "Liu",
+   "Ma",
+   "Wang",
+   "Liu"
+  ],
+  "doi": "10.1002/advs.79355",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Adv Sci (Weinh)",
+  "pmcid": "PMC13875144",
+  "pmid": "43194791",
+  "title": "Tumor Margin-Enriched PLCG2 Shapes an Immunosuppressive Microenvironment by Regulating CD36+ Macrophages.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/advs.79383": {
+  "authors": [
+   "Gao",
+   "He",
+   "E",
+   "Wang",
+   "Huang",
+   "Cai",
+   "Deng",
+   "Gan",
+   "Feng",
+   "Liang",
+   "Tang",
+   "Xu",
+   "Chen",
+   "Xue",
+   "Wang",
+   "Liu",
+   "Li",
+   "Zeng",
+   "Xie",
+   "Gao",
+   "Gong",
+   "Zhang"
+  ],
+  "doi": "10.1002/advs.79383",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "Adv Sci (Weinh)",
+  "pmcid": "PMC13889692",
+  "pmid": "43218262",
+  "title": "Hypobaric Hypoxia Suppresses Tumor Growth Associated With Tricarboxylic Acid Cycle Remodeling and HIF-1α Suppression.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/biof.70182": {
+  "authors": [
+   "Sun",
+   "Zhang",
+   "Xu",
+   "Ying",
+   "Chen",
+   "Ge",
+   "Liu"
+  ],
+  "doi": "10.1002/biof.70182",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Biofactors",
+  "pmcid": "",
+  "pmid": "43196245",
+  "title": "ENPP1 Suppresses cGAMP-STING-Dependent CD8+ T-Cell Immunity and Limits Anti-PD-1 Efficacy in Triple-Negative Breast Cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/cam4.72581": {
+  "authors": [
+   "Yu",
+   "Chen",
+   "Wang",
+   "Wen",
+   "Guo"
+  ],
+  "doi": "10.1002/cam4.72581",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Med",
+  "pmcid": "PMC13878454",
+  "pmid": "43200845",
+  "title": "Single-Cell and Bulk Transcriptomic Analyses of Cholesterol Metabolism-Related Genes With T-Cell States and a Prognostic Three-Gene Signature in Gastric Cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/cam4.72584": {
+  "authors": [
+   "Kenaan",
+   "Dawwa",
+   "Cheikh",
+   "Kajo",
+   "Najjoum",
+   "Mahmoud",
+   "Bek",
+   "Alshehabi"
+  ],
+  "doi": "10.1002/cam4.72584",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Med",
+  "pmcid": "PMC13878540",
+  "pmid": "43202365",
+  "title": "CAR-T Cell Therapy in Pediatric CNS Tumors: Integrating Tumor Microenvironment and Molecular Biomarkers for Personalized Immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1002/cam4.72599": {
+  "authors": [
+   "He",
+   "Xiao",
+   "Wang",
+   "Wang",
+   "Xu",
+   "Xie",
+   "Wang",
+   "Li",
+   "Yang"
+  ],
+  "doi": "10.1002/cam4.72599",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Med",
+  "pmcid": "PMC13890371",
+  "pmid": "43219786",
+  "title": "Proteomics and Single-Cell RNA Sequencing Reveal the Antitumor Mechanisms of Artesunate and Trametinib Combination Therapy in the KRAS-Mutant Lung Cancer Microenvironment.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/cbin.70245": {
+  "authors": [
+   "Akhijahani",
+   "Eskandarzadeh",
+   "Khaneshi",
+   "Najafgholizadeh",
+   "Ojaroodi",
+   "Oskouei",
+   "Shadravan",
+   "Lahouty"
+  ],
+  "doi": "10.1002/cbin.70245",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Cell Biol Int",
+  "pmcid": "",
+  "pmid": "43224896",
+  "title": "Tumor-Associated Macrophage-Mediated Radiotherapy Resistance in Hepatocellular Carcinoma.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1002/ctm2.70942": {
+  "authors": [
+   "Zafar",
+   "Mrza",
+   "Fang",
+   "Gong"
+  ],
+  "doi": "10.1002/ctm2.70942",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Clin Transl Med",
+  "pmcid": "PMC13892875",
+  "pmid": "43221971",
+  "title": "From surveillance to exhaustion: An evolutionary framework for immune-cell fate transitions in the tumour microenvironment.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1002/jev2.70434": {
+  "authors": [
+   "Ni",
+   "Cheng",
+   "Zhao",
+   "Zhou",
+   "Zhang",
+   "Hu",
+   "Guo",
+   "Chen"
+  ],
+  "doi": "10.1002/jev2.70434",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "J Extracell Vesicles",
+  "pmcid": "PMC13881640",
+  "pmid": "43206333",
+  "title": "Proteomics of CA125+ Extracellular Vesicles From Human Plasma for Stratified Diagnosis of Ovarian Cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/mco2.71211": {
+  "authors": [
+   "Xing",
+   "Fu",
+   "You",
+   "Zeng",
+   "Lin",
+   "Huang",
+   "Lu",
+   "Hua"
+  ],
+  "doi": "10.1002/mco2.71211",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "MedComm (2020)",
+  "pmcid": "PMC13878256",
+  "pmid": "43208113",
+  "title": "Gliomas: Epidemiology, Etiology, Classification, Signal Pathways, and Therapy.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1002/path.70157": {
+  "authors": [
+   "Hargadon"
+  ],
+  "doi": "10.1002/path.70157",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "J Pathol",
+  "pmcid": "",
+  "pmid": "43202535",
+  "title": "FOXC2 transcription factor-driven remodeling of the tumor immune microenvironment: novel insights into the polarization of tumor-associated macrophages†.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/smll.77368": {
+  "authors": [
+   "Zhang",
+   "Fan",
+   "Zheng",
+   "Zhao",
+   "Zhou",
+   "Cai",
+   "Wang"
+  ],
+  "doi": "10.1002/smll.77368",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "Small",
+  "pmcid": "",
+  "pmid": "43217028",
+  "title": "Ginseng Exosome-Capped Gold Nanocluster-siCD47 Complex for Lung Cancer Immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1007/s00262-026-04556-z": {
+  "authors": [
+   "Li",
+   "Li",
+   "Li",
+   "Li",
+   "Zhao",
+   "Li",
+   "Zhan",
+   "Zhang",
+   "Dong",
+   "Zhang"
+  ],
+  "doi": "10.1007/s00262-026-04556-z",
+  "entered": "2026-12-14",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Immunol Immunother",
+  "pmcid": "PMC13870004",
+  "pmid": "43187790",
+  "title": "CYP2S1: a novel regulator of PMN-MDSC recruitment and immunotherapy resistance in esophageal squamous cell carcinoma.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1007/s00262-026-04569-8": {
+  "authors": [
+   "Zhu",
+   "Zhang",
+   "Wu",
+   "Deng",
+   "Huang",
+   "Fu"
+  ],
+  "doi": "10.1007/s00262-026-04569-8",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Immunol Immunother",
+  "pmcid": "PMC13877798",
+  "pmid": "43199671",
+  "title": "Decoding macrophage polarization heterogeneity in post-chemotherapy AML microenvironments.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1007/s00432-026-06621-7": {
+  "authors": [
+   "Li",
+   "Liu",
+   "Du",
+   "Shi",
+   "Ju",
+   "Li",
+   "Yang",
+   "Li"
+  ],
+  "doi": "10.1007/s00432-026-06621-7",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "J Cancer Res Clin Oncol",
+  "pmcid": "",
+  "pmid": "43222085",
+  "title": "Integrated single-cell and spatial transcriptomic analysis characterizes a TNBC-enriched EP5-associated malignant epithelial program and prioritizes REEP4 in breast cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1007/s10238-026-02331-z": {
+  "authors": [
+   "Xiao",
+   "Huang",
+   "Wei",
+   "Fang",
+   "Nie",
+   "Lu",
+   "Zhang"
+  ],
+  "doi": "10.1007/s10238-026-02331-z",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Clin Exp Med",
+  "pmcid": "PMC13877759",
+  "pmid": "43197047",
+  "title": "Tumor organoids: bridging models and medicine.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1007/s10620-026-10333-w": {
+  "authors": [
+   "Shen",
+   "Zhou",
+   "Zhang",
+   "Xiao"
+  ],
+  "doi": "10.1007/s10620-026-10333-w",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Dig Dis Sci",
+  "pmcid": "",
+  "pmid": "43190837",
+  "title": "USP9X Deubiquitinating SATB1 to Promote Fatty Acid Oxidation-Driven M2 Macrophage Polarization in Gastric Cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1007/s11864-026-01435-8": {
+  "authors": [
+   "Cui",
+   "Wang",
+   "Sun",
+   "Du",
+   "Xiu"
+  ],
+  "doi": "10.1007/s11864-026-01435-8",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Curr Treat Options Oncol",
+  "pmcid": "",
+  "pmid": "43193763",
+  "title": "Beyond the Scalpel: Non-Surgical Management of Gallbladder Cancer-from Risk Stratification to Precision Therapeutics.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1007/s12032-026-03600-3": {
+  "authors": [
+   "Parlayan",
+   "Kelkit",
+   "Barez",
+   "Saadat"
+  ],
+  "doi": "10.1007/s12032-026-03600-3",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Med Oncol",
+  "pmcid": "",
+  "pmid": "43203402",
+  "title": "Circular RNAs (circRNAs) in cancer immunotherapy: immune sensing, T-cell programming, and translational opportunities.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1007/s12032-026-03618-7": {
+  "authors": [
+   "Ebrahim",
+   "Farghaly",
+   "Masaret",
+   "Soliman"
+  ],
+  "doi": "10.1007/s12032-026-03618-7",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "Med Oncol",
+  "pmcid": "",
+  "pmid": "43216083",
+  "title": "African ancestry and the prostate cancer immune microenvironment: evidence, mechanistic hypotheses, and implications for immunotherapy.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1007/s12094-026-04619-8": {
+  "authors": [
+   "Chen",
+   "Dai",
+   "Zhao",
+   "Li",
+   "Kong"
+  ],
+  "doi": "10.1007/s12094-026-04619-8",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Clin Transl Oncol",
+  "pmcid": "",
+  "pmid": "43197379",
+  "title": "The immunometabolic-epigenetic triad in colorectal carcinogenesis: from active precancerous niche reprogramming to active liquid biopsy and targeted interception.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1007/s12539-026-00896-7": {
+  "authors": [
+   "Farooq",
+   "Zhang",
+   "Rizwan",
+   "Nisar",
+   "Imran",
+   "Sahibzada",
+   "Yan",
+   "Zhang",
+   "Teimonen",
+   "Ali",
+   "Kulpakko",
+   "Song",
+   "Alwahaishi",
+   "Zhang",
+   "Wei"
+  ],
+  "doi": "10.1007/s12539-026-00896-7",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Interdiscip Sci",
+  "pmcid": "",
+  "pmid": "43197155",
+  "title": "TabPFN-Based Cross-Platform Transcriptomic Classification and Candidate Biomarker Prioritization in Lung Adenocarcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1007/s13402-026-01283-6": {
+  "authors": [
+   "Cao",
+   "Li",
+   "Yi",
+   "Liu",
+   "Xue",
+   "Bo",
+   "Xu",
+   "Guo"
+  ],
+  "doi": "10.1007/s13402-026-01283-6",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Cell Oncol (Dordr)",
+  "pmcid": "PMC13886152",
+  "pmid": "43210292",
+  "title": "Single-cell transcriptomic analysis uncovers metabolic reprogramming and tumor-immune-stroma interactions in testicular mixed germ cell tumors.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1007/s13402-026-01303-5": {
+  "authors": [
+   "Gu",
+   "Meng",
+   "Jiang",
+   "Wang",
+   "Liu",
+   "Li",
+   "Liu",
+   "Liu",
+   "Lian",
+   "Wu",
+   "Jin",
+   "Zhang",
+   "Wang",
+   "Fu"
+  ],
+  "doi": "10.1007/s13402-026-01303-5",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Cell Oncol (Dordr)",
+  "pmcid": "",
+  "pmid": "43224141",
+  "title": "PLA2G2A drives gallbladder cancer progression by enhancing stemness and tumor immune suppression.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.actbio.2026.12.041": {
+  "authors": [
+   "Guo",
+   "Chen",
+   "Wang",
+   "Zhi",
+   "Guan",
+   "Cui",
+   "Xie",
+   "Zuo",
+   "Xu",
+   "Hong",
+   "Su",
+   "Chen",
+   "Hong",
+   "Dai"
+  ],
+  "doi": "10.1016/j.actbio.2026.12.041",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Acta Biomater",
+  "pmcid": "",
+  "pmid": "43205687",
+  "title": "Engineering hydrogel-based immunomodulatory adjuvants to reverse breast cancer immunosuppression.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.ajps.2026.101229": {
+  "authors": [
+   "Chi",
+   "Luo",
+   "Jin",
+   "Li",
+   "Shi",
+   "Zhang",
+   "Wei",
+   "Ye",
+   "Li",
+   "Piao",
+   "Xiong"
+  ],
+  "doi": "10.1016/j.ajps.2026.101229",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Asian J Pharm Sci",
+  "pmcid": "PMC13889536",
+  "pmid": "43219778",
+  "title": "Sequential-releasing nanoparticles for PD-L1+ efflux extracellular vesicle blocking-primed chemo-immunotherapy against triple-negative breast cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.bbcan.2026.189762": {
+  "authors": [
+   "Zhao",
+   "Qu",
+   "Qi",
+   "Hao",
+   "Yao"
+  ],
+  "doi": "10.1016/j.bbcan.2026.189762",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Biochim Biophys Acta Rev Cancer",
+  "pmcid": "",
+  "pmid": "43211697",
+  "title": "Bispecific antibody co-targeting TGF-β/PD-L1: Mechanisms, engineering strategies, and preclinical insights.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.bcp.2026.118751": {
+  "authors": [
+   "Pan",
+   "Wang",
+   "Wang",
+   "Zhang",
+   "Wang",
+   "Liu",
+   "Zhong",
+   "Dai",
+   "Wang",
+   "Xia",
+   "Liu"
+  ],
+  "doi": "10.1016/j.bcp.2026.118751",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "Biochem Pharmacol",
+  "pmcid": "",
+  "pmid": "43217983",
+  "title": "FAPα-positive cancer-associated fibroblasts promote tumor progression and docetaxel resistance by inhibiting ferroptosis and apoptosis via the IL-6/STAT3 axis in triple-negative breast cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.bioadv.2026.215365": {
+  "authors": [
+   "Zhang",
+   "Zou",
+   "Huang",
+   "Chu",
+   "Tong",
+   "Zou",
+   "Tan",
+   "Hao"
+  ],
+  "doi": "10.1016/j.bioadv.2026.215365",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Biomater Adv",
+  "pmcid": "",
+  "pmid": "43205342",
+  "title": "A CD44-targeted dual-responsive nanoplatform for selective modulation of senescence-associated B cells and enhanced cancer therapy.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.biomaterials.2026.124837": {
+  "authors": [
+   "Xu",
+   "Li",
+   "Rao",
+   "Kang",
+   "Wu",
+   "Zhu",
+   "Tong",
+   "Huang"
+  ],
+  "doi": "10.1016/j.biomaterials.2026.124837",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Biomaterials",
+  "pmcid": "",
+  "pmid": "43198190",
+  "title": "In situ-sprayed gel-mediated macrophage reprogramming potentiates PD-1 blockade for postsurgical OSCC treatment.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.canlet.2026.219038": {
+  "authors": [
+   "Yang",
+   "Tang",
+   "Sha",
+   "Zhang",
+   "Li",
+   "Ye",
+   "Wang",
+   "Yang",
+   "Gong",
+   "Wu",
+   "Li",
+   "Zhang",
+   "Zhang"
+  ],
+  "doi": "10.1016/j.canlet.2026.219038",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Lett",
+  "pmcid": "",
+  "pmid": "43198898",
+  "title": "A lipid-driven macrophage-cancer cell crosstalk promotes lymph node metastasis in gallbladder carcinoma via the IGF2-INHBA axis.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.canlet.2026.219048": {
+  "authors": [
+   "Cai",
+   "Chen",
+   "Wang",
+   "Huang",
+   "Hou",
+   "Shen",
+   "Zhu",
+   "Mo",
+   "Zhang"
+  ],
+  "doi": "10.1016/j.canlet.2026.219048",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Lett",
+  "pmcid": "",
+  "pmid": "43205815",
+  "title": "Akkermansia muciniphila extracellular vesicles suppress immune exclusion by disrupting the extracellular matrix via the glycolysis-Piezo1 axis.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.cellsig.2026.113083": {
+  "authors": [
+   "Zhang",
+   "Meng",
+   "Guo",
+   "Liu",
+   "Jiang",
+   "Tang",
+   "Duan",
+   "Wang",
+   "Yang"
+  ],
+  "doi": "10.1016/j.cellsig.2026.113083",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "Cell Signal",
+  "pmcid": "",
+  "pmid": "43216704",
+  "title": "ELOB (TCEB2) promotes aggressive phenotypes in pancreatic ductal adenocarcinoma and is regulated by SPP1-responsive receptor signaling.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.compbiolchem.2026.109658": {
+  "authors": [
+   "Zhang",
+   "Teng"
+  ],
+  "doi": "10.1016/j.compbiolchem.2026.109658",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Comput Biol Chem",
+  "pmcid": "",
+  "pmid": "43192269",
+  "title": "Single-cell-informed prognostic modeling links CD8+ T-cell exhaustion and an immune-desert-like transcriptomic phenotype in cervical squamous cell carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.cpt.2026.08.002": {
+  "authors": [
+   "Khan",
+   "Farhana",
+   "Kuddus",
+   "Kausar",
+   "Shahid",
+   "Mohammed",
+   "Osman",
+   "Manni",
+   "Ejaz",
+   "Eltayeb",
+   "Albalawi"
+  ],
+  "doi": "10.1016/j.cpt.2026.08.002",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Pathog Ther",
+  "pmcid": "PMC13886312",
+  "pmid": "43217055",
+  "title": "MicroRNA (miRNA) dysregulation in virus-associated cancers: From molecular mechanisms to therapeutic breakthroughs.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.esmogo.2026.100449": {
+  "authors": [
+   "Thieme",
+   "Köppe",
+   "Bellaio",
+   "Ebert",
+   "Kurreck"
+  ],
+  "doi": "10.1016/j.esmogo.2026.100449",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "ESMO Gastrointest Oncol",
+  "pmcid": "PMC13884617",
+  "pmid": "43214658",
+  "title": "The overlooked host axis: biological sex, metabolic dysfunction and antitumor immunity in esophagogastric cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.esmogo.2026.100451": {
+  "authors": [
+   "Karaoğlan",
+   "Sahin",
+   "De Dosso"
+  ],
+  "doi": "10.1016/j.esmogo.2026.100451",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "ESMO Gastrointest Oncol",
+  "pmcid": "PMC13884620",
+  "pmid": "43214635",
+  "title": "Breaking the cold barrier: immunotherapy strategies in MSS/pMMR colon cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.gendis.2026.102308": {
+  "authors": [
+   "Zhou",
+   "Chen",
+   "Wang",
+   "Wang",
+   "Li",
+   "Zhang",
+   "Sun",
+   "Zhang",
+   "Jiang",
+   "Mei",
+   "Zhang",
+   "Ning",
+   "Li"
+  ],
+  "doi": "10.1016/j.gendis.2026.102308",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Genes Dis",
+  "pmcid": "PMC13889595",
+  "pmid": "43225091",
+  "title": "Machine learning and single-cell approaches identify an NAD metabolism-related signature for predicting immunotherapy outcomes.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.ijbiomac.2026.155689": {
+  "authors": [
+   "Li",
+   "Lin",
+   "Zeng",
+   "Du",
+   "Wu",
+   "Liu",
+   "Li",
+   "He",
+   "Luo",
+   "Zhong",
+   "Wu",
+   "Zhang",
+   "Jing",
+   "Liu",
+   "Du",
+   "Sun",
+   "Zhong"
+  ],
+  "doi": "10.1016/j.ijbiomac.2026.155689",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Int J Biol Macromol",
+  "pmcid": "",
+  "pmid": "43205671",
+  "title": "Albumin-based glutathione-responsive nanoparticles with folate targeting for co-delivery of hesperidin and chlorin e6 against breast cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.intimp.2026.117829": {
+  "authors": [
+   "Feng",
+   "Chen",
+   "Yue",
+   "Qian",
+   "Wang",
+   "Li",
+   "Li"
+  ],
+  "doi": "10.1016/j.intimp.2026.117829",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Int Immunopharmacol",
+  "pmcid": "",
+  "pmid": "43223014",
+  "title": "Bavachin remodels the tumor microenvironment in triple-negative breast cancer with reduced predicted Ccl7-Ccr1 signaling between CAF_Sfrp2 and myeloid cells.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.metabol.2026.156895": {
+  "authors": [
+   "Rixiati",
+   "Jia",
+   "Huang",
+   "Tang",
+   "Xu",
+   "Gao",
+   "Yin",
+   "Liu",
+   "Lv",
+   "Zhang",
+   "Dai",
+   "Wang"
+  ],
+  "doi": "10.1016/j.metabol.2026.156895",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Metabolism",
+  "pmcid": "",
+  "pmid": "43198778",
+  "title": "Indole-3-lactic acid suppresses triple-negative breast cancer via AHR-dependent and AHR-independent signaling pathways, and remodels the tumor microenvironment through tumor cell-derived CCL20.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.mtbio.2026.103925": {
+  "authors": [
+   "D'Angelo",
+   "Bernaudo",
+   "Sensi",
+   "Franchi",
+   "Birello",
+   "Marangio",
+   "Biccari",
+   "Regano",
+   "Repetto",
+   "Steffan",
+   "Fassan",
+   "Spolverato",
+   "Agostini"
+  ],
+  "doi": "10.1016/j.mtbio.2026.103925",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "Mater Today Bio",
+  "pmcid": "PMC13885127",
+  "pmid": "43214836",
+  "title": "Reconstructing the colorectal cancer microenvironment through an integrated organoids-macrophages 3D model based on a patient-specific extracellular matrix hydrogel.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.mtbio.2026.103935": {
+  "authors": [
+   "Deng",
+   "Ma",
+   "Gu",
+   "Zhang",
+   "Lin",
+   "Su",
+   "Wang",
+   "Deng",
+   "Pan",
+   "Yang"
+  ],
+  "doi": "10.1016/j.mtbio.2026.103935",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Mater Today Bio",
+  "pmcid": "PMC13889578",
+  "pmid": "43225090",
+  "title": "BIRC5 siRNA-encapsulated metal-phenolic nanodelivery system enhances ovarian cancer therapy by promoting apoptosis and potentiating antitumor immune response.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.neo.2026.101435": {
+  "authors": [
+   "Jing",
+   "Li",
+   "Xu",
+   "Xu",
+   "Lu",
+   "Chen",
+   "Shi",
+   "Zhai",
+   "Sun",
+   "Zhu"
+  ],
+  "doi": "10.1016/j.neo.2026.101435",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Neoplasia",
+  "pmcid": "",
+  "pmid": "43204975",
+  "title": "Identification and validation of a novel triaptosis-related gene signature for prognostic stratification, immune microenvironment profiling, and therapeutic insight in lung adenocarcinoma.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.omton.2026.201383": {
+  "authors": [
+   "Wu",
+   "Yang",
+   "Huang",
+   "Guo",
+   "Wang",
+   "Jayakumar",
+   "Solan",
+   "Zhang",
+   "Ansa-Addo",
+   "DePeralta",
+   "Weiss",
+   "Deng",
+   "Wang",
+   "Gholami",
+   "Li",
+   "Huang"
+  ],
+  "doi": "10.1016/j.omton.2026.201383",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Mol Ther Oncol",
+  "pmcid": "PMC13875562",
+  "pmid": "43201966",
+  "title": "Surgical stress-induced hepatic regulatory T cells promote the development of colorectal liver metastases.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.tranon.2026.103158": {
+  "authors": [
+   "Saidak",
+   "Veloso De Carvalho",
+   "Dabonneville",
+   "Telliez",
+   "Chakib",
+   "Demagny",
+   "Panicot-Dubois",
+   "Galmiche"
+  ],
+  "doi": "10.1016/j.tranon.2026.103158",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Transl Oncol",
+  "pmcid": "",
+  "pmid": "43192257",
+  "title": "Platelet infiltration is associated with EMT, polyunsaturated fatty acid metabolic reprogramming and ferroptosis vulnerability in human tumors.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.tranon.2026.103161": {
+  "authors": [
+   "Huang",
+   "Li",
+   "Ma"
+  ],
+  "doi": "10.1016/j.tranon.2026.103161",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Transl Oncol",
+  "pmcid": "",
+  "pmid": "43211263",
+  "title": "BCAA metabolism unveils ACAT1-dependent CS acetylation as a metabolic checkpoint for immunosuppression in prostate cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.tranon.2026.103166": {
+  "authors": [
+   "Yi",
+   "Tang",
+   "Zhou",
+   "Su",
+   "Zhong",
+   "Liu"
+  ],
+  "doi": "10.1016/j.tranon.2026.103166",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Transl Oncol",
+  "pmcid": "",
+  "pmid": "43222881",
+  "title": "Identification of LAMC1 as a susceptibility-related gene in colorectal cancer through integrative analysis of GWAS, eQTL, bulk transcriptomic, and single-cell transcriptomic data.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.tranon.2026.103174": {
+  "authors": [
+   "Xu",
+   "Liu",
+   "Zhang",
+   "Xu",
+   "Pan"
+  ],
+  "doi": "10.1016/j.tranon.2026.103174",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "Transl Oncol",
+  "pmcid": "",
+  "pmid": "43216480",
+  "title": "Integrative single-cell, spatial transcriptomic, and pathomic analyses reveal stemness-associated malignant states and therapeutic vulnerabilities in clear cell renal cell carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.trecan.2026.11.003": {
+  "authors": [
+   "Andreoli",
+   "Toillier de Macedo",
+   "Ghisoni",
+   "Chap",
+   "Laniti"
+  ],
+  "doi": "10.1016/j.trecan.2026.11.003",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Trends Cancer",
+  "pmcid": "",
+  "pmid": "43206189",
+  "title": "Prostaglandin E2 and galectins as convergent regulators of immune dysfunction in ovarian cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.trecan.2026.11.007": {
+  "authors": [
+   "Qiao",
+   "Zhao",
+   "Zhang",
+   "Liang",
+   "Lu"
+  ],
+  "doi": "10.1016/j.trecan.2026.11.007",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Trends Cancer",
+  "pmcid": "",
+  "pmid": "43199297",
+  "title": "Tumor-infiltrating regulatory T cells: heterogeneity, adaptation, and therapeutic resistance.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.trsl.2026.12.003": {
+  "authors": [
+   "Liu",
+   "Feng",
+   "Cong",
+   "Zhou"
+  ],
+  "doi": "10.1016/j.trsl.2026.12.003",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Transl Res",
+  "pmcid": "",
+  "pmid": "43205772",
+  "title": "A translational PROTAC approach to sensitize non-small cell lung cancer to immune checkpoint inhibitors.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.xjidi.2026.100556": {
+  "authors": [
+   "Saeki",
+   "Kawashima",
+   "Aoyama",
+   "Saito",
+   "Oikawa",
+   "Honobe-Tabuchi",
+   "Kawahara",
+   "Matsuzawa",
+   "Kiniwa",
+   "Nakamura",
+   "Yamasaki",
+   "Fukushima",
+   "Kawamura",
+   "Inozume"
+  ],
+  "doi": "10.1016/j.xjidi.2026.100556",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "JID Innov",
+  "pmcid": "PMC13883082",
+  "pmid": "43214400",
+  "title": "CD109 downregulation in melanoma attenuates responses to immune checkpoint inhibitors by inducing resistance to tumor-infiltrating lymphocytes during the effector phase.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1021/acs.jproteome.6c01008": {
+  "authors": [
+   "Tram",
+   "Nguyen",
+   "Ho",
+   "Le",
+   "Anuraga",
+   "Huu",
+   "Nguyen",
+   "Ta"
+  ],
+  "doi": "10.1021/acs.jproteome.6c01008",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "J Proteome Res",
+  "pmcid": "",
+  "pmid": "43190990",
+  "title": "Proteome-Derived Programs Define Adverse Tumor Microenvironment States in Head and Neck Squamous Cell Carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1038/s41389-026-00661-x": {
+  "authors": [
+   "Lefebvre",
+   "Juin",
+   "Souazé"
+  ],
+  "doi": "10.1038/s41389-026-00661-x",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Oncogenesis",
+  "pmcid": "",
+  "pmid": "43223891",
+  "title": "Dynamic plasticity of cancer-associated fibroblasts during tumor progression: emerging concepts.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1038/s41392-026-03050-3": {
+  "authors": [
+   "Bandi",
+   "Nagaraju",
+   "Sarvesh",
+   "Wang",
+   "Foote",
+   "Keeton",
+   "Chen",
+   "Alcantara",
+   "Holmes",
+   "Akce",
+   "Singh",
+   "Powell",
+   "Behera",
+   "Azmi",
+   "Nurmemmedov",
+   "Babic",
+   "Gorman",
+   "Coward",
+   "Buchsbaum",
+   "Maxuitenko",
+   "Piazza",
+   "El-Rayes"
+  ],
+  "doi": "10.1038/s41392-026-03050-3",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Signal Transduct Target Ther",
+  "pmcid": "",
+  "pmid": "43223885",
+  "title": "ADT-030, a novel PDE10 inhibitor, demonstrates potent antitumor activity in pancreatic ductal adenocarcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1038/s41401-026-01980-w": {
+  "authors": [
+   "Guo",
+   "Zhou",
+   "Zhang",
+   "Zhang",
+   "Wu",
+   "He",
+   "Ding",
+   "Yang"
+  ],
+  "doi": "10.1038/s41401-026-01980-w",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Acta Pharmacol Sin",
+  "pmcid": "",
+  "pmid": "43199516",
+  "title": "Acquired resistance to anti-PD therapy: patterns of failure, mechanisms, and strategies.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1038/s41423-026-01501-z": {
+  "authors": [
+   "Zhang",
+   "Yang",
+   "Cheng",
+   "Yu",
+   "Li",
+   "Sun",
+   "Song",
+   "Yang",
+   "Lin",
+   "He",
+   "Yun",
+   "Zhou",
+   "Yan",
+   "Penninger",
+   "Wang",
+   "Dong",
+   "Cai",
+   "Rao"
+  ],
+  "doi": "10.1038/s41423-026-01501-z",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Cell Mol Immunol",
+  "pmcid": "",
+  "pmid": "43223987",
+  "title": "HELQ coordinates genomic stress and the immune microenvironment to govern chemo-immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1038/s41538-026-01018-9": {
+  "authors": [
+   "Liu",
+   "He",
+   "Zhang",
+   "Chen",
+   "Wei",
+   "Huang",
+   "Zheng",
+   "Wang",
+   "Zhang",
+   "Liu",
+   "Huang",
+   "Wu",
+   "Yin",
+   "Zhang"
+  ],
+  "doi": "10.1038/s41538-026-01018-9",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "NPJ Sci Food",
+  "pmcid": "PMC13889843",
+  "pmid": "43218558",
+  "title": "Identification of Kukoamine B from Lycii Radicis Cortex as a PD-L1 inhibitor against lung cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1038/s41556-026-02186-2": {
+  "authors": [
+   "Wang",
+   "Chu",
+   "Chen",
+   "Wei",
+   "Jia",
+   "Li",
+   "He",
+   "Peng",
+   "Liu",
+   "Huang",
+   "Jin",
+   "Zhou",
+   "Fang",
+   "Jiang",
+   "Xu",
+   "Ding",
+   "Cai",
+   "Liu",
+   "Jia",
+   "Zhu",
+   "Chu"
+  ],
+  "doi": "10.1038/s41556-026-02186-2",
+  "entered": "2026-12-14",
+  "first_seen": "2026-12-22",
+  "journal": "Nat Cell Biol",
+  "pmcid": "",
+  "pmid": "43187699",
+  "title": "Author Correction: SLC2A1+ tumour-associated macrophages spatially control CD8+ T cell function and drive resistance to immunotherapy in non-small-cell lung cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Published Erratum"
+  ]
+ },
+ "10.1038/s41698-026-01687-5": {
+  "authors": [
+   "Mao",
+   "Zhang",
+   "Wang",
+   "Zhou",
+   "Wang",
+   "Zhao",
+   "Ye",
+   "Wan",
+   "Wang",
+   "Hu",
+   "Zhu",
+   "Liu",
+   "Yang",
+   "Zhang",
+   "Huang",
+   "Huang",
+   "Xie"
+  ],
+  "doi": "10.1038/s41698-026-01687-5",
+  "entered": "2026-12-14",
+  "first_seen": "2026-12-22",
+  "journal": "NPJ Precis Oncol",
+  "pmcid": "PMC13869769",
+  "pmid": "43187606",
+  "title": "A novel bispecific antibody targeting Frizzled7/PD-L1 overcomes NSCLC resistance to atezolizumab by reprogramming tumor microenvironment.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1039/d6tb02187e": {
+  "authors": [
+   "Di",
+   "Li",
+   "Zhang",
+   "Fan",
+   "Zhang",
+   "Li"
+  ],
+  "doi": "10.1039/d6tb02187e",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "J Mater Chem B",
+  "pmcid": "",
+  "pmid": "43196264",
+  "title": "Macrocycle-based supramolecular systems for cancer immunotherapy: from immunotherapeutic delivery to direct immunomodulation.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1080/08916934.2026.2770306": {
+  "authors": [
+   "Lin",
+   "Feng",
+   "Chen",
+   "Wang",
+   "Li",
+   "Wang"
+  ],
+  "doi": "10.1080/08916934.2026.2770306",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Autoimmunity",
+  "pmcid": "",
+  "pmid": "43190639",
+  "title": "A Treg-related prognostic signature and its immunotherapy relevance in lung adenocarcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1080/19490976.2026.2770270": {
+  "authors": [
+   "Cui",
+   "Jiang"
+  ],
+  "doi": "10.1080/19490976.2026.2770270",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Gut Microbes",
+  "pmcid": "PMC13885674",
+  "pmid": "43193847",
+  "title": "Context-dependent microbial immune polarity shapes immunotherapy response in colorectal cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1093/bioinformatics/btag941": {
+  "authors": [
+   "Radig",
+   "Welz",
+   "Jerome",
+   "Ostheimer",
+   "Fellenz",
+   "Radlwimmer",
+   "Herrmann"
+  ],
+  "doi": "10.1093/bioinformatics/btag941",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Bioinformatics",
+  "pmcid": "",
+  "pmid": "43199797",
+  "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1096/fj.202603121rr": {
+  "authors": [
+   "Chen",
+   "Liu",
+   "Liu",
+   "Li",
+   "Chen",
+   "Ma",
+   "Zhang",
+   "Liu",
+   "Wu"
+  ],
+  "doi": "10.1096/fj.202603121rr",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "FASEB J",
+  "pmcid": "",
+  "pmid": "43191388",
+  "title": "Targeting the RBM15-UHRF1 Axis Enhances Oxaliplatin Efficacy and Potentiates Immune Checkpoint Blockade in Prostate Cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1097/cmr.0000000000001164": {
+  "authors": [
+   "Urbonas",
+   "Garnyte"
+  ],
+  "doi": "10.1097/cmr.0000000000001164",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Melanoma Res",
+  "pmcid": "",
+  "pmid": "43219316",
+  "title": "Perspective on the practical management of melanoma after anti-programmed cell death protein 1 therapy failure.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1097/mop.0000000000001649": {
+  "authors": [
+   "McKay",
+   "Straehla",
+   "Vitanza"
+  ],
+  "doi": "10.1097/mop.0000000000001649",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Curr Opin Pediatr",
+  "pmcid": "",
+  "pmid": "43191175",
+  "title": "Diffuse midline glioma: from deeper biologic understanding to clinical progress.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1111/bjh.70979": {
+  "authors": [
+   "Wang",
+   "Jia",
+   "Yu",
+   "Wang",
+   "Bi",
+   "Liu",
+   "Meng",
+   "Li",
+   "Qian",
+   "Zhou",
+   "Gong",
+   "Saberi",
+   "Tavana",
+   "Meng",
+   "Qiu",
+   "Zhang",
+   "Wang",
+   "Song"
+  ],
+  "doi": "10.1111/bjh.70979",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Br J Haematol",
+  "pmcid": "",
+  "pmid": "43194626",
+  "title": "Single-cell sequencing revealed the phenotypic shifts of the mononuclear phagocyte system in transformed follicular lymphoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1111/iji.70082": {
+  "authors": [
+   "Gu",
+   "Jing",
+   "Liao",
+   "Ren",
+   "Zheng",
+   "Liu"
+  ],
+  "doi": "10.1111/iji.70082",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Int J Immunogenet",
+  "pmcid": "",
+  "pmid": "43196458",
+  "title": "A Cellular Senescence-Related Prognostic Signature Defines Distinct Intercellular Communication and Immune States in Osteosarcoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1111/sji.70186": {
+  "authors": [
+   "Yan",
+   "Zuo",
+   "Zhang",
+   "Xu",
+   "Wang",
+   "Sun",
+   "Niu",
+   "Zhu"
+  ],
+  "doi": "10.1111/sji.70186",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "Scand J Immunol",
+  "pmcid": "",
+  "pmid": "43213274",
+  "title": "Immunotherapy for Liver Metastasis of Colorectal Cancer: Microenvironment Remodelling, Resistance Mechanisms and Clinical Translation.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1126/sciadv.aeh6188": {
+  "authors": [
+   "Feng",
+   "Gao",
+   "Wu",
+   "Yang",
+   "Cheng",
+   "Zhu",
+   "Liu",
+   "Xiao",
+   "Chen",
+   "Yu",
+   "He",
+   "Liu"
+  ],
+  "doi": "10.1126/sciadv.aeh6188",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Sci Adv",
+  "pmcid": "PMC13876563",
+  "pmid": "43197833",
+  "title": "Targeting CTHRC1 in tumor cells and cancer-associated fibroblasts reprograms the immune microenvironment to suppress TNBC progression.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1126/scitranslmed.adz4963": {
+  "authors": [
+   "Dion",
+   "Dahis",
+   "Cryer",
+   "Dosta",
+   "Li",
+   "Poley",
+   "Puigmal",
+   "Ling",
+   "Carrasco",
+   "Hinojosa",
+   "Soria",
+   "Tyler",
+   "Eberhart",
+   "Boucher",
+   "Munoz",
+   "Brem",
+   "Artzi"
+  ],
+  "doi": "10.1126/scitranslmed.adz4963",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Sci Transl Med",
+  "pmcid": "",
+  "pmid": "43197874",
+  "title": "Tissue-adhesive hydrogels sustain chemoimmunotherapy release to treat brain tumors in mice by stimulating innate and adaptive immunity.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1136/jitc-2026-015771": {
+  "authors": [
+   "Xie",
+   "Zhou",
+   "Liu",
+   "Han",
+   "Ma",
+   "Kaysar",
+   "Ni",
+   "Yang",
+   "Wang",
+   "Zhou",
+   "Hao"
+  ],
+  "doi": "10.1136/jitc-2026-015771",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "J Immunother Cancer",
+  "pmcid": "PMC13875391",
+  "pmid": "43193122",
+  "title": "Targeting an intratumoral Alternaria blocks the Dectin-1 axis to reverse immunosuppression and chemoresistance in pancreatic cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1136/jitc-2026-015924": {
+  "authors": [
+   "Tan",
+   "Mirallas",
+   "Naing",
+   "Dercle",
+   "Champiat"
+  ],
+  "doi": "10.1136/jitc-2026-015924",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "J Immunother Cancer",
+  "pmcid": "PMC13879445",
+  "pmid": "43199071",
+  "title": "Future applications of radiomics in immuno-oncology drug development.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1136/jitc-2026-015935": {
+  "authors": [
+   "Anandappa",
+   "Katailiha",
+   "Talukder",
+   "Thomas",
+   "Shin",
+   "Kotlov",
+   "Paradiso",
+   "Elzohary",
+   "Li",
+   "Haldar",
+   "Lee",
+   "Coyne",
+   "Valentin",
+   "Jackson",
+   "Forget",
+   "Kim",
+   "Parshottam",
+   "Bernatchez",
+   "Tarasova",
+   "Kravets",
+   "Frenkel",
+   "Bagaev",
+   "Hensley",
+   "Qiao",
+   "Hawke",
+   "Hwu",
+   "Maitra",
+   "Kopetz",
+   "Jaffee",
+   "Ho",
+   "Roszik",
+   "Lizee",
+   "Overman"
+  ],
+  "doi": "10.1136/jitc-2026-015935",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "J Immunother Cancer",
+  "pmcid": "PMC13875389",
+  "pmid": "43193123",
+  "title": "Phase 1b study of personalized peptide vaccine with or without pembrolizumab in patients with microsatellite stable metastatic colorectal cancer.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Clinical Trial, Phase I"
+  ]
+ },
+ "10.1136/jitc-2026-016058": {
+  "authors": [
+   "Lin",
+   "Zou",
+   "Wu",
+   "Chen",
+   "Liang",
+   "Zheng",
+   "Cai",
+   "Liu",
+   "Gao",
+   "Lao",
+   "Yuan",
+   "Cai",
+   "Xu",
+   "Zhao",
+   "Chen",
+   "Li",
+   "Li",
+   "Luo",
+   "Zhong"
+  ],
+  "doi": "10.1136/jitc-2026-016058",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "J Immunother Cancer",
+  "pmcid": "PMC13879415",
+  "pmid": "43199075",
+  "title": "Non-invasive CT-based deep learning prediction of tumor-immune subtypes and their association with neoadjuvant chemoimmunotherapy outcomes in bladder cancer: a multicenter cohort study.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Multicenter Study"
+  ]
+ },
+ "10.1155/ijog-26-00591": {
+  "authors": [
+   "Zhang",
+   "Wang",
+   "Le",
+   "Zhao",
+   "Xiao",
+   "Wang",
+   "Zheng"
+  ],
+  "doi": "10.1155/ijog-26-00591",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Int J Genomics",
+  "pmcid": "PMC13874723",
+  "pmid": "43201575",
+  "title": "Integrating Cellular States and Spatial Niches Into Bulk Transcriptomic Biomarkers of Ovarian Cancer Immunotherapy Response.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1155/ijog/9879691": {
+  "authors": [
+   "Shen",
+   "Meng",
+   "Qiu",
+   "He",
+   "Ling",
+   "Luo"
+  ],
+  "doi": "10.1155/ijog/9879691",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Int J Genomics",
+  "pmcid": "PMC13891669",
+  "pmid": "43225640",
+  "title": "Integrative Computational Analyses Suggest a Potential Rutin-TOP2A Association Linked to Immune and Metabolic Features in Glioma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1158/0008-5472.can-26-2402": {
+  "authors": [
+   "Sun",
+   "Tang",
+   "Tomar",
+   "Holczbauer",
+   "Basavaraja",
+   "Bui",
+   "Lee",
+   "Gao",
+   "Edwards",
+   "Guo",
+   "Diehl",
+   "Fan",
+   "Koumenis",
+   "Baslan",
+   "Stanger",
+   "Cohen",
+   "Spiegelman",
+   "Fuchs"
+  ],
+  "doi": "10.1158/0008-5472.can-26-2402",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Res",
+  "pmcid": "",
+  "pmid": "43226261",
+  "title": "Mono-ADP-Ribosylation Drives Immunosuppression and Cross-Resistance to Therapy Through Cancer Cell Intrinsic and Extrinsic Mechanisms.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1158/2326-6066.cir-26-0803": {
+  "authors": [
+   "Shen",
+   "Chen",
+   "Zhu",
+   "Gumate",
+   "Leng",
+   "Melehy",
+   "Amara",
+   "Zhou",
+   "Yeh",
+   "Yuen",
+   "Huang",
+   "Li",
+   "Agopian",
+   "Yang"
+  ],
+  "doi": "10.1158/2326-6066.cir-26-0803",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Immunol Res",
+  "pmcid": "",
+  "pmid": "43203842",
+  "title": "CD56 identifies a cytotoxic MAIT cell state with enhanced metabolic fitness and antitumor activity against liver cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1177/11769351261508900": {
+  "authors": [
+   "Cao",
+   "Fan",
+   "Ye",
+   "Shi"
+  ],
+  "doi": "10.1177/11769351261508900",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Inform",
+  "pmcid": "PMC13878051",
+  "pmid": "43207957",
+  "title": "Proteome-Wide Causal Inference Links Serum Proteins to Prostate Cancer and Nominates Candidate Targets.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1177/14230380261513041": {
+  "authors": [
+   "Orozco",
+   "Rodriguez",
+   "Mejia-Garcia",
+   "Camargo",
+   "Gil",
+   "Su"
+  ],
+  "doi": "10.1177/14230380261513041",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Tumour Biol",
+  "pmcid": "",
+  "pmid": "43208952",
+  "title": "Context-dependent Galectin-1 dysregulation across cancers reveals recurrent stromal associations and prognostic heterogeneity.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1177/20552076261512894": {
+  "authors": [
+   "Pan",
+   "Zhou",
+   "Zhu",
+   "Jin",
+   "Zhou",
+   "Zhang",
+   "Wu",
+   "Ji",
+   "Zhu"
+  ],
+  "doi": "10.1177/20552076261512894",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "Digit Health",
+  "pmcid": "PMC13886426",
+  "pmid": "43217203",
+  "title": "Integrative multi-omics framework identifies a prognostic signature associated with cuproptosis activity in cervical cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s11671-026-05221-1": {
+  "authors": [
+   "Devi",
+   "Kaur",
+   "Katiyar",
+   "Sharma"
+  ],
+  "doi": "10.1186/s11671-026-05221-1",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Discov Nano",
+  "pmcid": "PMC13881940",
+  "pmid": "43206626",
+  "title": "The impact of hypoxia on cancer biology and emerging nanotherapeutic strategies for cancer treatment.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1186/s12014-026-09629-w": {
+  "authors": [
+   "Hunt",
+   "Wang",
+   "Abulez",
+   "Wang",
+   "Cui",
+   "Jin",
+   "Schejbal",
+   "Coberly",
+   "Ogata",
+   "Wilson",
+   "Conrads",
+   "Hood",
+   "Bateman",
+   "Uziel",
+   "Samayoa",
+   "Conrads",
+   "Tian"
+  ],
+  "doi": "10.1186/s12014-026-09629-w",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Clin Proteomics",
+  "pmcid": "PMC13878829",
+  "pmid": "43206668",
+  "title": "Histology resolved proteomic characterization of the triple negative breast cancer tumor immune microenvironment.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12876-026-05407-y": {
+  "authors": [
+   "Mi",
+   "Yu",
+   "Liu",
+   "Guo",
+   "Qi"
+  ],
+  "doi": "10.1186/s12876-026-05407-y",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "BMC Gastroenterol",
+  "pmcid": "PMC13890913",
+  "pmid": "43224171",
+  "title": "STX1A as a potential prognostic biomarker in colorectal cancer: expression characterization, immune microenvironment analysis, and in vitro functional evaluation.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12885-026-17006-x": {
+  "authors": [
+   "Ma",
+   "Wang",
+   "Xiong",
+   "Hahan",
+   "Zhao",
+   "Wu",
+   "Wei",
+   "Wang"
+  ],
+  "doi": "10.1186/s12885-026-17006-x",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "BMC Cancer",
+  "pmcid": "PMC13891282",
+  "pmid": "43224259",
+  "title": "Single-cell analysis identifies an LDL metabolism-associated myeloid signature and tumor cell-intrinsic ITGA5 in HNSCC.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12920-026-02546-9": {
+  "authors": [
+   "Tan",
+   "Li",
+   "Huang",
+   "Su",
+   "Hou",
+   "Wang",
+   "Yu"
+  ],
+  "doi": "10.1186/s12920-026-02546-9",
+  "entered": "2026-12-14",
+  "first_seen": "2026-12-22",
+  "journal": "BMC Med Genomics",
+  "pmcid": "PMC13866339",
+  "pmid": "43188214",
+  "title": "Integrated pan-cancer and spatial transcriptomic analyses suggest context-dependent roles of the ESCRT-associated protein CHMP2A in cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12929-026-01309-z": {
+  "authors": [
+   "Tripathi",
+   "Shen",
+   "Mishra",
+   "Luh",
+   "Yen"
+  ],
+  "doi": "10.1186/s12929-026-01309-z",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "J Biomed Sci",
+  "pmcid": "",
+  "pmid": "43224376",
+  "title": "Emerging frontiers in cancer immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1186/s12931-026-03973-z": {
+  "authors": [
+   "Wang",
+   "Xie",
+   "Zhao",
+   "Wang",
+   "Pan",
+   "Wang",
+   "Zhao",
+   "Zhang",
+   "Luan",
+   "Fu"
+  ],
+  "doi": "10.1186/s12931-026-03973-z",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Respir Res",
+  "pmcid": "PMC13883956",
+  "pmid": "43206932",
+  "title": "Iron modulate the efficacy of immune checkpoint inhibitors in non-small cell lung cancer by activating PLK1 to regulate the NF-ĸB pathway.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12935-026-04445-6": {
+  "authors": [
+   "Wang",
+   "Zhuang",
+   "Peng",
+   "Pan",
+   "Zhang",
+   "Zheng",
+   "Liu",
+   "Zhuang",
+   "Guan",
+   "Li",
+   "Chen"
+  ],
+  "doi": "10.1186/s12935-026-04445-6",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Cell Int",
+  "pmcid": "",
+  "pmid": "43224461",
+  "title": "Bulk and single-cell RNA-sequencing analyses along with machine learning methods identify macrophage signatures in colorectal cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12935-026-04463-4": {
+  "authors": [
+   "Zhang",
+   "Ren",
+   "Ge",
+   "Huang",
+   "Kang",
+   "Wu"
+  ],
+  "doi": "10.1186/s12935-026-04463-4",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Cell Int",
+  "pmcid": "PMC13875966",
+  "pmid": "43194130",
+  "title": "Fibroblast-associated migrasome programs define TSPAN4-driven progression and clinical risk stratification in gastric cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12935-026-04471-4": {
+  "authors": [
+   "Najafi",
+   "Rahimi",
+   "Baghernejadian",
+   "Hazrati",
+   "Malekpour",
+   "Samimi",
+   "Falak",
+   "Khorramdelazad"
+  ],
+  "doi": "10.1186/s12935-026-04471-4",
+  "entered": "2026-12-14",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Cell Int",
+  "pmcid": "PMC13871518",
+  "pmid": "43188201",
+  "title": "Metabolic modulators as gatekeepers of immunotherapy response in colorectal cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1186/s12935-026-04476-z": {
+  "authors": [
+   "Zhang",
+   "Zhang",
+   "Li",
+   "Li",
+   "Liao",
+   "Liu",
+   "Zhou",
+   "Zhang",
+   "Yang",
+   "Mao"
+  ],
+  "doi": "10.1186/s12935-026-04476-z",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Cell Int",
+  "pmcid": "",
+  "pmid": "43224436",
+  "title": "Machine learning-driven single-cell and bulk RNA sequencing integration unveils key genes modulating radiosensitivity and tumor progression in esophageal squamous cell carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12951-026-05012-x": {
+  "authors": [
+   "Zhang",
+   "Xu",
+   "Song",
+   "Xie",
+   "Zhang",
+   "Wang",
+   "Wang",
+   "Li",
+   "Shama",
+   "Liang"
+  ],
+  "doi": "10.1186/s12951-026-05012-x",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "J Nanobiotechnology",
+  "pmcid": "PMC13891060",
+  "pmid": "43218540",
+  "title": "Temporally programmed engineered bacteria orchestrate tumor microenvironment remodeling and nitroxidative amplification for enhanced cuproptosis immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12957-026-04596-w": {
+  "authors": [
+   "Chen",
+   "Su",
+   "Li",
+   "Wang",
+   "Liu"
+  ],
+  "doi": "10.1186/s12957-026-04596-w",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "World J Surg Oncol",
+  "pmcid": "PMC13884478",
+  "pmid": "43212596",
+  "title": "Multi-omics identification and experimental validation of a histidine metabolism-related prognostic signature in lung adenocarcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12964-026-03265-5": {
+  "authors": [
+   "Du",
+   "Tang",
+   "Tian",
+   "Jiang",
+   "Li",
+   "Wang",
+   "Chen",
+   "Zhang"
+  ],
+  "doi": "10.1186/s12964-026-03265-5",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Cell Commun Signal",
+  "pmcid": "PMC13884595",
+  "pmid": "43206962",
+  "title": "Myeloid cell collaboration network in the cancer-immunity cycle: origins, plasticity, and therapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1186/s12967-026-08916-2": {
+  "authors": [
+   "Chang",
+   "Yen",
+   "Wu",
+   "Lai"
+  ],
+  "doi": "10.1186/s12967-026-08916-2",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "J Transl Med",
+  "pmcid": "PMC13884067",
+  "pmid": "43206971",
+  "title": "Single-cell transcriptomic profiling of muscle-invasive bladder cancer reveals differentiation-dependent ADC target dynamics and tumor-immune checkpoint interactions.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12967-026-09023-y": {
+  "authors": [
+   "Song",
+   "Shao",
+   "Wei",
+   "Li",
+   "Yang",
+   "Li",
+   "Zhang",
+   "Lu",
+   "Fang",
+   "Wang",
+   "Liu",
+   "Yang",
+   "An",
+   "Liu",
+   "Tian",
+   "Hu",
+   "Shang"
+  ],
+  "doi": "10.1186/s12967-026-09023-y",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "J Transl Med",
+  "pmcid": "PMC13871737",
+  "pmid": "43194108",
+  "title": "Stage-spanning single-cell mapping reveals a T1 vascular-immune barrier linked to BCG response in bladder cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s12967-026-09031-y": {
+  "authors": [
+   "Li",
+   "Xu",
+   "Zeng",
+   "Wu",
+   "Wei",
+   "Huang",
+   "Li",
+   "Ya",
+   "Song",
+   "Pan",
+   "Liu",
+   "Ou",
+   "Li",
+   "Wu",
+   "Yan"
+  ],
+  "doi": "10.1186/s12967-026-09031-y",
+  "entered": "2026-12-20",
+  "first_seen": "2026-12-22",
+  "journal": "J Transl Med",
+  "pmcid": "PMC13891375",
+  "pmid": "43218570",
+  "title": "Intratumoral CXCL13 + T follicular helper cells are associated with the formation and maturation of tertiary lymphoid structures in unresectable hepatocellular carcinoma treated with triple therapy.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s13046-026-03898-x": {
+  "authors": [
+   "Wen",
+   "Tao",
+   "Zhou"
+  ],
+  "doi": "10.1186/s13046-026-03898-x",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "J Exp Clin Cancer Res",
+  "pmcid": "PMC13883827",
+  "pmid": "43212557",
+  "title": "Engineering mRNA therapeutics to overcome multilayered tumor immune evasion.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1186/s13578-026-01653-5": {
+  "authors": [
+   "Li",
+   "Zhao",
+   "Liu",
+   "Wu",
+   "Zheng",
+   "Li",
+   "Wang",
+   "Xue",
+   "Dai",
+   "Yamamoto",
+   "Nomura",
+   "Tsukamoto",
+   "Liu",
+   "Wu",
+   "Wang"
+  ],
+  "doi": "10.1186/s13578-026-01653-5",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Cell Biosci",
+  "pmcid": "PMC13884504",
+  "pmid": "43212638",
+  "title": "Targeting CD276 inhibits gastric cancer progression and synergizes with anti-PD-1 therapy to enhance T-cell immunity.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s13578-026-01661-5": {
+  "authors": [
+   "Ye",
+   "Liu",
+   "Zhang",
+   "He",
+   "Xu",
+   "Zhang",
+   "Wang",
+   "Liu",
+   "Chen",
+   "Li"
+  ],
+  "doi": "10.1186/s13578-026-01661-5",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Cell Biosci",
+  "pmcid": "PMC13884468",
+  "pmid": "43212604",
+  "title": "Epigenetic divergence of the AKAP12-LMOD1 axis drives opposing epithelial and stromal functions in colorectal cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s40164-026-00852-7": {
+  "authors": [
+   "Han",
+   "Chalabi-Dchar",
+   "Fei",
+   "Ku",
+   "Khan",
+   "Pinarci",
+   "Kopp",
+   "Mamtimin",
+   "Nagarajan",
+   "Kruk",
+   "Li",
+   "Ren",
+   "Gan",
+   "Chu",
+   "Aghakishi",
+   "Waldmann",
+   "Liu",
+   "Bassot",
+   "Alberton",
+   "Fenouil",
+   "Hervieu",
+   "Noessner",
+   "Muench",
+   "Anders",
+   "Nehez",
+   "Hoffmann",
+   "Aszodi",
+   "Braun",
+   "Cosset",
+   "Liebl",
+   "Gudermann",
+   "Mammadova-Bach"
+  ],
+  "doi": "10.1186/s40164-026-00852-7",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Exp Hematol Oncol",
+  "pmcid": "PMC13866350",
+  "pmid": "43188306",
+  "title": "Galectin-9-induced procoagulant activity drives the formation of early metastatic niches in pancreatic ductal adenocarcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1186/s40164-026-00872-3": {
+  "authors": [
+   "Shichkin",
+   "Milković",
+   "Javrushyan",
+   "Aydinlik",
+   "Pourianazar",
+   "Morva",
+   "Douni",
+   "Mitrović",
+   "Ciribilli",
+   "Jesenko",
+   "Vo",
+   "Trnkova",
+   "Dietis",
+   "Fornaguera",
+   "Rani"
+  ],
+  "doi": "10.1186/s40164-026-00872-3",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Exp Hematol Oncol",
+  "pmcid": "PMC13891058",
+  "pmid": "43224522",
+  "title": "Overcoming breast cancer drug resistance and metastasis: mechanisms and emerging therapeutic strategies.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1186/s40643-026-01180-8": {
+  "authors": [
+   "Sun",
+   "Xing",
+   "Sun",
+   "Sun",
+   "Tian",
+   "Feng",
+   "Yan",
+   "Shi"
+  ],
+  "doi": "10.1186/s40643-026-01180-8",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Bioresour Bioprocess",
+  "pmcid": "PMC13877781",
+  "pmid": "43197146",
+  "title": "Bioresource-derived Guage Jiedu prescription confers coordinated therapeutic benefits in a diabetes-associated breast cancer model: an exploratory study integrating extraction standardization, network pharmacology, and multi-omics.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.2147/ijn.s649523": {
+  "authors": [
+   "Han",
+   "Zhang",
+   "Zhang",
+   "Yang",
+   "Zhang",
+   "Jiao",
+   "Wang",
+   "Wang"
+  ],
+  "doi": "10.2147/ijn.s649523",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Int J Nanomedicine",
+  "pmcid": "PMC13878199",
+  "pmid": "43208058",
+  "title": "Orbital-Coupling-Engineered PtSn Nanozyme-Mediated Chemodynamic/NIR-II Photothermal Therapy Enhances Immunomodulatory Effects for Breast Cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.2147/ijn.s650297": {
+  "authors": [
+   "Liu",
+   "Wang",
+   "Lu",
+   "Chen",
+   "Li",
+   "He",
+   "Zhang",
+   "Zhao",
+   "Teng",
+   "Xiong"
+  ],
+  "doi": "10.2147/ijn.s650297",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Int J Nanomedicine",
+  "pmcid": "PMC13888883",
+  "pmid": "43219463",
+  "title": "Cancer-Associated Fibroblasts as a Stromal-Immune Hub in Cervical Cancer: From Spatial Heterogeneity to Precision Nanotherapy.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.2147/ott.s642824": {
+  "authors": [
+   "Zhou",
+   "Qin",
+   "Zhang",
+   "Huang",
+   "Li",
+   "Pang"
+  ],
+  "doi": "10.2147/ott.s642824",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Onco Targets Ther",
+  "pmcid": "PMC13879381",
+  "pmid": "43208449",
+  "title": "Integrated Bulk and Single-Cell RNA Sequencing Analysis Identifies an E2F-Related Two-Gene Prognostic Signature in Colorectal Cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.2174/0113862073528135261204130349": {
+  "authors": [
+   "Qu",
+   "Wang",
+   "Yao",
+   "Meng",
+   "Guo"
+  ],
+  "doi": "10.2174/0113862073528135261204130349",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Comb Chem High Throughput Screen",
+  "pmcid": "",
+  "pmid": "43202567",
+  "title": "Integrated Genetic and Transcriptomic Analyses Nominate ANXA1 as an Immune-stromal Candidate in Pancreatic Neuroendocrine Neoplasms.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.32604/or.2026.085305": {
+  "authors": [
+   "Zhang",
+   "Wu",
+   "Chan",
+   "Lau",
+   "Wang"
+  ],
+  "doi": "10.32604/or.2026.085305",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Oncol Res",
+  "pmcid": "PMC13890091",
+  "pmid": "43225305",
+  "title": "Spatial Multi-Omics Dissecting Drug Resistance and Therapeutic Vulnerability in Ovarian Cancer: Insights Primarily from High-Grade Serous Carcinoma.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.32604/or.2026.086268": {
+  "authors": [
+   "Wu",
+   "Huang",
+   "Lee"
+  ],
+  "doi": "10.32604/or.2026.086268",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Oncol Res",
+  "pmcid": "PMC13890239",
+  "pmid": "43225345",
+  "title": "Salmonella-Based Cancer Therapy: Strain-Dependent Immune Modulation, Tumor-Cell Responses, and Translational Challenges.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.32604/or.2026.088024": {
+  "authors": [
+   "Kinoshita",
+   "Fushida",
+   "Inaki"
+  ],
+  "doi": "10.32604/or.2026.088024",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Oncol Res",
+  "pmcid": "PMC13890107",
+  "pmid": "43225285",
+  "title": "Cancer-Associated Fibroblasts in Gastric Cancer Peritoneal Metastasis.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.32604/or.2026.092311": {
+  "authors": [
+   "Liou",
+   "Ngo Bakinde"
+  ],
+  "doi": "10.32604/or.2026.092311",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Oncol Res",
+  "pmcid": "PMC13890163",
+  "pmid": "43225344",
+  "title": "Lineage Transdifferentiation and Immune Heterogeneity: Mechanistic Insights into NEPC Development, Signaling and Drug Resistance.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.32604/or.2026.092821": {
+  "authors": [
+   "Delrue",
+   "Speeckaert",
+   "Speeckaert"
+  ],
+  "doi": "10.32604/or.2026.092821",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Oncol Res",
+  "pmcid": "PMC13890082",
+  "pmid": "43225297",
+  "title": "Extracellular Vesicles as Regulators of Immune Checkpoint Networks in Cancer: Beyond PD-L1.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fcell.2026.1879122": {
+  "authors": [
+   "Wu",
+   "Zhao",
+   "Xue",
+   "Liu",
+   "Yu",
+   "Lv",
+   "Wang",
+   "Song",
+   "Sun"
+  ],
+  "doi": "10.3389/fcell.2026.1879122",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Front Cell Dev Biol",
+  "pmcid": "PMC13871163",
+  "pmid": "43195542",
+  "title": "FARSB is associated with glycolysis-related readouts and an immune-quiet-like transcriptional state in gastric cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fcell.2026.1978436": {
+  "authors": [
+   "Gao",
+   "Shi",
+   "Geng",
+   "Li",
+   "Ji",
+   "Liu",
+   "Zhang"
+  ],
+  "doi": "10.3389/fcell.2026.1978436",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Cell Dev Biol",
+  "pmcid": "PMC13874168",
+  "pmid": "43201274",
+  "title": "Machine learning-driven ferroptosis modeling identifies RPGRIP1L as a target in breast cancer prognosis and non-apoptotic cell death.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fcvm.2026.1964534": {
+  "authors": [
+   "Hu",
+   "Su",
+   "Wu",
+   "Qiu",
+   "Zhu",
+   "Zhu"
+  ],
+  "doi": "10.3389/fcvm.2026.1964534",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Front Cardiovasc Med",
+  "pmcid": "PMC13877349",
+  "pmid": "43207677",
+  "title": "Glycolytic reprogramming and immune ecosystem remodelling in the nasopharyngeal carcinoma tumour microenvironment at single-cell resolution, with a parallel preclinical radiation-induced cardiac injury context.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fimmu.2026.1875910": {
+  "authors": [
+   "Kossai",
+   "Rogue",
+   "Molnar",
+   "Passildas",
+   "Beltzung",
+   "Lacrampe",
+   "Giro",
+   "Mouret-Reynier",
+   "Abrial",
+   "Durando",
+   "Pommier",
+   "Penault-Llorca",
+   "Radosevic-Robin"
+  ],
+  "doi": "10.3389/fimmu.2026.1875910",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13864443",
+  "pmid": "43189228",
+  "title": "Spatial immune proteomics of residual triple-negative breast cancer after neoadjuvant chemotherapy: an exploratory biomarker study of 68 cases.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fimmu.2026.1924085": {
+  "authors": [
+   "Mu",
+   "Song",
+   "Xiu",
+   "Yang"
+  ],
+  "doi": "10.3389/fimmu.2026.1924085",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13870999",
+  "pmid": "43195416",
+  "title": "Immune evasion in colorectal cancer: microenvironmental networks, antigen recognition and metabolic reprogramming.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.1960065": {
+  "authors": [
+   "Tang",
+   "Mei",
+   "Yu"
+  ],
+  "doi": "10.3389/fimmu.2026.1960065",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13873784",
+  "pmid": "43201111",
+  "title": "Bidirectional regulation between ferroptosis and the tumor microenvironment: a bibliometric and visualized analysis.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review",
+   "Systematic Review"
+  ]
+ },
+ "10.3389/fimmu.2026.1966596": {
+  "authors": [
+   "Li",
+   "Li",
+   "Li",
+   "Zhang",
+   "Zhang",
+   "Yu",
+   "Wang",
+   "Cheng"
+  ],
+  "doi": "10.3389/fimmu.2026.1966596",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13878590",
+  "pmid": "43208282",
+  "title": "Cytokine-mediated inflammation in breast cancer: links to immune evasion, metastasis, and drug resistance.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.1966852": {
+  "authors": [
+   "Moubset",
+   "Orhan",
+   "Köşlü",
+   "Akgül",
+   "Alix-Panabieres"
+  ],
+  "doi": "10.3389/fimmu.2026.1966852",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13875480",
+  "pmid": "43201951",
+  "title": "Circular RNAs in the breast cancer tumor microenvironment: mechanisms, biomarker potential, and therapeutic perspectives.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.1975134": {
+  "authors": [
+   "Chen",
+   "Guan",
+   "Ru",
+   "Zhao"
+  ],
+  "doi": "10.3389/fimmu.2026.1975134",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13875344",
+  "pmid": "43201876",
+  "title": "Unleashing the cGAS-STING axis in boron neutron capture therapy (BNCT): synergies with immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.1989697": {
+  "authors": [
+   "Song",
+   "Jia",
+   "Li",
+   "Cao",
+   "Zhang",
+   "Li",
+   "Wang",
+   "Liu",
+   "Ma",
+   "Tang",
+   "Hu"
+  ],
+  "doi": "10.3389/fimmu.2026.1989697",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13864442",
+  "pmid": "43189194",
+  "title": "BTNL9 suppresses lung adenocarcinoma progression and is associated with tumor immune microenvironment remodeling and mitochondrial metabolic reprogramming.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fimmu.2026.1994614": {
+  "authors": [
+   "Wu",
+   "Yang",
+   "Wang",
+   "Zhang",
+   "Wang",
+   "Shi",
+   "Meng",
+   "Du"
+  ],
+  "doi": "10.3389/fimmu.2026.1994614",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13873658",
+  "pmid": "43201001",
+  "title": "Immune-inflammatory signaling and immunosuppressive programs in glioblastoma: integrated transcriptomic analysis and experimental evidence.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fimmu.2026.2002677": {
+  "authors": [
+   "Song",
+   "Cao",
+   "Li",
+   "Zhou",
+   "Xing",
+   "Ma"
+  ],
+  "doi": "10.3389/fimmu.2026.2002677",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13873613",
+  "pmid": "43200957",
+  "title": "Integrated single-nucleus and spatial transcriptomics associate LRRC15 with an activated POSTN+ fibroblast program in lung adenocarcinoma: functional evidence from TGF-β1-treated MRC-5 fibroblasts.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fimmu.2026.2011668": {
+  "authors": [
+   "Shen",
+   "Gao"
+  ],
+  "doi": "10.3389/fimmu.2026.2011668",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13871093",
+  "pmid": "43195485",
+  "title": "Overcoming immunotherapy resistance in NSCLC: nanomedicine-driven reprogramming of myeloid cells.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.2026320": {
+  "authors": [
+   "Zhang",
+   "Liu",
+   "He",
+   "Wu",
+   "Jiang",
+   "Tang"
+  ],
+  "doi": "10.3389/fimmu.2026.2026320",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13865998",
+  "pmid": "43189896",
+  "title": "The age dimension of osteosarcoma immunity: life-course mechanisms and age-adapted immunotherapy.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.2031015": {
+  "authors": [
+   "White",
+   "Dodda",
+   "Kohanbash",
+   "Hu"
+  ],
+  "doi": "10.3389/fimmu.2026.2031015",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13875406",
+  "pmid": "43201856",
+  "title": "Microenvironmental barriers and engineering solutions to NK cell therapy in glioblastoma.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.2033811": {
+  "authors": [
+   "Xie",
+   "Wei",
+   "Li",
+   "Wang"
+  ],
+  "doi": "10.3389/fimmu.2026.2033811",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Front Immunol",
+  "pmcid": "PMC13877817",
+  "pmid": "43207917",
+  "title": "Clinical and translational evidence for adenosine pathway blockade combined with immune checkpoint inhibitors in cancer: a systematic review and meta-analysis.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ]
+ },
+ "10.3389/fmed.2026.2035693": {
+  "authors": [
+   "Zhang",
+   "Yao"
+  ],
+  "doi": "10.3389/fmed.2026.2035693",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Med (Lausanne)",
+  "pmcid": "PMC13873736",
+  "pmid": "43201021",
+  "title": "Integrative single-cell, spatial and machine-learning analyses of CANX, GRN and immune heterogeneity in hepatocellular carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fmicb.2026.1917230": {
+  "authors": [
+   "Zhang",
+   "Ren",
+   "Feng",
+   "Qu",
+   "Sun",
+   "Gao",
+   "Peng",
+   "Guo"
+  ],
+  "doi": "10.3389/fmicb.2026.1917230",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Front Microbiol",
+  "pmcid": "PMC13870912",
+  "pmid": "43195446",
+  "title": "Microbial metabolite-adaptive immunity crosstalk in colorectal cancer: mechanisms and therapeutic perspectives.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fmolb.2026.1999769": {
+  "authors": [
+   "Mao",
+   "Rong",
+   "Liu",
+   "Meng",
+   "Cao",
+   "Zhang",
+   "Wu",
+   "Liu",
+   "Li",
+   "Liang",
+   "Chu",
+   "Li",
+   "Shen",
+   "Xin"
+  ],
+  "doi": "10.3389/fmolb.2026.1999769",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Front Mol Biosci",
+  "pmcid": "PMC13870995",
+  "pmid": "43195457",
+  "title": "Oncolytic virus immunotherapy for hepatocellular, gastric, and colorectal cancers.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fonc.2026.1862563": {
+  "authors": [
+   "Shen",
+   "Ju"
+  ],
+  "doi": "10.3389/fonc.2026.1862563",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Front Oncol",
+  "pmcid": "PMC13870682",
+  "pmid": "43195374",
+  "title": "Mechanisms of ferroptosis escape in castration-resistant prostate cancer and clinical targeting strategies.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fonc.2026.2008710": {
+  "authors": [
+   "Tao",
+   "Wang",
+   "Zhou",
+   "Yu",
+   "Zhou",
+   "Zhang"
+  ],
+  "doi": "10.3389/fonc.2026.2008710",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Oncol",
+  "pmcid": "PMC13873662",
+  "pmid": "43201004",
+  "title": "SYK expression in gastric cancer: integrated public-cohort associations and exploratory cell-based transcriptomic findings.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fonc.2026.2018997": {
+  "authors": [
+   "Yang",
+   "Zhao",
+   "Zuo",
+   "Jiang",
+   "Che"
+  ],
+  "doi": "10.3389/fonc.2026.2018997",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Front Oncol",
+  "pmcid": "PMC13875663",
+  "pmid": "43201977",
+  "title": "Tertiary lymphoid structures in head and neck cancer: from spatial immunity to imaging biomarkers.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fonc.2026.2070292": {
+  "authors": [
+   "Prvulović Bunović",
+   "Ivanov",
+   "Korać",
+   "Denda",
+   "Majkić",
+   "Maletin"
+  ],
+  "doi": "10.3389/fonc.2026.2070292",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Front Oncol",
+  "pmcid": "PMC13865915",
+  "pmid": "43189859",
+  "title": "Correction: Residual disease as a therapy-remodeled ecosystem: spatial niches, tumor persistence, and relapse in solid tumors.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Published Erratum"
+  ]
+ },
+ "10.3389/fphar.2026.2033162": {
+  "authors": [
+   "Huang",
+   "Xin",
+   "Lan",
+   "Xie",
+   "He",
+   "Chen"
+  ],
+  "doi": "10.3389/fphar.2026.2033162",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Front Pharmacol",
+  "pmcid": "PMC13889810",
+  "pmid": "43225201",
+  "title": "Metabolic reprogramming in glioma temozolomide resistance: a bibliometric analysis.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Systematic Review"
+  ]
+ },
+ "10.3389/fphar.2026.2050282": {
+  "authors": [
+   "Wang",
+   "Wang",
+   "Chen",
+   "Cheng",
+   "Yang",
+   "Chen",
+   "Huang",
+   "Hu",
+   "Li",
+   "Peng",
+   "Zhang",
+   "Hu"
+  ],
+  "doi": "10.3389/fphar.2026.2050282",
+  "entered": "2026-12-16",
+  "first_seen": "2026-12-22",
+  "journal": "Front Pharmacol",
+  "pmcid": "PMC13870684",
+  "pmid": "43195408",
+  "title": "Immune checkpoint inhibitor resistance in colorectal cancer: selected mechanisms and pharmacological strategies.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/ftox.2026.1912938": {
+  "authors": [
+   "Dan",
+   "Jin",
+   "Huang",
+   "Yang",
+   "Chen",
+   "Xu",
+   "Zheng",
+   "Chen"
+  ],
+  "doi": "10.3389/ftox.2026.1912938",
+  "entered": "2026-12-22",
+  "first_seen": "2026-12-22",
+  "journal": "Front Toxicol",
+  "pmcid": "PMC13889761",
+  "pmid": "43225145",
+  "title": "Plastic-related chemical exposures remodel the tumor microenvironment in triple-negative breast cancer: an integrative network toxicology, multi-omics, machine-learning, and mechanistic study.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3390/oral6030073": {
+  "authors": [
+   "Aruchamy",
+   "Thirumalaivasan"
+  ],
+  "doi": "10.3390/oral6030073",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "Oral (Basel)",
+  "pmcid": "PMC13881066",
+  "pmid": "43213609",
+  "title": "Tumor Microenvironment Gene Regulation in Oral Squamous Cell Carcinoma: A Systematic Review.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.34133/cancomm.0077": {
+  "authors": [
+   "Mahabati",
+   "Cao",
+   "Jian",
+   "Feng",
+   "Ren",
+   "Wu",
+   "Jiang",
+   "Wu",
+   "Wu",
+   "Huang",
+   "Lao",
+   "Wei"
+  ],
+  "doi": "10.34133/cancomm.0077",
+  "entered": "2026-12-19",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Commun (Lond)",
+  "pmcid": "PMC13882104",
+  "pmid": "43214019",
+  "title": "Targeting Glycolytic GARP+ Fibroblasts Alleviates B Cell-Th2 Crosstalk-Driven Fibrosis in Pancreatic Ductal Adenocarcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.34133/cancomm.0085": {
+  "authors": [
+   "Park",
+   "Seo",
+   "Park",
+   "Yim",
+   "Doolittle",
+   "Jung",
+   "Lee",
+   "Jo"
+  ],
+  "doi": "10.34133/cancomm.0085",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Cancer Commun (Lond)",
+  "pmcid": "PMC13874476",
+  "pmid": "43201466",
+  "title": "MCT4-Dependent Lactate Signaling Is Linked to SPP1+ Tumor-Associated Macrophages in Papillary Thyroid Carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.36721/pjps/2026.40.16635.1": {
+  "authors": [
+   "Lu",
+   "Xi",
+   "Chen",
+   "Liu",
+   "Guo",
+   "Wan",
+   "Zou",
+   "Chen"
+  ],
+  "doi": "10.36721/pjps/2026.40.16635.1",
+  "entered": "2026-12-21",
+  "first_seen": "2026-12-22",
+  "journal": "Pak J Pharm Sci",
+  "pmcid": "",
+  "pmid": "43219941",
+  "title": "A machine learning-based senescence scoring system reveals immunosuppressive tumor microenvironment remodeling and predicts prognosis in head and neck squamous cell carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3892/mmr.2026.14099": {
+  "authors": [
+   "Xu",
+   "Mei",
+   "Li",
+   "Cai",
+   "Xie",
+   "Li"
+  ],
+  "doi": "10.3892/mmr.2026.14099",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Mol Med Rep",
+  "pmcid": "",
+  "pmid": "43209140",
+  "title": "Ferroptosis in oral cancer: Molecular mechanisms and therapeutic translation (Review).",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3892/mmr.2026.14104": {
+  "authors": [
+   "Yang",
+   "Zhang",
+   "Wang",
+   "Li"
+  ],
+  "doi": "10.3892/mmr.2026.14104",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Mol Med Rep",
+  "pmcid": "",
+  "pmid": "43209126",
+  "title": "Akkermansia muciniphila‑immune checkpoint axis in genitourinary cancers: From molecular crosstalk to therapeutic potentiation (Review).",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3892/or.2026.9244": {
+  "authors": [
+   "Ling",
+   "Wu",
+   "Chu",
+   "Yan",
+   "Zhu"
+  ],
+  "doi": "10.3892/or.2026.9244",
+  "entered": "2026-12-18",
+  "first_seen": "2026-12-22",
+  "journal": "Oncol Rep",
+  "pmcid": "",
+  "pmid": "43209132",
+  "title": "Anti‑angiogenic therapy reprograms the tumor immune microenvironment and enhances immunotherapy in colorectal cancer (Review).",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.62347/hbhh4811": {
+  "authors": [
+   "Gao",
+   "He",
+   "Huang",
+   "He"
+  ],
+  "doi": "10.62347/hbhh4811",
+  "entered": "2026-12-17",
+  "first_seen": "2026-12-22",
+  "journal": "Am J Cancer Res",
+  "pmcid": "PMC13874766",
+  "pmid": "43201584",
+  "title": "Elevated SMC1B promotes prostate cancer aggressiveness in epithelial cells: an integrated MR, single-cell, and experimental study.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.7759/cureus.119638": {
+  "authors": [
+   "Sarkar",
+   "Kundu",
+   "Roy",
+   "Adhikari",
+   "Basu"
+  ],
+  "doi": "10.7759/cureus.119638",
+  "entered": "2026-12-15",
+  "first_seen": "2026-12-22",
+  "journal": "Cureus",
+  "pmcid": "PMC13865536",
+  "pmid": "43189655",
+  "title": "Regulatory T-cell Infiltration as a Potential Prognostic Marker in Breast Cancer: Correlation With Molecular Subtypes and Tumour Aggressiveness.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ }
+}

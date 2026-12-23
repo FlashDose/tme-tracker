@@ -1,0 +1,13 @@
+{
+  "tme_terms": ["tumor microenvironment","tumour microenvironment","tumor immune microenvironment","tumour immune microenvironment","tumor-associated macrophage","tumor-associated macrophages","tumour-associated macrophages","cancer-associated fibroblast","cancer-associated fibroblasts","tertiary lymphoid structure","tertiary lymphoid structures","tumor-infiltrating lymphocytes","tumour-infiltrating lymphocytes"],
+  "tracks": {
+    "resistance": {
+      "label": "Immunotherapy resistance",
+      "extra": "(immunotherapy[tiab] OR \"immune checkpoint\"[tiab]) AND (resistance[tiab] OR resistant[tiab])"
+    },
+    "omics": {
+      "label": "Single-cell & spatial",
+      "extra": "\"single-cell\"[tiab] OR \"spatial transcriptomics\"[tiab] OR \"spatial proteomics\"[tiab]"
+    }
+  }
+}

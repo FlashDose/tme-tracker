@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TME paper tracker (test)</title>
+<style>
+:root{--bg:#f7f8f7;--ink:#1c2523;--soft:#5b6966;--line:#d9dfdc;--card:#fff;--res:#9a3b26;--omi:#1d5f7a}
+@media(prefers-color-scheme:dark){:root{--bg:#141a19;--ink:#e6ecea;--soft:#9baaa6;--line:#2d3836;--card:#1b2322;--res:#f0a08b;--omi:#8cc8e0}}
+*{box-sizing:border-box}a{color:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main,header,footer{max-width:760px;margin:auto;padding:0 18px}
+header{padding-top:32px}h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 10px}.soft,footer{color:var(--soft);font-size:.9rem}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+input{flex:1 1 100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+button{font:inherit;font-size:.9rem;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+h2{font-size:1rem;margin:28px 0 4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+article{padding:14px 0;border-bottom:1px solid var(--line)}
+h3{font-size:1.05rem;line-height:1.4;margin:0 0 4px;font-weight:600;overflow-wrap:anywhere}h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.85rem;margin-top:4px}.resistance{color:var(--res)}.omics{color:var(--omi)}
+footer{padding-top:24px;padding-bottom:40px}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<h1>TME paper tracker</h1>
+<p>New tumor microenvironment papers from PubMed: immunotherapy resistance, and single-cell and spatial studies.</p>
+<p class="soft">Test version. Papers are matched by keyword only and have not been screened or scored. Updated $updated.</p>
+<div class="tools">
+<input id="q" type="search" placeholder="Search title, journal or author" aria-label="Search title, journal or author">
+$buttons
+<button data-review aria-pressed="false">Hide reviews</button>
+</div>
+<p class="soft" id="n" aria-live="polite"></p>
+</header>
+<main>$body</main>
+<footer>Dates are when PubMed added the record. Not medical advice; always check the original paper.</footer>
+<script>
+const q=document.getElementById('q'),tracks=[...document.querySelectorAll('[data-track]')],rev=document.querySelector('[data-review]');
+let track='';
+function draw(){
+  const s=q.value.trim().toLowerCase(),noRev=rev.getAttribute('aria-pressed')==='true';let n=0;
+  document.querySelectorAll('article').forEach(a=>{
+    const ok=(!track||a.dataset.t.split(' ').includes(track))&&(!noRev||!a.dataset.r)&&(!s||a.textContent.toLowerCase().includes(s));
+    a.hidden=!ok;n+=ok});
+  document.querySelectorAll('section').forEach(x=>x.hidden=!x.querySelector('article:not([hidden])'));
+  document.getElementById('n').textContent=n+(n===1?' paper':' papers');
+}
+tracks.forEach(b=>b.onclick=()=>{track=b.dataset.track;tracks.forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+rev.onclick=()=>{rev.setAttribute('aria-pressed',rev.getAttribute('aria-pressed')!=='true');draw()};
+q.oninput=draw;draw();
+</script>
+</body>
+</html>
