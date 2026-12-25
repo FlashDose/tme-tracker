@@ -1566,7 +1566,7 @@
    "new_finding"
   ],
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13900399",
   "pmid": "43233121",
   "reasons_zh": {
    "clinical": "公开的TCGA/HPA队列将UCHL1与生存相关联，抗PD-1疗效仅在小鼠模型中检测；未报道自有患者队列或临床试验。",
@@ -9328,11 +9328,6 @@
   "basis": "abstract",
   "doi": "10.1038/s41392-026-02893-0",
   "entered": "2026-12-23",
-  "error": {
-   "at": "2026-12-25T12:23:19Z",
-   "attempts": 2,
-   "message": "summary copies 13 consecutive words after a rewrite"
-  },
   "first_seen": "2026-12-24",
   "has_abstract": true,
   "journal": "Signal Transduct Target Ther",
@@ -9341,8 +9336,15 @@
    "new_finding",
    "clinical"
   ],
+  "model": "deepseek-flash",
   "pmcid": "",
   "pmid": "43234843",
+  "reasons_zh": {
+   "clinical": "一个独立的组织微阵列患者队列显示，DM-CRC的无病生存期显著短于NDM-CRC。",
+   "human_functional": "对人CRC组织进行了蛋白质组学、scRNA-seq和多重免疫荧光分析，但没有任何扰动实验检验所提出的任何因子。",
+   "new_finding": "单细胞分析报告了一种糖尿病特异的代谢-增殖性癌症亚型和BHLHE41调控的MMP1+成纤维细胞，直接支持了新的细胞状态和机制。",
+   "reusable": "未说明：未提供蛋白质组学、scRNA-seq或组织微阵列数据的数据或代码可用性、登录号或存储库链接。"
+  },
   "relevance": {
    "confidence": "high",
    "kind": "original",
@@ -9353,7 +9355,9 @@
     "omics"
    ]
   },
+  "rules_version": "3",
   "score_total": 5,
+  "scored_at": "2026-12-25T17:18:14Z",
   "scores": {
    "mean": {
     "clinical": 2,
@@ -9412,8 +9416,12 @@
   },
   "selected": true,
   "source": "pubmed",
-  "status": "error",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "This study combined iTRAQ proteomics plus single-cell RNA sequencing and multiplex immunofluorescence to compare colorectal cancer with and without type 2 diabetes. In an independent tissue microarray cohort, DM-CRC showed significantly shorter disease-free survival than NDM-CRC, although the cohort size is not stated. The data describe a diabetes-specific SREBF1-driven cancer cell subtype with glycolysis, oxidative phosphorylation and lipid metabolism, BHLHE41-regulated MMP1⁺ fibroblasts, ESM1+ tip endothelial cells with mTORC1 activation, and an immune shift toward suppression enriched for IFIT2⁺ neutrophils, CXCL5⁺ M2-like macrophages, TNFRSF4⁺ Tregs and LAG3⁺ exhausted CD8⁺ T cells. The authors propose a BHLHE41-regulated TGF-β and MPZL1 network as a plausible therapeutic entry point needing prospective validation.",
+  "summary_zh": "本研究结合iTRAQ蛋白质组学、单细胞RNA测序和多重免疫荧光，比较了伴与不伴2型糖尿病的结直肠癌。在一个独立的组织微阵列队列中，DM-CRC的无病生存期显著短于NDM-CRC，但未说明队列规模。数据描述了一种糖尿病特异的、由SREBF1驱动的癌细胞亚型，具有糖酵解、氧化磷酸化和脂代谢特征；BHLHE41调控的MMP1⁺成纤维细胞；伴mTORC1激活的ESM1+尖端内皮细胞；以及向抑制方向偏移的免疫状态，富集IFIT2⁺中性粒细胞、CXCL5⁺ M2样巨噬细胞、TNFRSF4⁺ Tregs和LAG3⁺耗竭CD8⁺ T细胞。作者提出BHLHE41调控的TGF-β和MPZL1网络是一个合理的治疗切入点，但尚需前瞻性验证。",
   "title": "Type 2 diabetes-driven metabolic reprogramming reshapes the colorectal cancer ecosystem.",
+  "title_zh": "2型糖尿病驱动的代谢重编程重塑结直肠癌生态系统。",
   "tracks": [
    "omics"
   ],
@@ -14914,6 +14922,65 @@
   "types": [
    "Journal Article"
   ]
+ },
+ "10.1136/jitc-2026-016533": {
+  "authors": [
+   "Lau",
+   "Peixoto",
+   "Douni",
+   "Dietis",
+   "Esendağli",
+   "Stripecke",
+   "Marek-Trzonkowska",
+   "Yakubogullari",
+   "da Silva",
+   "Kranjc Brezar",
+   "Smolkova",
+   "Markkanen",
+   "Rodriguez-Manzaneque",
+   "Tunca",
+   "González-Navajas",
+   "Shichkin",
+   "Pherez-Farah",
+   "Castro",
+   "Ercelik",
+   "Tekin",
+   "Olagunju",
+   "Martínez",
+   "Pedro",
+   "Cheng",
+   "Głuchowska",
+   "Escamilla-Sánchez",
+   "Gülaldi",
+   "Callari",
+   "Skalniak",
+   "McCormack"
+  ],
+  "basis": "abstract",
+  "doi": "10.1136/jitc-2026-016533",
+  "entered": "2026-12-25",
+  "first_seen": "2026-12-25",
+  "has_abstract": true,
+  "journal": "Journal for ImmunoTherapy of Cancer",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Consensus review on in vivo model selection and reporting for immunotherapy; the TME is not itself studied, only model methodology and translational reproducibility.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-25T17:17:25Z",
+  "source": "crossref",
+  "status": "irrelevant",
+  "title": "Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology",
+  "tracks": [],
+  "types": []
  },
  "10.1136/jitc-2026-016545": {
   "authors": [
