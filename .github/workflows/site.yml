@@ -2,7 +2,9 @@
 #   push         tests, builds and publishes
 #   dispatch     fetches and scores new papers first (started every morning by the server, see deploy/)
 #   schedule     the same, as a backup: skipped when the last 12 hours had an update and no
-#                paper is waiting to be scored
+#                paper is waiting to be scored. GitHub started it 6.5 hours late on 2026-12-23
+#                and 24, so the first time is early; the later ones catch up when it falls in
+#                the peak hours of the model or fails
 # Problems are collected and reported in one GitHub issue (deploy/report.sh).
 # Repository setting needed once: Settings > Pages > Source = "GitHub Actions".
 name: site
@@ -10,6 +12,8 @@ on:
   push:
     branches: [main]
   schedule:
+    - cron: '17 5 * * *'
+    - cron: '17 10 * * *'
     - cron: '17 12 * * *'
   workflow_dispatch:
     inputs:
