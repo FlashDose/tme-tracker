@@ -618,6 +618,58 @@
    "Journal Article"
   ]
  },
+ "10.1002/advs.79374": {
+  "authors": [
+   "Yu",
+   "Pei",
+   "Jiang",
+   "Zhang",
+   "Fang",
+   "Li",
+   "Sun",
+   "Han",
+   "Shen",
+   "Tu",
+   "Zhao",
+   "Zheng",
+   "Chen",
+   "Gong",
+   "Yang",
+   "Shu",
+   "Chen",
+   "Cheng",
+   "Ji"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/advs.79374",
+  "entered": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "has_abstract": true,
+  "journal": "Adv Sci (Weinh)",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43242043",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Focuses on bacteria-driven gemcitabine chemoresistance and nanoparticle reversal; PD-1 blockade appears only as added combination effect, with no immunotherapy resistance mechanism or single-cell/spatial TME profiling.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-26T11:47:32Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Disrupting Bacteria-Driven Glycolysis-Pyrimidine Hijacking to Sensitize Pancreatic Adenocarcinoma to Chemotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1002/advs.79376": {
   "authors": [
    "Gao",
@@ -858,6 +910,96 @@
   "title_zh": "低压低氧抑制肿瘤生长，并与三羧酸循环重塑和HIF-1α抑制相关。",
   "tracks": [
    "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/advs.79433": {
+  "authors": [
+   "Ouyang",
+   "Liu",
+   "Hou",
+   "Fang",
+   "Ma",
+   "Meng",
+   "Song",
+   "Lan",
+   "Li",
+   "Lei",
+   "Yuan",
+   "Liu",
+   "Li",
+   "Liu"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/advs.79433",
+  "entered": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "has_abstract": true,
+  "journal": "Adv Sci (Weinh)",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43241996",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "A nanoparticle therapy study showing stromal remodeling and added antitumor effect; it does not test immunotherapy response/resistance mechanisms nor use single-cell or spatial profiling.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-26T11:47:28Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "GPC3-Directed CAF-Membrane Biomimetic Nanoparticles Remodel Stromal and Immune Barriers in Hepatocellular Carcinoma.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/advs.79440": {
+  "authors": [
+   "Cao",
+   "Hao",
+   "Cao",
+   "Fu",
+   "Jiao",
+   "Gao",
+   "Gao",
+   "Cui",
+   "Zhang",
+   "Liu"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/advs.79440",
+  "entered": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "has_abstract": true,
+  "journal": "Adv Sci (Weinh)",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43241977",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Nanoparticle radio-sonodynamic therapy paper reporting its own treatment efficacy; immune effects are adjunct readouts, with no TME-focused study of immunotherapy response, resistance, or single-cell/spatial profiling.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-26T11:47:25Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Autophagic Flux Blockade Enabled Safe Radio-Sonodynamic Immunotherapy With β-Glucan-Stabilized Oxygen-Vacancy Hafnia.",
+  "tracks": [
    "resistance"
   ],
   "types": [
@@ -1455,6 +1597,109 @@
   "types": [
    "Journal Article",
    "Review"
+  ]
+ },
+ "10.1002/hed.70594": {
+  "authors": [
+   "An",
+   "Hu",
+   "Jia",
+   "Zhang",
+   "Zhang",
+   "Chen",
+   "Wu"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/hed.70594",
+  "entered": "2026-12-26",
+  "first_seen": "2026-12-26",
+  "has_abstract": true,
+  "journal": "Head Neck",
+  "kind": "original",
+  "labels": [
+   "clinical"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43242320",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Paired-specimen study of TLS density and maturation as TME feature predicting pathological response and survival after neoadjuvant chemoimmunotherapy.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 3,
+  "scored_at": "2026-12-26T11:47:35Z",
+  "scores": {
+   "mean": {
+    "clinical": 2,
+    "human_functional": 1,
+    "new_finding": 0,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-26T11:47:31Z",
+     "clinical": {
+      "reason": "Own cohort of 40 patients with paired specimens and MPR, EFS and OS outcomes supports clinical relevance.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "Paired pre/post patient specimens from 40 patients were analysed, but no perturbation experiment testing a proposed factor is described.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "The study reports associations of TLS density and maturation with MPR and survival, without a specific new cell state, mechanism or resistance model.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "Not stated: no dataset accession, repository or link is given; only a trial registration identifier is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    },
+    {
+     "at": "2026-12-26T11:47:35Z",
+     "clinical": {
+      "reason": "The study's own 40-patient cohort with MPR and EFS/OS outcomes, plus registered trial ChiCTR2200056354, provides direct clinical outcome data.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "Paired pre-/post-treatment specimens from 40 patients provide human material, but no perturbation experiment testing a proposed factor is described.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports associations between longitudinal TLS density/maturation and MPR/survival without demonstrating a specific new mechanism or cell state.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for the paired patient dataset or methods is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "pubmed",
+  "status": "scored",
+  "title": "Longitudinal Remodeling of Tertiary Lymphoid Structures Is Associated With Pathological Response and Long-Term Outcomes After Neoadjuvant Chemoimmunotherapy in Head and Neck Squamous Cell Carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.1002/ijc.70804": {
@@ -4572,6 +4817,48 @@
   "source": "pubmed",
   "status": "scored",
   "title": "In situ engineering of M-MDSCs into CAR-M-like myeloid cells by a transformable supramolecular nano-immunoengager for glioma therapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.biomaterials.2026.124876": {
+  "authors": [
+   "Liang",
+   "Lv",
+   "Pan",
+   "Zhou",
+   "Zhao",
+   "Liu",
+   "Li",
+   "Xiao",
+   "Sun"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.biomaterials.2026.124876",
+  "entered": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "has_abstract": true,
+  "journal": "Biomaterials",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43241676",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Nanoparticle drug-delivery study reporting added antitumor efficacy of chemo-immunotherapy; TME checkpoint blockade is a design feature, not a study of resistance mechanisms.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-26T11:47:27Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Antibody-nanodrug conjugates dynamically coordinate multiple immune activation for improving chemo-immunotherapy.",
   "tracks": [
    "resistance"
   ],
@@ -8854,6 +9141,113 @@
    "Journal Article"
   ]
  },
+ "10.1021/acs.jproteome.6c00947": {
+  "authors": [
+   "Guo",
+   "Xiao",
+   "Mei",
+   "Ye",
+   "Liang",
+   "Luo",
+   "Chen",
+   "Dong",
+   "Liu",
+   "Tian",
+   "Zhu",
+   "Ma",
+   "Huang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1021/acs.jproteome.6c00947",
+  "entered": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "has_abstract": true,
+  "journal": "J Proteome Res",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43241548",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Spatial proteomics is the main approach and resolves tumor, stromal and immune compartments, studying TME composition and tumor-stroma interactions.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 1,
+  "scored_at": "2026-12-26T11:47:50Z",
+  "scores": {
+   "mean": {
+    "clinical": 0,
+    "human_functional": 1,
+    "new_finding": 0,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-26T11:47:41Z",
+     "clinical": {
+      "reason": "Not stated: clinical outcomes or survival/response associations; one patient tissue section and CPTAC candidate targets do not constitute clinical validation.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated: functional validation; only a human ccRCC tissue section was profiled by LCM spatial proteomics, with candidate targets inferred from CPTAC.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Not stated: any perturbation or new mechanism; the study reports spatial associations, pseudotime-selected candidate proteins and inferred integrin signaling without direct functional support.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "Not stated: data or method availability; no accession, repository or link is given for the single-section spatial proteomic dataset.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 1
+    },
+    {
+     "at": "2026-12-26T11:47:50Z",
+     "clinical": {
+      "reason": "Not stated: no patient clinical outcomes, trial samples, or survival/response association are provided; only one tissue section and candidate targets in public CPTAC cohorts.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated: no knockout, knockdown, blockade, depletion, drug or co-culture perturbation tests any proposed factor; only a human ccRCC tissue section was profiled.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Only spatial clusters and correlations (tumor–stroma infiltration with EMT/immune resistance) and candidate proteins are reported; no new cell state, mechanism or resistance model is directly demonstrated.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for the LCM spatial-proteomics dataset or analysis code is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 1
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "pubmed",
+  "status": "scored",
+  "title": "Spatially Resolved Proteomics Reveals Microenvironment-Associated Heterogeneity and Candidate Therapeutic Targets in a Clear Cell Renal Cell Carcinoma Tissue Section.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1021/acs.jproteome.6c01008": {
   "authors": [
    "Tram",
@@ -12818,6 +13212,107 @@
    "Journal Article"
   ]
  },
+ "10.1111/jgh.70910": {
+  "authors": [
+   "Zhang",
+   "Gong",
+   "Yin",
+   "Li",
+   "Xing",
+   "Fu",
+   "Mao"
+  ],
+  "basis": "abstract",
+  "doi": "10.1111/jgh.70910",
+  "entered": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "has_abstract": true,
+  "journal": "J Gastroenterol Hepatol",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43242045",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Examines macrophage polarization and immune escape via L-arginine/mTOR, and shows LSW overcomes immune escape and enhances anti-PD-1 efficacy.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 3,
+  "scored_at": "2026-12-26T11:47:39Z",
+  "scores": {
+   "mean": {
+    "clinical": 1,
+    "human_functional": 1,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-26T11:47:34Z",
+     "clinical": {
+      "reason": "Preclinical only: LSW combined with anti-PD-1 antibody or rapamycin was tested in mouse allografts and cell co-cultures; no patient cohort, samples or clinical outcomes reported.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Functional experiments done (LSW, L-arginine, rapamycin, anti-PD-1 in co-cultures and mouse allograft), but human material is only established Eca-109 and THP-1 cell lines, not patient-derived.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "LSW suppressing L-arginine/mTOR to shift macrophage polarization and immune escape extends a known axis with a new formulation; no clearly new cell state or mechanism.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no data availability statement, accession number or repository link for the metabolomics, network pharmacology or tumor data.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    },
+    {
+     "at": "2026-12-26T11:47:39Z",
+     "clinical": {
+      "reason": "Anti-PD-1 antibody RMP1-14 with LSW was tested only in mouse allograft models; no patient cohort or clinical outcomes are reported.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Only Eca-109 and THP-1 established cell lines and mouse allografts were used, with functional co-culture and drug/inhibitor perturbation but no primary human samples.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Not stated as any new cell state; it extends the known arginine-mTOR immune-escape axis by showing LSW downregulates L-arginine and shifts macrophage polarization.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no data availability, accession, repository or link is given in the abstract.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "pubmed",
+  "status": "scored",
+  "title": "Liu Shen Wan Suppresses Immune Escape in Esophageal Cancer by Downregulating L-Arginine Levels via mTOR Signaling Pathway.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1111/sji.70186": {
   "authors": [
    "Yan",
@@ -13582,6 +14077,126 @@
   "types": [
    "Journal Article",
    "Clinical Trial Protocol"
+  ]
+ },
+ "10.1136/gutjnl-2026-340191": {
+  "authors": [
+   "Wang",
+   "Yang",
+   "Xu",
+   "Zhao",
+   "Zhu",
+   "Xiong",
+   "Ma",
+   "Gao",
+   "Wang",
+   "Ye",
+   "Shen"
+  ],
+  "basis": "abstract",
+  "doi": "10.1136/gutjnl-2026-340191",
+  "entered": "2026-12-25",
+  "first_seen": "2026-12-26",
+  "has_abstract": true,
+  "journal": "Gut",
+  "kind": "original",
+  "labels": [
+   "human_functional",
+   "new_finding"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43241958",
+  "reasons_zh": {
+   "clinical": "人类 CRC 组织的空间多重免疫荧光显示 STIP1 K277 琥珀酰化和 COX2 与免疫排斥相关，但未报告患者临床结局。",
+   "human_functional": "患者来源类器官和人类 CRC 队列/组织结合功能干预（甲硝唑、外源性琥珀酸挽救、PD-1 阻断），支持同一条琥珀酸-STIP1-YAP1 轴。",
+   "new_finding": "直接支持一个新机制：琥珀酸驱动的 STIP1 K277 琥珀酰化增强与 HSP90α 的结合，限制 YAP1 的泛素降解，并驱动 COX2 介导的免疫排斥。",
+   "reusable": "未说明：摘要中未给出多组学数据的数据可用性声明、登录号、存储库或链接。"
+  },
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Integrates single-cell and spatial multiplex imaging to show a bacterial metabolite drives immune exclusion and metronidazole plus PD-1 blockade reverses it.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics",
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 5,
+  "scored_at": "2026-12-26T11:48:03Z",
+  "scores": {
+   "mean": {
+    "clinical": 1,
+    "human_functional": 2,
+    "new_finding": 2,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-26T11:47:31Z",
+     "clinical": {
+      "reason": "Spatial multiplex immunofluorescence of human CRC tissues shows association of STIP1 K277 succinylation and COX2 with immune exclusion, but no patient clinical outcomes are reported.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Patient-derived organoids and human CRC cohorts/tissues combined with functional perturbations (metronidazole, exogenous succinate rescue, PD-1 blockade) supporting the same succinate-STIP1-YAP1 axis.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Directly supports a new mechanism: succinate-driven STIP1 K277 succinylation enhancing HSP90α binding, limiting YAP1 ubiquitin degradation and driving COX2-mediated immune exclusion.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no data availability statement, accession number, repository or link for the multi-omics datasets is given in the abstract.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    },
+    {
+     "at": "2026-12-26T11:47:42Z",
+     "clinical": {
+      "reason": "Human CRC tissue shows spatial association of STIP1 K277 succinylation, COX2 and immune exclusion, but the antimicrobial/PD-1 combination was tested only in mice; no clinical outcomes stated.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Patient-derived organoids, human CRC cohorts and tissue immunofluorescence plus functional studies (metronidazole, succinate rescue, murine models) support the same succinate-STIP1-YAP1 axis claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Identifies a specific new mechanism: succinate-driven STIP1 K277 succinylation enhancing HSP90α binding, limiting ubiquitin-dependent YAP1 degradation, raising COX2 and immune exclusion.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no data deposition, accession number, repository link or new method availability is mentioned in the text.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "pubmed",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "This study reports that Prevotella intermedia, a CRC-associated bacterium, is linked to succinate-driven succinylation of STIP1 at K277, which strengthens STIP1 binding to HSP90α and stabilises YAP1 by limiting its ubiquitin-dependent degradation. Raised YAP1 activity tracked with more COX2 expression and an immunosuppressive microenvironment. Evidence draws on multi-omics, functional experiments in CRC models, organoids, mouse tumours and human CRC cohorts, plus spatial multiplex immunofluorescence of human CRC tissues; sample sizes are not given in the abstract. In mice, metronidazole lowered intratumoural P. intermedia, slowed tumour growth and improved PD-1 blockade efficacy, with exogenous succinate partially restoring the tumour-promoting phenotype after metronidazole.",
+  "summary_zh": "本研究报道，与结直肠癌（CRC）相关的细菌中间普雷沃菌（Prevotella intermedia）与琥珀酸驱动的 STIP1 K277 位点琥珀酰化相关，该修饰增强 STIP1 与 HSP90α 的结合，并通过限制 YAP1 的泛素依赖性降解来稳定 YAP1。YAP1 活性的升高与 COX2 表达增加和免疫抑制性微环境相关。证据来自多组学分析、CRC 模型中的功能实验、类器官、小鼠肿瘤和人类 CRC 队列，以及人类 CRC 组织的空间多重免疫荧光；摘要中未给出样本量。在小鼠中，甲硝唑降低了瘤内中间普雷沃菌，减缓了肿瘤生长并提高了 PD-1 阻断的疗效，而外源性琥珀酸在甲硝唑处理后部分恢复了促肿瘤表型。",
+  "title": "Prevotella intermedia rewires tumour proteostasis through STIP1 succinylation to drive immune exclusion in colorectal cancer.",
+  "title_zh": "中间普雷沃菌通过 STIP1 琥珀酰化重塑肿瘤蛋白质稳态，从而驱动结直肠癌的免疫排斥。",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.1136/jitc-2026-015297": {
@@ -14954,18 +15569,19 @@
    "Gülaldi",
    "Callari",
    "Skalniak",
-   "McCormack"
+   "McCormack",
+   "IMMUNO-model COST Action (CA21135)"
   ],
   "basis": "abstract",
   "doi": "10.1136/jitc-2026-016533",
   "entered": "2026-12-25",
   "first_seen": "2026-12-25",
   "has_abstract": true,
-  "journal": "Journal for ImmunoTherapy of Cancer",
+  "journal": "J Immunother Cancer",
   "kind": "review",
   "model": "deepseek-flash",
   "pmcid": "",
-  "pmid": "",
+  "pmid": "43241949",
   "relevance": {
    "confidence": "medium",
    "kind": "review",
@@ -14976,11 +15592,14 @@
   },
   "rules_version": "3",
   "scored_at": "2026-12-25T17:17:25Z",
-  "source": "crossref",
+  "source": "pubmed",
   "status": "irrelevant",
-  "title": "Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology",
+  "title": "Harmonizing in vivo models for cancer immunotherapy: community standards, consensus, and methodology.",
   "tracks": [],
-  "types": []
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
  },
  "10.1136/jitc-2026-016545": {
   "authors": [
