@@ -377,6 +377,20 @@
    "period": "off_peak",
    "phase": "run",
    "purpose": "translate"
+  },
+  {
+   "cache_hit_tokens": 3072,
+   "cache_miss_tokens": 3332,
+   "calls": 6,
+   "completion_tokens": 1836,
+   "cost": 0.00161064,
+   "date": "2026-12-27",
+   "first_call": "2026-12-27T11:53:55Z",
+   "last_call": "2026-12-27T11:53:55Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "relevance"
   }
  ]
 }

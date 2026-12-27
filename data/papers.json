@@ -4199,6 +4199,48 @@
    "Journal Article"
   ]
  },
+ "10.1016/j.bbamcr.2026.120260": {
+  "authors": [
+   "Liu",
+   "Chen",
+   "Xu",
+   "Xiao",
+   "Jia",
+   "Luo",
+   "Luo",
+   "Gong",
+   "Wang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.bbamcr.2026.120260",
+  "entered": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "has_abstract": true,
+  "journal": "Biochim Biophys Acta Mol Cell Res",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43243213",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Gene-centric PDAC study; immune infiltration and single-cell profiling are secondary and do not make the TME a main object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-27T11:53:58Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "YTHDF1 enhances pancreatic cancer malignancy by regulating tumor-intrinsic growth and immune modulation.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1016/j.bbcan.2026.189762": {
   "authors": [
    "Zhao",
@@ -4817,6 +4859,49 @@
   "source": "pubmed",
   "status": "scored",
   "title": "In situ engineering of M-MDSCs into CAR-M-like myeloid cells by a transformable supramolecular nano-immunoengager for glioma therapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.biomaterials.2026.124872": {
+  "authors": [
+   "Li",
+   "Cao",
+   "Shen",
+   "Chen",
+   "Hu",
+   "Tang",
+   "Xiao",
+   "Yin",
+   "Meng",
+   "Li"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.biomaterials.2026.124872",
+  "entered": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "has_abstract": true,
+  "journal": "Biomaterials",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43242957",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "A nanoparticle immunochemotherapy study reporting added antitumor and immune effects, not a TME-focused analysis of immunotherapy response or resistance.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-27T11:53:57Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Magnolol-based metal-phenolic nanobombs potentiate activation of pyroptosis and cGAS-STING pathway for synergistic immunochemotherapy.",
   "tracks": [
    "resistance"
   ],
@@ -7171,6 +7256,47 @@
    "Journal Article"
   ]
  },
+ "10.1016/j.jcmgh.2026.101946": {
+  "authors": [
+   "Vazquez",
+   "Lozano",
+   "Honan",
+   "Zaika",
+   "Houghton",
+   "El-Rifai",
+   "Zaika",
+   "Chen"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.jcmgh.2026.101946",
+  "entered": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "has_abstract": true,
+  "journal": "Cell Mol Gastroenterol Hepatol",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43243161",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Profiless immune landscape after H. pylori plus autoimmunity using flow cytometry, not single-cell/spatial omics, and does not study immunotherapy response or resistance.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-27T11:53:57Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Autoimmunity and H. pylori cooperatively promote lasting effects in tumorigenesis and systemic immune modulation.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1016/j.jconrel.2026.115653": {
   "authors": [
    "Wu",
@@ -7963,6 +8089,47 @@
   "title": "Immunoepigenetic rewiring of the cancer-immunity cycle via histone modifications, from metabolic acylation to precision immunotherapy.",
   "tracks": [
    "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.phrs.2026.109858": {
+  "authors": [
+   "Zhu",
+   "Li",
+   "Huang",
+   "Liu",
+   "Zhao",
+   "Liu",
+   "Ren"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.phrs.2026.109858",
+  "entered": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "has_abstract": true,
+  "journal": "Pharmacol Res",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43243152",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Review of patient-derived organoid technology; TME appears only as a limitation and one of many application areas, not the object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-27T11:53:56Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Patient-Derived Tumor Organoids in Cancer Research: Biological Fidelity, Functional Applications, and Clinical Translation.",
+  "tracks": [
    "resistance"
   ],
   "types": [
@@ -11829,6 +11996,44 @@
    "Journal Article"
   ]
  },
+ "10.1080/08923973.2026.2767708": {
+  "authors": [
+   "Hernández-Castro",
+   "Sada-Ovalle"
+  ],
+  "basis": "abstract",
+  "doi": "10.1080/08923973.2026.2767708",
+  "entered": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "has_abstract": true,
+  "journal": "Immunopharmacol Immunotoxicol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43242419",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review examines TIGIT/CD155 checkpoint suppressing immune cells in the TME and anti-TIGIT/PD-L1 strategies, including resistance and combination approaches.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-27T11:53:57Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "TIGIT-CD155 signaling at the intersection of immune tolerance and tumor immune evasion: implications for autoimmunity and cancer immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.1080/1744666x.2026.2781475": {
   "authors": [
    "Romero-Lopez",
@@ -11994,6 +12199,45 @@
   "types": [
    "Journal Article",
    "Review"
+  ]
+ },
+ "10.1080/20565623.2026.2781993": {
+  "authors": [
+   "Arunasalam",
+   "Rathnayake",
+   "Rmt Balasubramaniam",
+   "Santiago",
+   "Mohammed",
+   "Ramdas"
+  ],
+  "basis": "abstract",
+  "doi": "10.1080/20565623.2026.2781993",
+  "entered": "2026-12-26",
+  "first_seen": "2026-12-27",
+  "has_abstract": true,
+  "journal": "Future Sci OA",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43242764",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Bibliometric analysis of melanoma metabolism publications; TME appears only as a keyword topic, not examined as an object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-27T11:53:57Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Melanoma metabolic reprogramming: global research trends and current insights.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.1080/2162402x.2026.2779419": {
