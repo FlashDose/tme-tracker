@@ -28,7 +28,7 @@ S3 = "{http://s3.amazonaws.com/doc/2006-03-01/}"
 HREF = "{http://www.w3.org/1999/xlink}href"
 LICENSES = {"CC BY": "by", "CC BY-SA": "by-sa", "CC BY-ND": "by-nd", "CC BY-NC": "by-nc",
             "CC BY-NC-SA": "by-nc-sa", "CC BY-NC-ND": "by-nc-nd"}
-GRAPHICAL = re.compile(r"\s*(image, )?(graphical|visual) abstract\b", re.I)
+GRAPHICAL = re.compile(r"\s*(image, )?(graphic(al)?|visual) abstract\b", re.I)
 KEEP_ASKING = 60  # days
 MAX_BYTES = 3_000_000
 TIMEOUT = 30

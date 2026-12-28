@@ -61,7 +61,7 @@ class ImagesTest(SiteCase):
 
     def test_where_papers_mark_it(self):
         for xml in (article(f"<abstract><p>Text</p><fig>{GRAPHIC}</fig></abstract>"),
-                    article(body=f"<sec><title>Graphical Abstract</title><p><fig>{GRAPHIC}</fig></p></sec>"),
+                    article(body=f"<sec><title>Graphic Abstract</title><p><fig>{GRAPHIC}</fig></p></sec>"),
                     article(body=f"<fig><label>Fig. 7</label><caption><p>Graphical abstract of it</p></caption>{GRAPHIC}</fig>"),
                     article(body=f"<fig><alt-text>Image, graphical abstract</alt-text>{GRAPHIC}</fig>")):
             self.assertEqual(images.graphical_abstract(images.ET.fromstring(xml)), "ga.webp")
