@@ -1006,6 +1006,115 @@
    "Journal Article"
   ]
  },
+ "10.1002/advs.79479": {
+  "authors": [
+   "Shi",
+   "Zhang",
+   "Fan",
+   "Liu",
+   "Liu",
+   "Wen",
+   "Liu",
+   "Li",
+   "Chen",
+   "Li",
+   "Jiang",
+   "Shao",
+   "Xu"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/advs.79479",
+  "entered": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "Adv Sci (Weinh)",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43244183",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Single-cell atlas of tumor-infiltrating adaptive immune cells across cancers, linked to immune-checkpoint blockade response and predictive modeling.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics",
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 1,
+  "scored_at": "2026-12-28T14:32:07Z",
+  "scores": {
+   "mean": {
+    "clinical": 1,
+    "human_functional": 1,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-28T14:31:51Z",
+     "clinical": {
+      "reason": "Not stated: no own patient cohort or clinical trial; response and survival associations are reported only in independent cohorts.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Not stated: no perturbation experiment; patient transcriptomes are analysed but functional validation is absent.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Single-cell atlas reports immunotherapy-associated T/B-cell states and a responder-enriched Thtr-Bm-PC axis, but the axis is correlative/potential rather than directly tested.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession number, repository or code link for the atlas, ImmICB model or AICSig is provided.",
+      "score": 0
+     },
+     "signature_only": true,
+     "total": 1
+    },
+    {
+     "at": "2026-12-28T14:32:07Z",
+     "clinical": {
+      "reason": "Not stated: whether the 610-sample validation cohorts are public or the study's own; ImmICB stratified ICB response and survival only in cohorts.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Human single-cell transcriptomes across 10 cancer types provide patient-derived data, but no perturbation, depletion, co-culture or drug-treatment experiment is described.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Proposes a responder-enriched Thtr-Bm-PC axis and transitional helper subsets, but the evidence is associational and described as consistent with a potential role.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link is given for the atlas, ImmICB model or AICSig signature.",
+      "score": 0
+     },
+     "signature_only": true,
+     "total": 1
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "pubmed",
+  "status": "scored",
+  "title": "Pan-Cancer Adaptive Immune Cell Atlas Links the Thtr-Bm-PC Axis to Immunotherapy Response.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1002/biof.70182": {
   "authors": [
    "Sun",
@@ -1597,6 +1706,224 @@
   "types": [
    "Journal Article",
    "Review"
+  ]
+ },
+ "10.1002/ctm2.70966": {
+  "authors": [
+   "Xiao",
+   "Mi",
+   "Luo",
+   "Li",
+   "Luo",
+   "Sun",
+   "Tan",
+   "Wang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/ctm2.70966",
+  "entered": "2026-12-27",
+  "error": {
+   "at": "2026-12-28T14:31:43Z",
+   "attempts": 1,
+   "message": "summary copies 12 consecutive words after a rewrite"
+  },
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "Clin Transl Med",
+  "kind": "original",
+  "labels": [
+   "human_functional",
+   "new_finding"
+  ],
+  "pmcid": "",
+  "pmid": "43243571",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies CDR2L-driven CD8+ T-cell exclusion and shows CDR2L loss improves PD-1 blockade response, with functional immune depletion experiments.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "score_total": 5,
+  "scores": {
+   "mean": {
+    "clinical": 1,
+    "human_functional": 2,
+    "new_finding": 2,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-28T14:31:36Z",
+     "clinical": {
+      "reason": "Not stated: whether the outcome association comes from an own patient cohort with clinical outcomes; clinical specimens and Cox regression are mentioned.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Clinical specimens plus functional perturbations (CDR2L/HMGB1 knockdown, CCL4 neutralisation, CD8 depletion) support the same CDR2L–HMGB1–NF-κB–CD8 axis.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "CDR2L is reported to regulate HMGB1 stability/ubiquitination, NF-κB/CCL4-CXCL10 and CD8 T-cell recruitment, a directly data-supported mechanism in CRC.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for a new dataset or method is given; public/single-cell datasets are only mentioned.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    },
+    {
+     "at": "2026-12-28T14:31:40Z",
+     "clinical": {
+      "reason": "CDR2L association with unfavourable outcomes appears in datasets, and anti-PD-1 benefit is tested only in MC38 mice; no own patient outcome cohort is stated.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Clinical specimens and human CRC models were combined with CDR2L, HMGB1 and CD8+ T-cell perturbations supporting the same proposed immune-evasion mechanism.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "CDR2L is identified as a regulator of HMGB1 protein stability/ubiquitination, linking it to NF-κB, CCL4 and CD8+ T-cell infiltration—a directly supported mechanism.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for the study's datasets or methods is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "pubmed",
+  "status": "error",
+  "title": "CDR2L promotes colorectal tumour growth with reduced CD8+ T-cell infiltration and altered HMGB1-NF-κB signalling.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1002/ctm2.70968": {
+  "authors": [
+   "Ju",
+   "Wang",
+   "Yang",
+   "Liu",
+   "Zhao",
+   "Wu",
+   "Lin",
+   "Qi",
+   "Pang",
+   "Zhao",
+   "Zhang",
+   "Wang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/ctm2.70968",
+  "entered": "2026-12-27",
+  "error": {
+   "at": "2026-12-28T14:31:43Z",
+   "attempts": 1,
+   "message": "summary copies 16 consecutive words after a rewrite"
+  },
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "Clin Transl Med",
+  "kind": "original",
+  "labels": [
+   "human_functional",
+   "new_finding"
+  ],
+  "pmcid": "",
+  "pmid": "43243574",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies Treg differentiation and immunosuppression in HCC tumors and shows targeting PA-SMAD2 improves anti-PD-1 immunotherapy.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "score_total": 4.5,
+  "scores": {
+   "mean": {
+    "clinical": 0.5,
+    "human_functional": 2,
+    "new_finding": 2,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-28T14:31:32Z",
+     "clinical": {
+      "reason": "Human HCC samples analysed without stated clinical outcomes; anti-PD-1 and 6253-0511 efficacy tested only in mice, so clinical relevance is indirect.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Human HCC samples profiled and human CD4+ T cells treated with 6253-0511, which inhibited SMAD2 palmitoylation and PA-enhanced Treg differentiation, supporting the same main claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Paper identifies PA-induced SMAD2 palmitoylation at Cys463 as a mechanism stabilising membrane localisation and driving Foxp3/Treg differentiation, a new lipid-immune axis directly supported by data.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no accession numbers, repository links or data availability statement appear in the abstract; the inhibitor 6253-0511 was previously identified, not newly provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    },
+    {
+     "at": "2026-12-28T14:31:40Z",
+     "clinical": {
+      "reason": "Not stated: no patient clinical outcomes or trial samples; 6253-0511 efficacy and anti-PD-1 combination were evaluated only in HCC-bearing mice.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Human HCC samples were profiled, and inhibitor 6253-0511 suppressed PA-enhanced Treg differentiation in human CD4+ T cells, testing the same PA-SMAD2 claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports a specific new mechanism: PA induces SMAD2 palmitoylation at Cys463, stabilising membrane localisation, TGFBR1 interaction and Foxp3-driven Treg differentiation, directly supported by data.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no data availability, accession number, repository or link for the lipidomic, palmitoylation or Treg datasets is given.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 4
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "pubmed",
+  "status": "error",
+  "title": "PA-SMAD2 palmitoylation as a metabolic checkpoint in Treg differentiation and immunotherapy in hepatocellular carcinoma.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.1002/hed.70594": {
@@ -5062,6 +5389,47 @@
    "Journal Article"
   ]
  },
+ "10.1016/j.cancergen.2026.12.021": {
+  "authors": [
+   "Chen",
+   "Du",
+   "Gong",
+   "Zheng",
+   "Liu"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.cancergen.2026.12.021",
+  "entered": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "Cancer Genet",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43243667",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Review integrating immune, stromal and spatial inflammatory ecosystems that shape immune escape and therapeutic resistance, though immunotherapy is not named explicitly in the abstract.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-28T14:31:32Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Intratumoral inflammation in cancer: molecular regulation, cellular ecosystems, spatial heterogeneity, and therapeutic reprogramming.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.1016/j.canlet.2026.219038": {
   "authors": [
    "Yang",
@@ -8137,6 +8505,57 @@
    "Review"
   ]
  },
+ "10.1016/j.phrs.2026.109866": {
+  "authors": [
+   "Lei",
+   "Yasinska",
+   "Abooali",
+   "Kong",
+   "Hussain",
+   "Siligardi",
+   "Gianga",
+   "Casely-Hayford",
+   "Chokshi",
+   "Urbani",
+   "Muscoli",
+   "Lall",
+   "Dekany",
+   "Cholewa",
+   "Berger",
+   "Gibbs",
+   "Fasler-Kan",
+   "Sumbayev"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.phrs.2026.109866",
+  "entered": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "Pharmacol Res",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43243810",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Focuses on cancer-cell-intrinsic circadian/checkpoint regulation by a natural compound, not on TME composition or immunotherapy resistance.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-28T14:31:28Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Insect Juvenile Hormone III Suppresses Human Cancer Immune Evasion Machinery by Targeting Circadian Pathways.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1016/j.prp.2026.156793": {
   "authors": [
    "Huang",
@@ -8831,6 +9250,44 @@
   "source": "pubmed",
   "status": "scored",
   "title": "Integrated single-cell and bulk transcriptomic analysis of fibroblast heterogeneity, inflammatory programs, and metabolic transcription in endometrial cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.tranon.2026.103185": {
+  "authors": [
+   "Niu",
+   "Zhang",
+   "Hong",
+   "Zeng",
+   "Chen"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.tranon.2026.103185",
+  "entered": "2026-12-27",
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "Transl Oncol",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43243682",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Focuses on FBXL6 gene in cancer cells; TME link is only an immune-infiltration correlation and side-step single-cell analysis.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-28T14:31:26Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Integrated characterization of FBXL6 reveals a cell-cycle- and DNA damage response-associated breast cancer phenotype with prognostic and therapeutic relevance.",
   "tracks": [
    "omics"
   ],
@@ -14555,6 +15012,65 @@
    "Journal Article"
   ]
  },
+ "10.1136/jitc-2026-015430": {
+  "authors": [
+   "Borad",
+   "Stemmer",
+   "Geva",
+   "Golan",
+   "Fakih",
+   "Cohen",
+   "Lieu",
+   "Jin",
+   "LoRusso",
+   "Friedman",
+   "Hakim",
+   "Haves Ziv",
+   "Hashmueli",
+   "Mandel",
+   "Ashtamker",
+   "Tevel",
+   "Sapir",
+   "Goldstein",
+   "Hallumi",
+   "Ben Moshe",
+   "Crawford",
+   "Perez",
+   "Lin",
+   "Jhunjhunwala",
+   "Agarwal",
+   "Wang",
+   "Abbadessa",
+   "Tada",
+   "Buday",
+   "Perets"
+  ],
+  "basis": "abstract",
+  "doi": "10.1136/jitc-2026-015430",
+  "entered": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "Journal for ImmunoTherapy of Cancer",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Reports safety, PK and peripheral immune activation from an anti-ILT2 trial; the tumor microenvironment is only background, not studied directly.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-28T14:31:27Z",
+  "source": "crossref",
+  "status": "irrelevant",
+  "title": "Phase 1, open-label, first-in-human, dose-escalation study of SAR444881, a first-in-class anti-ILT2 antibody, administered alone and in combination with pembrolizumab or cetuximab in patients with advanced solid tumors",
+  "tracks": [],
+  "types": []
+ },
  "10.1136/jitc-2026-015494": {
   "authors": [
    "Nijenhuis",
@@ -16219,6 +16735,53 @@
   "title": "Integrative Computational Analyses Suggest a Potential Rutin-TOP2A Association Linked to Immune and Metabolic Features in Glioma.",
   "tracks": [
    "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1155/jimr/6522487": {
+  "authors": [
+   "Yu",
+   "Wang",
+   "Chen",
+   "Wang",
+   "Wang",
+   "Ying",
+   "Liu",
+   "Li",
+   "Cheng",
+   "Awuti",
+   "Zhou",
+   "Zhou",
+   "Zhang",
+   "Lu"
+  ],
+  "basis": "abstract",
+  "doi": "10.1155/jimr/6522487",
+  "entered": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "J Immunol Res",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43244584",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies sepsis-induced immunosuppression and PMN-MDSCs in a CLP mouse model, not the tumor microenvironment.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-28T14:31:26Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "IFN-γ Exacerbates Sepsis-Driven Immune Suppression by Modulating PMN-MDSCs.",
+  "tracks": [
+   "resistance"
   ],
   "types": [
    "Journal Article"
