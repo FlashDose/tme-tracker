@@ -85,10 +85,10 @@ figcaption{color:var(--soft);font-size:.78rem;line-height:1.4;margin-top:5px;ove
 .hero figure img{max-height:220px;border-radius:10px;box-shadow:0 4px 14px rgb(20 40 50/.12)}
 .hero .art img{border:0;width:100%;aspect-ratio:16/10;object-fit:cover}
 .hero figcaption{text-align:center}
-@media(max-width:640px){.hero .art{display:none}}
 .paper>figure img{max-height:260px}
 article>figure{margin:16px 0}article>figure img{max-height:560px;margin:0}
 .picks{padding-left:1.5em}.picks>li{margin:0;padding:18px 0 0 4px;border-top:1px solid var(--line)}.picks>li::marker{font-weight:700;color:var(--soft)}
 details{margin:22px 0}summary{cursor:pointer;padding:10px 0;font-weight:650}
 @media(min-width:700px){.with-picture{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0 22px;align-items:start}.with-picture>figure{margin:4px 0 0}.with-picture>figure img{max-height:220px}}
 @media(min-width:900px){.hero-in{grid-template-columns:minmax(0,1fr) 340px;align-items:center;gap:36px;padding-top:24px;padding-bottom:26px}}
+@media(max-width:640px){.hero{margin-bottom:20px}.hero-in{padding-top:12px;padding-bottom:14px;gap:10px}.kicker{margin-bottom:4px}.hero h2{font-size:1.08rem;margin-bottom:4px}.hero .lead,.hero figure{display:none}.hero .badges{margin-top:4px}.hero .actions{margin-top:8px}.hero .button{min-height:0;padding:5px 9px;font-size:.8rem}}
