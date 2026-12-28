@@ -32,6 +32,18 @@
  "10.1002/cam4.72599": {
   "none": "no graphical abstract"
  },
+ "10.1002/ctm2.70966": {
+  "file": "PMC13915017.webp",
+  "license": "CC BY",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "PMC13915017"
+ },
+ "10.1002/ctm2.70968": {
+  "file": "PMC13915016.webp",
+  "license": "CC BY",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "PMC13915016"
+ },
  "10.1002/mc.70218": {
   "none": "licence"
  },
@@ -65,7 +77,13 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "source": "PMC13875562"
  },
+ "10.1016/j.tranon.2026.103167": {
+  "none": "no graphical abstract"
+ },
  "10.1016/j.xjidi.2026.100556": {
+  "none": "no graphical abstract"
+ },
+ "10.1038/s41392-026-02893-0": {
   "none": "no graphical abstract"
  },
  "10.1038/s41419-026-09200-3": {
@@ -100,6 +118,12 @@
  },
  "10.1136/jitc-2026-015935": {
   "none": "no graphical abstract"
+ },
+ "10.1136/jitc-2026-015936": {
+  "file": "PMC13900282.webp",
+  "license": "CC BY-NC",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "source": "PMC13900282"
  },
  "10.1136/jitc-2026-016058": {
   "none": "no graphical abstract"

@@ -648,7 +648,7 @@
   "journal": "Adv Sci (Weinh)",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13913787",
   "pmid": "43242043",
   "relevance": {
    "confidence": "high",
@@ -941,7 +941,7 @@
   "journal": "Adv Sci (Weinh)",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13913804",
   "pmid": "43241996",
   "relevance": {
    "confidence": "high",
@@ -984,7 +984,7 @@
   "journal": "Adv Sci (Weinh)",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13913798",
   "pmid": "43241977",
   "relevance": {
    "confidence": "high",
@@ -1722,11 +1722,6 @@
   "basis": "abstract",
   "doi": "10.1002/ctm2.70966",
   "entered": "2026-12-27",
-  "error": {
-   "at": "2026-12-28T14:31:43Z",
-   "attempts": 1,
-   "message": "summary copies 12 consecutive words after a rewrite"
-  },
   "first_seen": "2026-12-28",
   "has_abstract": true,
   "journal": "Clin Transl Med",
@@ -1735,8 +1730,15 @@
    "human_functional",
    "new_finding"
   ],
-  "pmcid": "",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13915017",
   "pmid": "43243571",
+  "reasons_zh": {
+   "clinical": "未说明：结局关联是否来自具有临床结局的自有患者队列；提及了临床标本和Cox回归。",
+   "human_functional": "临床标本及功能扰动（CDR2L/HMGB1敲低、CCL4中和、CD8清除）支持同一CDR2L–HMGB1–NF-κB–CD8轴。",
+   "new_finding": "据报道CDR2L调控HMGB1稳定性/泛素化、NF-κB/CCL4-CXCL10及CD8 T细胞募集，这是在CRC中由数据直接支持的机制。",
+   "reusable": "未说明：未给出新数据集或方法的accession、存储库或链接；仅提及公共/单细胞数据集。"
+  },
   "relevance": {
    "confidence": "high",
    "kind": "original",
@@ -1747,7 +1749,9 @@
     "resistance"
    ]
   },
+  "rules_version": "3",
   "score_total": 5,
+  "scored_at": "2026-12-28T20:53:44Z",
   "scores": {
    "mean": {
     "clinical": 1,
@@ -1806,8 +1810,12 @@
   },
   "selected": true,
   "source": "pubmed",
-  "status": "error",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "CDR2L elevated in CRC and linked to poor outcomes, and its loss slows tumour growth; CDR2L is inversely associated with intratumoural CD8+ T-cell infiltration. CDR2L limits NF-κB activation and CCL4/CXCL10 release, with CDR2L depletion extending HMGB1 half-life from 4.6 to 14.1 h in HCT116 cells; HMGB1 knockdown attenuated enhanced NF-κB activation, CCL4 secretion and CD8+ T-cell migration after CDR2L deficiency, while CCL4 neutralisation partially attenuated enhanced migration in vitro. In vivo, CD8+ T-cell depletion or HMGB1 knockdown partly reversed growth control in CDR2L-deficient tumours; CDR2L-deficient MC38 tumours showed improved tumour control during PD-1 blockade (n = 6 per group). After CDR2L loss, tumour suppression is partly CD8+ T-cell dependent.",
+  "summary_zh": "CDR2L在CRC中升高并与不良结局相关，其缺失可减缓肿瘤生长；CDR2L与瘤内CD8+ T细胞浸润呈负相关。CDR2L限制NF-κB激活及CCL4/CXCL10释放，CDR2L缺失使HCT116细胞中HMGB1半衰期从4.6 h延长至14.1 h；HMGB1敲低减弱了CDR2L缺失后增强的NF-κB激活、CCL4分泌及CD8+ T细胞迁移，而CCL4中和在体外部分减弱了增强的迁移。在体内，CD8+ T细胞清除或HMGB1敲低部分逆转了CDR2L缺失肿瘤中的生长控制；CDR2L缺失的MC38肿瘤在PD-1阻断期间显示出改善的肿瘤控制（每组n = 6）。CDR2L缺失后，肿瘤抑制部分依赖CD8+ T细胞。",
   "title": "CDR2L promotes colorectal tumour growth with reduced CD8+ T-cell infiltration and altered HMGB1-NF-κB signalling.",
+  "title_zh": "CDR2L促进结直肠肿瘤生长，伴随CD8+ T细胞浸润减少及HMGB1-NF-κB信号改变。",
   "tracks": [
    "omics"
   ],
@@ -1833,11 +1841,6 @@
   "basis": "abstract",
   "doi": "10.1002/ctm2.70968",
   "entered": "2026-12-27",
-  "error": {
-   "at": "2026-12-28T14:31:43Z",
-   "attempts": 1,
-   "message": "summary copies 16 consecutive words after a rewrite"
-  },
   "first_seen": "2026-12-28",
   "has_abstract": true,
   "journal": "Clin Transl Med",
@@ -1846,8 +1849,15 @@
    "human_functional",
    "new_finding"
   ],
-  "pmcid": "",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13915016",
   "pmid": "43243574",
+  "reasons_zh": {
+   "clinical": "分析了人 HCC 样本，但未说明临床结局；anti-PD-1 和 6253-0511 的疗效仅在小鼠中测试，因此临床相关性是间接的。",
+   "human_functional": "分析了人 HCC 样本，并用 6253-0511 处理人 CD4+ T 细胞；该抑制剂抑制了 SMAD2 棕榈酰化以及 PA 增强的 Treg 分化，支持相同的主要结论。",
+   "new_finding": "论文发现 PA 诱导的 SMAD2 在 Cys463 位点的棕榈酰化是一种稳定膜定位并驱动 Foxp3/Treg 分化的机制，这是一条由数据直接支持的新脂质-免疫轴。",
+   "reusable": "未说明：摘要中未出现登录号、存储库链接或数据可用性声明；抑制剂 6253-0511 是先前已鉴定的，并非新提供。"
+  },
   "relevance": {
    "confidence": "high",
    "kind": "original",
@@ -1858,7 +1868,9 @@
     "resistance"
    ]
   },
+  "rules_version": "3",
   "score_total": 4.5,
+  "scored_at": "2026-12-28T20:53:25Z",
   "scores": {
    "mean": {
     "clinical": 0.5,
@@ -1917,8 +1929,12 @@
   },
   "selected": true,
   "source": "pubmed",
-  "status": "error",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "In hepatocellular carcinoma, palmitic acid (PA) promoted Treg differentiation by driving SMAD2 palmitoylation at Cys463, stabilising its membrane localisation, enhancing its interaction with TGFBR1, and raising Foxp3 transcription, based on lipidomic profiling, immunofluorescence, flow cytometry and palmitoylation measurements in human HCC samples and mouse models, and on in vitro Treg polarisation systems. 6253-0511 blocked PA-associated SMAD2 palmitoylation and curbed PA-driven Treg differentiation in both mouse and human CD4+ T cells, without detectable change in baseline Treg function. In HCC-bearing mice on a PA-rich western diet, 6253-0511 reduced tumour growth and intratumoural Treg ratio. 6253-0511 also improved efficacy when combined with anti-PD-1 therapy. This links lipid overload to immune tolerance.",
+  "summary_zh": "在肝细胞癌中，棕榈酸（PA）通过在 Cys463 位点驱动 SMAD2 棕榈酰化、稳定其膜定位、增强其与 TGFBR1 的相互作用并提高 Foxp3 转录来促进 Treg 分化，依据包括对人 HCC 样本和小鼠模型进行的脂质组学分析、免疫荧光、流式细胞术和棕榈酰化检测，以及体外 Treg 极化系统。6253-0511 阻断了 PA 相关的 SMAD2 棕榈酰化，并在小鼠和人 CD4+ T 细胞中抑制了 PA 驱动的 Treg 分化，而未检测到基线 Treg 功能的变化。在喂食富含 PA 的西方饮食的荷 HCC 小鼠中，6253-0511 降低了肿瘤生长和瘤内 Treg 比例。6253-0511 与 anti-PD-1 治疗联合时也提高了疗效。这将脂质过载与免疫耐受联系起来。",
   "title": "PA-SMAD2 palmitoylation as a metabolic checkpoint in Treg differentiation and immunotherapy in hepatocellular carcinoma.",
+  "title_zh": "PA-SMAD2 棕榈酰化作为肝细胞癌中 Treg 分化和免疫治疗的代谢检查点。",
   "tracks": [
    "resistance"
   ],
@@ -8197,7 +8213,7 @@
   "journal": "Neoplasia",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13915179",
   "pmid": "43204975",
   "relevance": {
    "confidence": "high",
@@ -8790,7 +8806,7 @@
    "human_functional"
   ],
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13914742",
   "pmid": "43192257",
   "relevance": {
    "confidence": "high",
@@ -9029,7 +9045,7 @@
    "clinical"
   ],
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13915297",
   "pmid": "43205323",
   "reasons_zh": {
    "clinical": "本研究自有的回顾性队列包含1358例EOC患者及其网膜转移状态，并使用患者组织通过IF/mIF对IL17A和FABP4进行验证。",
@@ -10355,7 +10371,7 @@
    "clinical"
   ],
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13899510",
   "pmid": "43234843",
   "reasons_zh": {
    "clinical": "一个独立的组织微阵列患者队列显示，DM-CRC的无病生存期显著短于NDM-CRC。",
@@ -11520,7 +11536,7 @@
   "journal": "NPJ Precis Oncol",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13899675",
   "pmid": "43234860",
   "relevance": {
    "confidence": "medium",
@@ -13537,7 +13553,8 @@
    "resistance"
   ],
   "types": [
-   "Journal Article"
+   "Journal Article",
+   "Review"
   ]
  },
  "10.1111/bjh.70979": {
@@ -13751,7 +13768,7 @@
   "journal": "J Cell Mol Med",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13899774",
   "pmid": "43235585",
   "relevance": {
    "confidence": "high",
@@ -14335,7 +14352,6 @@
   "title": "PET detects 'zombie' cells linked to aging and cancer.",
   "tracks": [],
   "types": [
-   "Journal Article",
    "News"
   ]
  },
@@ -15523,7 +15539,7 @@
    "clinical"
   ],
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13900282",
   "pmid": "43206075",
   "reasons_zh": {
    "clinical": "该研究自身的 10 例接受 anti-PD-1 治疗的 HCC 患者组织显示，耐药肿瘤中 NAGS 上调，并与不良预后相关。",
@@ -16382,7 +16398,7 @@
   "journal": "J Immunother Cancer",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13900273",
   "pmid": "43228450",
   "relevance": {
    "confidence": "high",
@@ -16438,7 +16454,7 @@
   "journal": "J Immunother Cancer",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13900245",
   "pmid": "43228448",
   "relevance": {
    "confidence": "high",
@@ -16460,6 +16476,118 @@
   "types": [
    "Journal Article"
   ]
+ },
+ "10.1136/jitc-2026-016962": {
+  "authors": [
+   "Xie",
+   "Chen",
+   "Zhang",
+   "Wang",
+   "Ding",
+   "Liu",
+   "Zhang",
+   "Xie",
+   "Zhang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1136/jitc-2026-016962",
+  "entered": "2026-12-28",
+  "first_seen": "2026-12-28",
+  "has_abstract": true,
+  "journal": "Journal for ImmunoTherapy of Cancer",
+  "kind": "original",
+  "labels": [
+   "new_finding",
+   "clinical"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "reasons_zh": {
+   "clinical": "未说明所分析的两个队列是本研究的自有队列还是公共队列；TLS丰度和成熟度仅与总生存期和放疗反应存在观察性关联。",
+   "human_functional": "TLS在来自两个宫颈癌队列的312例患者中进行了评估，但功能验证使用的是小鼠肿瘤模型和培养细胞，而非人源材料，因此两者支持的结论不同。",
+   "new_finding": "报告了一个具体机制——M2样巨噬细胞负调控LTα诱导的淋巴新生——以及工程化LTα-Nrf2-MSC联合anti-CSF-1R抗体，并有体外和体内数据支持。",
+   "reusable": "未说明：没有关于队列影像数据、测序数据或工程化MSC构建体的可用性声明、登录号、存储库或链接。"
+  },
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "TME-focused original study: TLS and M2 macrophages shape response to LTα-based cytokine/cell immunotherapy, with macrophage targeting to overcome suppression.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 4,
+  "scored_at": "2026-12-28T20:53:43Z",
+  "scores": {
+   "mean": {
+    "clinical": 1.5,
+    "human_functional": 1,
+    "new_finding": 1.5,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-28T20:52:59Z",
+     "clinical": {
+      "reason": "Not stated whether the two analyzed cohorts are the study's own or public; TLS abundance and maturation are only observationally associated with overall survival and radiotherapy response.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "TLS assessed in 312 patients from two cervical cancer cohorts, but functional validation used murine tumor models and cultured cells, not human-derived material, so the two support different claims.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports a specific mechanism — M2-like macrophages negatively regulate LTα-induced lymphoid neogenesis — plus engineered LTα-Nrf2-MSCs combined with anti-CSF-1R antibody, supported by in vitro and in vivo data.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no availability statement, accession number, repository or link for the cohort imaging data, sequencing data or engineered MSC constructs.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 4
+    },
+    {
+     "at": "2026-12-28T20:53:05Z",
+     "clinical": {
+      "reason": "Two independent cohorts of 312 patients link TLS abundance and maturation to overall survival and radiotherapy response.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "Patient cohorts assessed TLS associations, but perturbation experiments used murine models and in vitro assays, not patient-derived material for the same claim.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "M2 macrophages as negative regulators of LTα-induced lymphoid neogenesis and LTα-Nrf2-MSC plus anti-CSF-1R extend known TLS/LTα biology rather than establish a clearly new mechanism.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no new dataset, code, accession number, repository link, or material availability is described.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 4
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "crossref",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "In two independent cervical cancer cohorts of 312 patients, tertiary lymphoid structures were found in 221; greater abundance and maturation each correlated with longer overall survival and better radiotherapy response. CIBERSORT linked M2-like macrophages inversely to TLS abundance, and in vitro and in vivo assays identified them as negative regulators of LTα-induced lymphoid neogenesis. In murine cervical tumor models, LTα-Nrf2-overexpressing mesenchymal stromal cells alone induced TLSs and suppressed tumor growth. Where M2-like macrophages were enriched, adding anti-CSF-1R antibody increased intratumoral tumor-antigen-specific CD8+ T-cell accumulation and antitumor efficacy. The work links TLS status to clinical outcomes and proposes combining MSC-mediated LTα delivery with macrophage targeting.",
+  "summary_zh": "在两个独立的宫颈癌队列共312例患者中，221例发现三级淋巴结构；其丰度和成熟度分别与更长的总生存期和更好的放疗反应相关。CIBERSORT将M2样巨噬细胞与TLS丰度呈负相关联系起来，体外和体内实验鉴定其为LTα诱导淋巴新生的负调控因素。在小鼠宫颈肿瘤模型中，单独过表达LTα-Nrf2的间充质基质细胞即可诱导TLS并抑制肿瘤生长。在M2样巨噬细胞富集的情况下，加用anti-CSF-1R抗体可增加瘤内肿瘤抗原特异性CD8+ T细胞的积聚和抗肿瘤疗效。该工作将TLS状态与临床结局联系起来，并提出将MSC介导的LTα递送与巨噬细胞靶向相结合。",
+  "title": "Induction of intratumoral tertiary lymphoid structures via MSC-mediated LTα expression and macrophage depletion: a novel therapeutic strategy for cervical cancer",
+  "title_zh": "通过MSC介导的LTα表达和巨噬细胞清除诱导瘤内三级淋巴结构：一种治疗宫颈癌的新策略",
+  "tracks": [],
+  "types": []
  },
  "10.1136/jitc-2026-016974": {
   "authors": [
@@ -16633,7 +16761,7 @@
   "journal": "J Immunother Cancer",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13900264",
   "pmid": "43228449",
   "relevance": {
    "confidence": "medium",
@@ -16765,7 +16893,7 @@
   "journal": "J Immunol Res",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13916142",
   "pmid": "43244584",
   "relevance": {
    "confidence": "high",
@@ -21447,7 +21575,7 @@
   "journal": "Nan Fang Yi Ke Da Xue Xue Bao",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13913289",
   "pmid": "43241403",
   "relevance": {
    "confidence": "high",
@@ -25404,7 +25532,7 @@
   "journal": "Antibodies (Basel)",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13900668",
   "pmid": "43238132",
   "relevance": {
    "confidence": "high",
@@ -25444,7 +25572,7 @@
   "journal": "Cells",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13902156",
   "pmid": "43238141",
   "relevance": {
    "confidence": "medium",
@@ -25488,7 +25616,7 @@
   "journal": "Cells",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13902827",
   "pmid": "43238163",
   "relevance": {
    "confidence": "high",
@@ -25533,7 +25661,7 @@
   "journal": "Cells",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13903684",
   "pmid": "43238195",
   "relevance": {
    "confidence": "medium",
@@ -25577,7 +25705,7 @@
   "journal": "Curr Oncol",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13903763",
   "pmid": "43238029",
   "relevance": {
    "confidence": "medium",
@@ -25626,7 +25754,7 @@
   "kind": "original",
   "labels": [],
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13906851",
   "pmid": "43239038",
   "relevance": {
    "confidence": "high",
@@ -25729,7 +25857,7 @@
   "journal": "Noncoding RNA",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13909350",
   "pmid": "43239179",
   "relevance": {
    "confidence": "medium",
@@ -25804,7 +25932,7 @@
   "journal": "Vaccines (Basel)",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13910643",
   "pmid": "43239507",
   "relevance": {
    "confidence": "high",
@@ -25845,7 +25973,7 @@
   "journal": "Vaccines (Basel)",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13910601",
   "pmid": "43239541",
   "relevance": {
    "confidence": "medium",
@@ -26543,7 +26671,7 @@
   "journal": "Mol Med Rep",
   "kind": "review",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13899912",
   "pmid": "43209140",
   "relevance": {
    "confidence": "medium",
