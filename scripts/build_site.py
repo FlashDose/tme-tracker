@@ -21,6 +21,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 import feeds
+import headline
 import score
 import store
 
@@ -40,7 +41,8 @@ CRITERIA = {"human_functional": ("Human + functional", "人体样本 + 功能实
 STATES = {"selected": ("Selected", "入选"), "not_selected": ("Not selected", "未入选"),
           "irrelevant": ("Out of scope", "不在收录范围"), "review": ("Review", "综述"),
           "other": ("News or other", "新闻等"), "waiting": ("Not scored yet", "等待打分")}
-BADGES = {"retracted": ("RETRACTED", "已撤稿"), "preprint": ("Preprint, not peer reviewed", "预印本，未经同行评议"),
+BADGES = {"retracted": ("RETRACTED", "已撤稿"), "preprint": ("Preprint · not peer reviewed", "预印本 · 未经同行评议"),
+          "reviewed": ("Peer-reviewed journal", "同行评议期刊"),
           "abstract": ("Abstract only", "只读到摘要")}
 
 
@@ -120,11 +122,17 @@ def evidence(p):
         f'<li{" class=on" if c in labels else ""}>{pips(mean[c])}{t(*CRITERIA[c])}</li>' for c in CRITERIA) + "</ul>"
 
 
+def standing(p):
+    """Retracted, preprint or peer reviewed; nothing for news and for papers not looked at yet."""
+    if p.get("retracted"):
+        return ["retracted", "preprint"] if store.is_preprint(p) else ["retracted"]
+    return ["preprint"] if store.is_preprint(p) else ["reviewed"] if store.is_peer_reviewed(p) else []
+
+
 def badges(p, basis=True):
-    keys = [k for k, on in (("retracted", p.get("retracted")), ("preprint", store.is_preprint(p)),
-                            ("abstract", basis and p.get("basis") == "abstract" and p.get("status") == "scored")) if on]
+    keys = standing(p) + (["abstract"] if basis and p.get("basis") == "abstract" and p.get("status") == "scored" else [])
     return '<p class="badges">' + "".join(
-        f'<span class="badge{" bad" if k == "retracted" else ""}">{t(*BADGES[k])}</span>' for k in keys) + "</p>" if keys else ""
+        f'<span class="badge {k}">{t(*BADGES[k])}</span>' for k in keys) + "</p>" if keys else ""
 
 
 def meta(p, most=1, day=False):
@@ -133,16 +141,41 @@ def meta(p, most=1, day=False):
     return f'<p class="meta">{" · ".join(parts)}</p>'
 
 
-def card(key, p):
-    page = f"p/{slug(key)}.html"
+def picture(p, up=""):
+    """The graphical abstract, whole and unchanged, with the credit its licence asks for."""
+    g = p.get("picture")
+    if not g:
+        return ""
+    return (f'<figure><img src="{up}img/{escape(g["file"])}" alt="Graphical abstract of the paper" loading="lazy" decoding="async">'
+            f'<figcaption>{t("Graphical abstract", "图形摘要")}: {escape(who(p))}, {escape(p.get("journal") or "")}, '
+            f'<a href="{escape(g["license_url"])}">{escape(g["license"])}</a></figcaption></figure>')
+
+
+def hero(day, key, p):
+    """The headline of the day: one paper, large."""
+    page, d = f"p/{slug(key)}.html", date.fromisoformat(day)
+    section = (sections(p) or ["omics"])[0]
+    art = picture(p) or f'<figure class="art"><img src="{section}.svg" alt=""></figure>'
+    return f'''<section class="hero" aria-label="Headline"><div class="hero-in"><div class="hero-text">
+<p class="kicker">{t(f"Headline · {d.day} {d:%B}", f"头条 · {d.month}月{d.day}日")}</p>
+<h2><a href="{page}">{t(p["title"].rstrip("."), (p.get("title_zh") or "").rstrip("。"))}</a></h2>
+<div class="lead clamp">{t(p["summary_en"], p.get("summary_zh"))}</div>
+{meta(p)}{badges(p)}
+<p class="actions"><a class="button main" href="{page}">{t("Summary and why it was selected", "完整总结和入选理由")}</a><a class="button" href="{escape(paper_url(p))}">{t("Original paper", "阅读原文")}</a></p>
+</div>{art}</div></section>'''
+
+
+def card(key, p, up=""):
+    page = f"{up}p/{slug(key)}.html"
     original = f'<p class="original zh" lang="en">{escape(p["title"])}</p>' if p.get("title_zh") else ""
-    return f'''<article class="paper" data-s="{" ".join(sections(p))}">
-{meta(p)}
+    shown = picture(p, up)
+    return f'''<article class="paper{" with-picture" if shown else ""}" data-s="{" ".join(sections(p))}">
+<div class="paper-text">{meta(p)}
 <h3><a href="{page}">{t(p["title"], p.get("title_zh"))}</a></h3>{original}
 {badges(p)}<div class="clamp">{t(p.get("summary_en", ""), p.get("summary_zh"))}</div>
 {evidence(p)}
-<p class="links"><a href="{page}">{t("Summary and why it was selected", "完整总结和入选理由")}</a><a href="{escape(paper_url(p))}">{t("Original paper", "原文")}</a></p>
-</article>'''
+<p class="links"><a href="{page}">{t("Summary and why it was selected", "完整总结和入选理由")}</a><a href="{escape(paper_url(p))}">{t("Original paper", "原文")}</a></p></div>
+{shown}</article>'''
 
 
 def nice_date(day):
@@ -150,7 +183,7 @@ def nice_date(day):
     return (f"{d.day} {d:%B %Y}", f"{d.year}年{d.month}月{d.day}日 周{'一二三四五六日'[d.weekday()]}")
 
 
-def layout(path, title, body, info, description=""):
+def layout(path, title, body, info, description="", top=""):
     up = "../" * path.count("/")
     nav = "".join(
         f'<a href="{up}{href}"{" aria-current=page" if href == path else ""}>{t(en, zh)}</a>'
@@ -178,7 +211,7 @@ def layout(path, title, body, info, description=""):
 <a class="skip" href="#main">{t("Skip to content", "跳到正文")}</a>
 <header class="top"><div class="wrap"><a class="brand" href="{up}index.html">TME Paper Tracker</a>
 <nav aria-label="Main">{nav}</nav><button type="button" data-lang-button>中文</button></div></header>
-<main id="main"><div class="wrap">
+<main id="main">{top}<div class="wrap">
 {late}{body}
 </div></main>
 <footer><div class="wrap"><p>{t("Last updated", "最后更新")}: {stamp} · RSS: <a href="{up}feed.xml">{t("daily picks", "每日精选")}</a>, <a href="{up}weekly.xml">{t("weekly reports", "周报")}</a></p>
@@ -226,13 +259,13 @@ def list_rows(papers):
             continue
         kind = state(p)
         row = {"t": p["title"], "z": p.get("title_zh") or "", "j": p.get("journal") or "", "a": who(p),
-               "d": p.get("first_seen") or "", "s": sections(p), "k": kind, "f": [],
+               "d": p.get("first_seen") or "", "s": sections(p), "k": kind,
                "u": f"p/{slug(key)}.html" if has_page(p) else paper_url(p)}
         if has_page(p):
             row["n"] = p["score_total"]
         if kind == "irrelevant":
             row["r"] = p["relevance"]["reason"]
-        row["f"] = [f for f, on in (("retracted", p.get("retracted")), ("preprint", store.is_preprint(p))) if on]
+        row["f"] = standing(p)
         rows.append(row)
     return rows
 
@@ -306,6 +339,7 @@ def paper_page(key, p, papers, numbers):
     return f'''<article>{"".join(head)}{meta(p, 8)}
 <h1>{t(p["title"], p.get("title_zh"))}</h1>{f'<p class="original zh" lang="en">{escape(p["title"])}</p>' if p.get("title_zh") else ""}
 <div class="actions">{links}</div>
+{picture(p, "../")}
 {summary}
 <h2>{verdict}</h2>
 <p>{t("Score", "总分")} <strong>{p["score_total"]:g} / 8</strong>.{note}</p>
@@ -327,25 +361,30 @@ def report_title(r):
 
 def load_reports(data_dir, papers):
     """Newest first, without papers that were retracted or lost their selection since."""
+    def still(keys):
+        return [k for k in keys if k in papers and has_page(papers[k]) and papers[k].get("selected") and not papers[k].get("retracted")]
     out = []
     for path in sorted((data_dir / "weekly").glob("*.json"), reverse=True):
         r = store.load_json(path, None)
-        shown = [k for k in r["picks"] if k in papers and has_page(papers[k]) and papers[k].get("selected") and not papers[k].get("retracted")]
-        r["picks"], r["preprints"] = shown, [k for k in r["preprints"] if k in shown]
+        shown = still(r["picks"])
+        r["picks"], r["others"] = shown, still(r.get("others", []))
         r["sections"] = {s: [x for x in items if set(x["papers"]) <= set(shown)] for s, items in r["sections"].items()}
         out.append(r)
     return out
 
 
 def report_note(r):
-    return (f"{len(r['picks'])} papers selected from {r['new']} new ones", f"从 {r['new']} 篇新论文中选出 {len(r['picks'])} 篇")
+    n, passed = len(r["picks"]), len(r["picks"]) + len(r["others"])
+    return (f"{n} picks of the week; {passed} of {r['new']} new papers were selected",
+            f"本周精选 {n} 篇；{r['new']} 篇新论文中共入选 {passed} 篇")
 
 
 def report_page(r, papers):
     def item(k):
         p = papers[k]
         return (f'<li><a href="../p/{slug(k)}.html">{t(p["title"], p.get("title_zh"))}</a> '
-                f'<span class="soft">{escape(p.get("journal") or "")}</span></li>')
+                f'<span class="soft">{escape(p.get("journal") or "")}</span>'
+                + (f' <span class="badge preprint">{t(*BADGES["preprint"])}</span>' if store.is_preprint(p) else "") + "</li>")
 
     def cite(keys):
         links = ", ".join(f'<a href="../p/{slug(k)}.html">{escape(who(papers[k]) or "paper")}, {escape(papers[k].get("journal") or "")}</a>' for k in keys)
@@ -353,13 +392,16 @@ def report_page(r, papers):
     trends = "".join(f'<h2 class="{s}">{t(*SECTIONS[s])}</h2><ul class="read">'
                      + "".join(f'<li>{t(x["en"], x["zh"])}{cite(x["papers"])}</li>' for x in r["sections"][s]) + "</ul>"
                      for s in SECTIONS if r["sections"].get(s))
-    preprints = (f'<h2>{t("Preprints to note", "值得注意的预印本")}</h2><p class="soft">{t("Not peer reviewed.", "未经同行评议。")}</p>'
-                 f'<ul>{"".join(item(k) for k in r["preprints"])}</ul>') if r["preprints"] else ""
+    rest = len(r["others"])
+    others = (f'<details><summary>{t(f"The other {rest} selected papers of the week", f"本周其余 {rest} 篇入选论文")}</summary>'
+              f'<ul>{"".join(item(k) for k in r["others"])}</ul></details>') if r["others"] else ""
     return f'''<h1>{t(*report_title(r))}</h1>
 <p>{t(*report_note(r))}{t(".", "。")} <a href="{r["week"].lower()}.txt">{t("Plain text in Chinese", "中文纯文本版")}</a></p>
+<h2>{t("Picks of the week", "本周精选")}</h2>
+<p class="soft">{t("At most 10, by score, with room for both sections and for papers whose full text is not open.", "最多 10 篇，按分数选出，并为两个栏目和没有开放全文的论文留了名额。")}</p>
+<ol class="picks">{"".join(f"<li>{card(k, papers[k], '../')}</li>" for k in r["picks"])}</ol>
+{others}
 {trends}
-<h2>{t("Picks of the week", "本周精选")}</h2><ol>{"".join(item(k) for k in r["picks"])}</ol>
-{preprints}
 <p class="soft">{t("The overview was written by AI from the summaries on this site. A second AI pass compared each sentence with the summaries of the cited papers, not with the papers themselves, and removed what they do not support. Errors are still possible.",
                    "概述由 AI 根据本站的总结撰写，再由 AI 逐句对照所引论文在本站的总结（不是论文原文）核对一遍，删掉没有依据的句子。仍可能有误。")}</p>'''
 
@@ -375,7 +417,7 @@ def report_text(r, papers):
     lines += ["【本周精选】"]
     for k, i in number.items():
         p = papers[k]
-        note = "，预印本，未经同行评议" if k in r["preprints"] else ""
+        note = "，预印本，未经同行评议" if store.is_preprint(p) else ""
         lines += [f"{i}. {p.get('title_zh') or p['title']}", f"{p['title']}", f"{p.get('journal') or ''}{note}",
                   p.get("summary_zh") or p.get("summary_en") or "", f"原文：{paper_url(p)}", ""]
     return "\n".join(lines + ["以上内容由 AI 生成，可能有误，不构成医学建议，请以原文为准。", f"网站：{BASE_URL}", ""])
@@ -499,6 +541,15 @@ def about_page(papers, cfg, numbers, folder):
 </ol></div>
 <div class="scroll"><table><thead><tr><th scope=col>{t("Criterion", "标准")}</th><th scope=col>0</th><th scope=col>1</th><th scope=col>2</th></tr></thead><tbody>{table}</tbody></table></div>
 <div class="read">
+<h2>{t("Labels, headline and pictures", "标签、头条和配图")}</h2>
+<ul>
+<li>{t("“Peer-reviewed journal” means that the paper is a research article or review in a journal. It is judged by the source; the review record of the single paper is not checked. bioRxiv and medRxiv papers are marked as preprints.",
+       "“同行评议期刊”表示论文是发表在期刊上的研究或综述。这是按来源判断的，没有逐篇核实审稿记录。bioRxiv 和 medRxiv 的论文标为预印本。")}</li>
+<li>{t("The headline is the paper with the highest score among the picks of the last 7 days that has not been a headline before. It changes once a day.",
+       "头条是最近 7 天的入选论文中分数最高、还没当过头条的一篇，每天换一次。")}</li>
+<li>{t("Pictures are the authors’ own graphical abstracts, taken unchanged from PubMed Central when a Creative Commons licence allows it. Most papers have none, and it can take weeks until a paper is there.",
+       "配图是作者自己的图形摘要，在知识共享许可允许时从 PubMed Central 原样取用。多数论文没有，而且可能要等几周才能取到。")}</li>
+</ul>
 <h2>{t("How well does it work?", "效果如何？")}</h2><ul>{q}</ul>
 <h2>{t("Limits", "局限")}</h2>
 <ul>
@@ -548,6 +599,12 @@ def main(argv=None):
     info = {"late": late_sources(states), "updated": max((s.get("last_success") or "" for s in states.values()), default=""),
             "version": digest(*(f.read_text("utf-8") for f in sorted(SITE.iterdir()))), "data_version": digest(rows)}
 
+    pictures = {k: g for k, g in store.load_json(data.with_name("images.json"), {}).items()
+                if "file" in g and (data.with_name("images") / g["file"]).exists()}
+    for k, p in papers.items():
+        p["picture"] = pictures.get(k) if store.is_featured(p, papers) else None
+    top = headline.current(papers, store.load_json(data.with_name("headlines.json"), {}))
+
     reports = load_reports(data.parent, papers)
     pages = {
         "index.html": ("TME Paper Tracker", home(papers, info)),
@@ -563,16 +620,20 @@ def main(argv=None):
     for r in reports:
         pages[f"w/{r['week'].lower()}.html"] = (f"{report_title(r)[0]} | TME Paper Tracker", report_page(r, papers))
 
-    for name in ("p", "w"):  # without pages of papers that are gone
+    for name in ("p", "w", "img"):  # without pages of papers that are gone
         shutil.rmtree(args.out / name, ignore_errors=True)
         (args.out / name).mkdir(parents=True)
     for path, (title, body) in pages.items():
-        (args.out / path).write_text(layout(path, title, body, info), "utf-8")
+        first = hero(*top, papers[top[1]]) if top and path == "index.html" else ""
+        (args.out / path).write_text(layout(path, title, body, info, top=first), "utf-8")
     (args.out / "list.json").write_text(rows, "utf-8")
     (args.out / "feed.xml").write_text(daily_feed(papers, info["updated"]), "utf-8")
     (args.out / "weekly.xml").write_text(weekly_feed(reports, papers, info["updated"]), "utf-8")
     for r in reports:
         (args.out / "w" / f"{r['week'].lower()}.txt").write_text(report_text(r, papers), "utf-8")
+    for p in papers.values():
+        if p["picture"]:
+            shutil.copyfile(data.with_name("images") / p["picture"]["file"], args.out / "img" / p["picture"]["file"])
     for f in SITE.iterdir():
         shutil.copyfile(f, args.out / f.name)
     where = "docs/" if args.out == ROOT / "docs" else args.out

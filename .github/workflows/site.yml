@@ -97,6 +97,15 @@ jobs:
           LLM_MODEL_STRONG: ${{ secrets.LLM_MODEL_STRONG }}
         shell: bash
         run: python scripts/weekly.py 2>&1 | tee "$RUNNER_TEMP/weekly.log"
+      - name: Pictures and the headline of the day
+        id: extras
+        if: steps.plan.outputs.update == 'true'
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          python scripts/images.py || failed=1
+          python scripts/headline.py || failed=1
+          exit "${failed:-0}"
       # Also after a failure or a cancelled run: the scores in data/ have been paid for.
       - name: Save the data
         id: save
@@ -149,6 +158,7 @@ jobs:
           FETCH: ${{ steps.fetch.outcome }}
           SCORE: ${{ steps.score.outcome }}
           WEEKLY: ${{ steps.weekly.outcome }}
+          EXTRAS: ${{ steps.extras.outcome }}
           SAVE: ${{ steps.save.outcome }}
         run: |
           {
@@ -157,6 +167,7 @@ jobs:
             [ "$FETCH" = success ] || echo "The step that fetches papers ended with: $FETCH"
             [ "$SCORE" = success ] || { echo "The step that scores papers ended with: $SCORE"; grep -hs '停止打分' "$RUNNER_TEMP/score.log" || true; }
             [ "$WEEKLY" = success ] || { echo "The step that writes the weekly report ended with: $WEEKLY"; tail -n 1 "$RUNNER_TEMP/weekly.log" || true; }
+            [ "$EXTRAS" = success ] || echo "The step that fetches pictures and chooses the headline ended with: $EXTRAS"
             [ "$SAVE" = success ] || echo "The new data could not be saved to the repository. Download the artifact 'data' of the run and commit it by hand."
             echo END_OF_PROBLEMS
           } >> "$GITHUB_OUTPUT"

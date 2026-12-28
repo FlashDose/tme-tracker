@@ -58,7 +58,7 @@ class ReportTest(WeeklyCase):
         c, code = self.write(papers)
         r = self.report()
         self.assertEqual((code, r["from"], r["to"], r["new"]), (0, "2026-12-21", "2026-12-27", 5))
-        self.assertEqual((r["picks"], r["preprints"]), (["10.1/0", "10.1/1", "10.1/2", "10.1/3"], ["10.1/3"]))
+        self.assertEqual((r["picks"], r["others"]), (["10.1/0", "10.1/1", "10.1/2", "10.1/3"], []))
         self.assertEqual(r["sections"]["resistance"][0],
                          {"en": "Two papers this week study macrophages.", "zh": "中文句子", "papers": ["10.1/0", "10.1/1"]})
         self.assertEqual((r["sections"]["omics"], len(c.transport.requests)), ([], 3))  # no papers there, no calls
@@ -132,6 +132,24 @@ class PagesTest(WeeklyCase):
         self.assertNotIn(page_name("10.1/1"), page)
         self.assertNotIn("study macrophages", page)
         self.assertIn("reports a trial", page)
+
+    def test_more_than_ten(self):
+        papers = week_papers(12)
+        for i, p in enumerate(papers.values()):
+            p["score_total"] = 8 - i / 4
+        self.write(papers)
+        report = self.report()
+        self.assertEqual((len(report["picks"]), report["others"]), (10, ["10.1/10", "10.1/11"]))
+        store.save_json(self.tmp / "in" / "weekly" / "2026-W52.json", report)
+        self.build(papers)
+        page, text = self.page("w/2026-w52.html"), self.page("w/2026-w52.txt")
+        self.assertIn("本周其余 2 篇入选论文", page)
+        self.assertIn("本周精选 10 篇；12 篇新论文中共入选 12 篇", text)
+        self.assertNotIn("Paper 11", text)
+        del report["others"]  # as written before there was a limit
+        store.save_json(self.tmp / "in" / "weekly" / "2026-W52.json", report)
+        self.build(papers)
+        self.assertNotIn("<details>", self.page("w/2026-w52.html"))
 
     def test_dates(self):
         self.assertEqual(feeds.rfc822("2026-12-23T06:30:00-05:00"), "Wed, 23 Dec 2026 11:30:00 GMT")

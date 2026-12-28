@@ -43,6 +43,7 @@ UNSCORED_AFTER_DAYS = 14
 # News, comment and "research watch" pieces that carry an ordinary article type.
 NEWS_DOI = re.compile(r"10\.1038/d41586-|10\.1158/2159-8290\.cd-(?:n[a-z]|rw|iti)\d", re.I)
 NEWS_TYPES = frozenset({"News", "Editorial"})
+NOT_REVIEWED_TYPES = frozenset({"Comment", "Letter"})
 PREPRINT_SERVERS = ("biorxiv", "medrxiv")
 # "RETRACTED"/"WITHDRAWN" in capitals, or followed by a colon or closing bracket.
 RETRACTED_TITLE = re.compile(r"^\s*\[?(?:(?:RETRACTED|WITHDRAWN)\b|(?i:retracted|withdrawn)(?i:\s+article)?\s*[:\]])")
@@ -256,6 +257,19 @@ def is_duplicate(p, papers):
 def is_featured(p, papers):
     """Completely scored and selected, not retracted and not a duplicate preprint."""
     return p.get("status") == "scored" and p.get("selected") is True and not p.get("retracted") and not is_duplicate(p, papers)
+
+
+def is_peer_reviewed(p):
+    """A research paper or review in a journal. Judged by the kind of source, not by the review record of the paper."""
+    return (p.get("kind") in ("original", "review") and not is_preprint(p) and not is_news(p)
+            and not NOT_REVIEWED_TYPES & set(p.get("types") or []))
+
+
+def rank(key, p):
+    """Sort key, best first: total score, then new finding, human evidence with experiments, and the newer paper."""
+    mean = p["scores"]["mean"]
+    return (-p["score_total"], -mean["new_finding"], -mean["human_functional"],
+            -int((p.get("first_seen") or "0").replace("-", "")), key)
 
 
 def _plain(text):

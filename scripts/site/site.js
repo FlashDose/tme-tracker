@@ -69,12 +69,11 @@
       if (p.z) a.append(both(p.t, p.z)); else a.textContent = p.t;
       h.append(a);
       const badges = el('p', 'badges');
-      const badge = (key, bad) => { const b = el('span', bad ? 'badge bad' : 'badge'); b.append(both(...names.badges[key])); badges.append(b); };
-      if (p.f.includes('retracted')) badge('retracted', true);
+      const badge = key => { const b = el('span', 'badge ' + key); b.append(both(...names.badges[key])); badges.append(b); };
+      p.f.forEach(badge);
       const b = el('span', 'badge');
       b.append(both(...names.states[p.k]), p.n === undefined ? '' : ` ${p.n}/8`);
       badges.append(b);
-      if (p.f.includes('preprint')) badge('preprint');
       x.append(meta, h, badges);
       if (p.r) x.append(el('p', 'soft', p.r));
       return x;

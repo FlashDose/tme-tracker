@@ -7,8 +7,8 @@ Sunday, by the day the papers were first seen) when there is none yet, so a miss
 made up for. With --week a week that is still going on can be reported, too; that report is
 written again when the week is over.
 
-Picks and preprints are listed by the program. Only the few sentences about each section are
-written by the model; each cites its papers, is checked against them, and is dropped when it
+The program chooses at most 10 picks by score and lists the other selected papers apart. Only
+the few sentences about the picks of each section are written by the model; each cites its papers, is checked against them, and is dropped when it
 is not supported. All calls go through llm.py (off-peak hours and spending caps).
 """
 import argparse
@@ -26,6 +26,9 @@ PROMPT_FILE = store.ROOT / "config" / "weekly.md"
 PROMPTS = ("trends", "verify", "translate")
 MIN_PAPERS = 3  # fewer papers in a section say nothing together
 MAX_STATEMENT = 400
+MAX_PICKS = 10
+MIN_PER_SECTION = 3
+MIN_ABSTRACT_ONLY = 2
 
 
 def folder():
@@ -53,7 +56,25 @@ def picks_of(papers, start, end):
     """Selected papers first seen in the week, best score first."""
     found = [(k, p) for k, p in papers.items()
              if store.is_featured(p, papers) and start.isoformat() <= p.get("first_seen", "") <= end.isoformat()]
-    return sorted(found, key=lambda kp: (-kp[1]["score_total"], kp[0]))
+    return sorted(found, key=lambda kp: store.rank(*kp))
+
+
+def choose(ranked):
+    """At most MAX_PICKS of the week's papers. The best ones, but with room for each section and for
+    papers that were scored from the abstract alone, which have less chance of a high score."""
+    chosen = {}
+
+    def add(rows, least):
+        have = sum(k in chosen for k, _ in rows)
+        for k, p in rows:
+            if have < least and len(chosen) < MAX_PICKS and k not in chosen:
+                chosen[k] = p
+                have += 1
+    add([(k, p) for k, p in ranked if p.get("basis") == "abstract"], MIN_ABSTRACT_ONLY)
+    for section in ("resistance", "omics"):
+        add([(k, p) for k, p in ranked if section in p["relevance"]["sections"]], MIN_PER_SECTION)
+    add(ranked, MAX_PICKS)
+    return [(k, p) for k, p in ranked if k in chosen]
 
 
 def material(rows):
@@ -126,7 +147,8 @@ def write_section(client, prompts, rows, log):
 
 def write_report(name, papers, client, log=print):
     start, end = week_days(name)
-    picks = picks_of(papers, start, end)
+    ranked = picks_of(papers, start, end)
+    picks = choose(ranked)
     new = [p for p in papers.values() if start.isoformat() <= p.get("first_seen", "") <= end.isoformat()
            and not store.is_duplicate(p, papers)]
     prompts, sections = load_prompts(), {}
@@ -134,7 +156,7 @@ def write_report(name, papers, client, log=print):
         rows = [(k, p) for k, p in picks if section in p["relevance"]["sections"]]
         sections[section] = write_section(client, prompts, rows, log) if len(rows) >= MIN_PAPERS else []
     return {"week": name, "from": start.isoformat(), "to": end.isoformat(), "new": len(new),
-            "picks": [k for k, _ in picks], "preprints": [k for k, p in picks if store.is_preprint(p)],
+            "picks": [k for k, _ in picks], "others": [k for k, _ in ranked if (k, papers[k]) not in picks],
             "sections": sections, "model": client.strong,
             "generated_at": client.clock().astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
 
@@ -174,7 +196,7 @@ def main(argv=None, client=None, log=print, today=None):
                 log(f"{name}: not written, will be tried again: {e}")
                 return 1
             store.save_json(path, report)
-            log(f"{name}: {len(report['picks'])} picks, {sum(map(len, report['sections'].values()))} sentences, "
+            log(f"{name}: {len(report['picks'])} picks of {len(report['picks']) + len(report['others'])}, {sum(map(len, report['sections'].values()))} sentences, "
                 f"{client.spent_now:.4f} USD")
             return 0
     except store.Busy as e:
