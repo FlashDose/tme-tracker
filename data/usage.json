@@ -503,6 +503,76 @@
    "period": "off_peak",
    "phase": "run",
    "purpose": "translate"
+  },
+  {
+   "cache_hit_tokens": 45568,
+   "cache_miss_tokens": 56074,
+   "calls": 89,
+   "completion_tokens": 32727,
+   "cost": 0.02818436,
+   "date": "2026-12-29",
+   "first_call": "2026-12-29T13:44:22Z",
+   "last_call": "2026-12-29T13:46:30Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "relevance"
+  },
+  {
+   "cache_hit_tokens": 121728,
+   "cache_miss_tokens": 109311,
+   "calls": 21,
+   "completion_tokens": 47371,
+   "cost": 0.0451844,
+   "date": "2026-12-29",
+   "first_call": "2026-12-29T13:44:24Z",
+   "last_call": "2026-12-29T13:47:26Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "score"
+  },
+  {
+   "cache_hit_tokens": 47744,
+   "cache_miss_tokens": 109086,
+   "calls": 15,
+   "completion_tokens": 2668,
+   "cost": 0.01810694,
+   "date": "2026-12-29",
+   "first_call": "2026-12-29T13:44:37Z",
+   "last_call": "2026-12-29T13:47:36Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "summary"
+  },
+  {
+   "cache_hit_tokens": 117120,
+   "cache_miss_tokens": 111097,
+   "calls": 20,
+   "completion_tokens": 75488,
+   "cost": 0.06230875,
+   "date": "2026-12-29",
+   "first_call": "2026-12-29T13:44:40Z",
+   "last_call": "2026-12-29T13:47:49Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "check"
+  },
+  {
+   "cache_hit_tokens": 1280,
+   "cache_miss_tokens": 6069,
+   "calls": 10,
+   "completion_tokens": 4182,
+   "cost": 0.00342335,
+   "date": "2026-12-29",
+   "first_call": "2026-12-29T13:44:52Z",
+   "last_call": "2026-12-29T13:47:59Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "translate"
   }
  ]
 }
