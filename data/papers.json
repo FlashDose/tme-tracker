@@ -2690,6 +2690,45 @@
    "Journal Article"
   ]
  },
+ "10.1002/fsn3.72629": {
+  "authors": [
+   "Fang",
+   "Zhu",
+   "Tu",
+   "Liu",
+   "Xiong",
+   "Zhang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/fsn3.72629",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Food Sci Nutr",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13918417",
+  "pmid": "43256131",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies CAFs and F10 in esophageal cancer, but not immunotherapy resistance; scRNA-seq mainly localizes one gene, so omics section does not fit.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:56Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "F10 Mediates Aspartame-Induced Malignant Transformation and Metastasis of Esophageal Squamous Cell Carcinoma In Vitro.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1002/hed.70594": {
   "authors": [
    "An",
@@ -7319,6 +7358,37 @@
    "Journal Article"
   ]
  },
+ "10.1016/j.ccell.2026.12.003": {
+  "authors": [
+   "Forero",
+   "Pirani",
+   "De",
+   "Lee",
+   "Morales",
+   "Sebastian",
+   "Tomczak",
+   "Haymaker",
+   "Huse",
+   "Ballester",
+   "Lang",
+   "Weinberg",
+   "McCarty"
+  ],
+  "doi": "10.1016/j.ccell.2026.12.003",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": false,
+  "journal": "Cancer Cell",
+  "pmcid": "",
+  "pmid": "",
+  "source": "crossref",
+  "status": "pending",
+  "title": "Spatially resolved blood-brain barrier stability states across gliomas and brain metastases",
+  "tracks": [
+   "omics"
+  ],
+  "types": []
+ },
  "10.1016/j.cell.2026.11.014": {
   "authors": [
    "Polychronidou",
@@ -10306,6 +10376,51 @@
   "types": [
    "Journal Article",
    "Review"
+  ]
+ },
+ "10.1016/j.omton.2026.201289": {
+  "authors": [
+   "Schaukens",
+   "Franceschini",
+   "Stevens",
+   "Meeus",
+   "Bertazzon",
+   "Esprit",
+   "Autaers",
+   "De Vlaeminck",
+   "Breckpot",
+   "Neyns",
+   "Geeraerts",
+   "Tuyaerts"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.omton.2026.201289",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Mol Ther Oncol",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13918548",
+  "pmid": "43256205",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "TME PD-L1 suppression is only motivation; the study engineers and tests a PD-1 CAR in co-culture, not examining TME composition or resistance mechanisms.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:57Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "An engineered PD-1 receptor-based CAR that binds anti-PD-1 antibodies but not PD-L1 to enhance T-cell functionality.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.1016/j.omton.2026.201383": {
@@ -15520,6 +15635,124 @@
   "types": [
    "Journal Article",
    "Randomized Controlled Trial"
+  ]
+ },
+ "10.1080/2162402x.2026.2781706": {
+  "authors": [
+   "Geronimi",
+   "Cousin",
+   "Boucher",
+   "Darcel",
+   "Skartved",
+   "Luo",
+   "Delmas",
+   "Askoxylakis",
+   "Lakhani",
+   "Kaplon"
+  ],
+  "basis": "abstract",
+  "doi": "10.1080/2162402x.2026.2781706",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Oncoimmunology",
+  "kind": "original",
+  "labels": [
+   "human_functional",
+   "clinical"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43256728",
+  "reasons_zh": {
+   "clinical": "自有1b期试验队列，包含患者纵向活检和临床反应数据，其中包括两名部分缓解者。",
+   "human_functional": "来自1b期试验患者的纵向肿瘤活检和血浆样本，以PD1/TIM3阻断作为扰动，显示与主要结论相符的免疫激活。",
+   "new_finding": "报告了PD1/TIM3阻断在BTC中引起的药效学免疫激活；基质重塑仅来自一个缓解肿瘤的假设，因此是对已知发现的延伸。",
+   "reusable": "未说明：摘要未给出纵向分析数据或方法的登录号、存储库或链接。"
+  },
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Longitudinal tumor biopsies from a PD1/TIM3 blockade trial profile immune and stromal remodeling, immune infiltration and response determinants.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 5,
+  "scored_at": "2026-12-30T17:44:25Z",
+  "scores": {
+   "mean": {
+    "clinical": 2,
+    "human_functional": 2,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-30T17:43:59Z",
+     "clinical": {
+      "reason": "Own phase 1b trial cohort with longitudinal patient biopsies and clinical response data, including two partial responders.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "Longitudinal tumor biopsies and plasma from phase 1b trial patients, with PD1/TIM3 blockade as perturbation, show immune activation matching the main claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports pharmacodynamic immune activation from PD1/TIM3 blockade in BTC; stromal remodeling is only hypothesis from one responding tumor, so extends known findings.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: abstract gives no accession, repository or link for the longitudinal profiling data or methods.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    },
+    {
+     "at": "2026-12-30T17:44:04Z",
+     "clinical": {
+      "reason": "The study's own phase 1b trial cohort includes longitudinal patient biopsies/plasma and clinical response outcomes, including two partial responders.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "Longitudinal tumor biopsies and plasma from phase 1b trial patients were profiled during PD1/TIM3 blockade, directly linking human samples to treatment-induced immune activation.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Extends known checkpoint-blockade biology by showing IFNγ activation and T/NK infiltration in BTC tumors without objective response; stromal remodeling remains a single-case hypothesis.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository, or data-availability statement is given for the longitudinal biopsy and plasma profiling data.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "pubmed",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "Repeat biopsies and plasma from a phase 1b biliary tract cancer trial of PD1/TIM3 co-blockade showed IFNγ-linked activation, more tumor-infiltrating T and NK cells, stronger cytotoxic programs, and antigen-presentation programs. These changes appeared in most evaluable tumors, including tumors from patients without objective response, indicating immune activation can occur without regression. Of two partial responders, only one had longitudinal tissue; in that tumor, exploratory analysis showed reduced hypoxia, angiogenesis, extracellular-matrix and mesenchymal programs, not consistently seen in other paired RNA-seq samples. With one responder, an association of stromal remodeling with response is not established; whether stromal context influences whether immune activation translates into regression remains a hypothesis for larger cohorts.",
+  "summary_zh": "一项PD1/TIM3联合阻断治疗胆道癌的1b期试验中，重复活检和血浆样本显示与IFNγ相关的激活、更多浸润肿瘤的T细胞和NK细胞、更强的细胞毒性程序以及抗原呈递程序。这些变化出现在大多数可评估肿瘤中，包括无客观反应患者的肿瘤，表明免疫激活可以在没有肿瘤消退的情况下发生。在两名部分缓解者中，只有一名有纵向组织；在该肿瘤中，探索性分析显示缺氧、血管生成、细胞外基质和间充质程序降低，但这在其他配对RNA-seq样本中并未一致出现。由于只有一名缓解者，基质重塑与缓解之间的关联尚未确立；基质环境是否影响免疫激活能否转化为肿瘤消退，仍是一个有待更大队列验证的假设。",
+  "title": "Longitudinal biopsies reveal robust immune activation following PD1/TIM3 blockade despite limited clinical responses in biliary tract cancer.",
+  "title_zh": "纵向活检显示，尽管胆道癌临床反应有限，PD1/TIM3阻断后仍出现强劲的免疫激活。",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Clinical Trial, Phase I"
   ]
  },
  "10.1080/2162402x.2026.2783924": {
@@ -21172,7 +21405,6 @@
    "Balko"
   ],
   "basis": "abstract",
-  "check_failures": 1,
   "doi": "10.1158/2159-8290.cd-26-1448",
   "entered": "2026-12-29",
   "first_seen": "2026-12-30",
@@ -21188,10 +21420,10 @@
   "pmcid": "",
   "pmid": "43253571",
   "reasons_zh": {
-   "clinical": "T-DXd/STING实验仍在小鼠中进行；描述了500例患者的结局相关性，但文中未说明这是本研究自己的队列或试验。",
-   "human_functional": "功能研究（STING消融、checkpoint blockade）在小鼠中进行；500例患者的数据仅将STING1表达与结局相关联。",
-   "new_finding": "报告T-DXd疗效需要肿瘤内源性cGAS-STING信号和免疫重塑；基因消融和STING激活实验直接支持这一新机制。",
-   "reusable": "未说明：未给出该新型小鼠平台或数据的登录号、存储库或链接。"
+   "clinical": "T-DXd/STING实验仍在小鼠中进行；描述了500名患者的结局相关性，但文本未说明这是本研究自己的队列或试验。",
+   "human_functional": "功能性工作（STING敲除、免疫检查点阻断）在小鼠中进行；500名患者的数据仅将STING1表达与结局进行相关性分析。",
+   "new_finding": "报告T-DXd的疗效需要肿瘤固有cGAS-STING信号和免疫重塑；基因敲除和STING激活实验直接支持这一新机制。",
+   "reusable": "未说明：未给出新型小鼠平台或数据的登录号、存储库或链接。"
   },
   "relevance": {
    "confidence": "medium",
@@ -21265,10 +21497,11 @@
   "selected": true,
   "source": "pubmed",
   "status": "scored",
-  "summary_en": "Using an immunocompetent mouse platform, this study reports that the efficacy of trastuzumab deruxtecan depends not only on its cytotoxic payload but also on immune remodeling and tumor-intrinsic STING signaling. The treatment raised T cell and dendritic cell infiltration, lowered immunosuppressive myeloid cells and generated lasting CD8+ T cell-dependent memory, while checkpoint blockade with PD-1, TIM-3 or LAG-3 boosted complete responses. Removing STING genetically weakened the drug's effect, and pharmacologic STING activation improved responses after a single combination dose. In a cohort of more than 500 metastatic breast cancer patients given antibody-drug conjugates that inhibit topoisomerase I, elevated STING1 in tumor tissue before treatment related to better outcomes.",
-  "summary_zh": "本研究利用免疫功能正常的小鼠平台报告，trastuzumab deruxtecan的疗效不仅取决于其细胞毒性载荷，还取决于免疫重塑和肿瘤内源性STING信号。该治疗提高了T细胞和树突状细胞浸润，降低了免疫抑制性髓系细胞，并产生了持久的CD8+ T细胞依赖性记忆，而使用PD-1、TIM-3或LAG-3进行checkpoint blockade则提高了完全缓解。基因去除STING削弱了该药物的作用，而药理学激活STING在单次联合给药后改善了应答。在一组超过500例接受抑制topoisomerase I的antibody-drug conjugates治疗的转移性乳腺癌患者中，治疗前肿瘤组织中STING1升高与更好的结局相关。",
+  "summary_checked": "corrected",
+  "summary_en": "Using an immunocompetent mouse platform, this study reports that the efficacy of trastuzumab deruxtecan depends not only on cytotoxic targeting but also on immune remodeling and tumor-intrinsic STING signaling. The treatment raised T cell and dendritic cell infiltration, lowered immunosuppressive myeloid cells and generated lasting CD8+ T cell-dependent memory, while checkpoint blockade with PD-1, TIM-3 or LAG-3 boosted complete responses. Removing STING genetically weakened the drug's effect, and pharmacologic STING activation improved responses after a single combination treatment. In a cohort of more than 500 metastatic breast cancer patients given antibody-drug conjugates that inhibit topoisomerase I, elevated STING1 in tumor tissue before treatment related to better outcomes.",
+  "summary_zh": "本研究利用免疫健全小鼠平台报告，trastuzumab deruxtecan的疗效不仅取决于细胞毒性靶向作用，还取决于免疫重塑和肿瘤固有STING信号。该治疗提高了T细胞和树突状细胞浸润，降低了免疫抑制性髓系细胞，并产生了持久的CD8+ T细胞依赖性记忆，而使用PD-1、TIM-3或LAG-3进行免疫检查点阻断则提高了完全应答。基因敲除STING削弱了该药物的效果，而药理学激活STING在单次联合治疗后改善了应答。在一个由500多名接受抑制拓扑异构酶I的抗体药物偶联物治疗的转移性乳腺癌患者组成的队列中，治疗前肿瘤组织STING1升高与更好的结局相关。",
   "title": "Immune Remodeling and Tumor-Intrinsic STING Signaling Shape Response to Trastuzumab Deruxtecan and Define Actionable Therapeutic Vulnerabilities.",
-  "title_zh": "免疫重塑与肿瘤内源性STING信号塑造对Trastuzumab Deruxtecan的应答并界定可干预的治疗脆弱性。",
+  "title_zh": "免疫重塑与肿瘤固有STING信号塑造对Trastuzumab Deruxtecan的应答并界定可干预的治疗弱点。",
   "tracks": [
    "resistance"
   ],
@@ -25661,6 +25894,41 @@
    "Review"
   ]
  },
+ "10.18632/oncoscience.677": {
+  "authors": [
+   "Kumar"
+  ],
+  "basis": "abstract",
+  "doi": "10.18632/oncoscience.677",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Oncoscience",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13919353",
+  "pmid": "43256509",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Narrative review of cancer-cell programmed cell death pathways; TME and immunotherapy mentioned only as background, not studied.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:55Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Programmed cell death pathways in cervical cancer: Cross-talk, HPV-mediated regulation, and therapeutic implications: A narrative review.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.2147/ijn.s649523": {
   "authors": [
    "Han",
@@ -26065,6 +26333,46 @@
   "title": "High AP3B1 Expression is Associated with Hepatocellular Carcinoma Progression and an Immunosuppressive Microenvironment.",
   "tracks": [
    "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.2147/jhc.s658541": {
+  "authors": [
+   "Bao",
+   "Long",
+   "Qiao",
+   "Shen",
+   "Li",
+   "Wu",
+   "Chen"
+  ],
+  "basis": "abstract",
+  "doi": "10.2147/jhc.s658541",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "J Hepatocell Carcinoma",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13918862",
+  "pmid": "43256316",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "CT radiomics prediction of response to a chemotherapy-lenvatinib-PD-1 regimen; TME is not studied and only inflammation indices are used as predictors.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:55Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Intratumoral and Peritumoral CT Radiomics for Predicting Early Response to FOLFOX-HAIC Plus Lenvatinib and a PD-1 Inhibitor in Unresectable Hepatocellular Carcinoma.",
+  "tracks": [
+   "resistance"
   ],
   "types": [
    "Journal Article"
@@ -29073,6 +29381,47 @@
    "Journal Article"
   ]
  },
+ "10.3389/fimmu.2026.1982797": {
+  "authors": [
+   "Shi",
+   "Gao",
+   "Yu",
+   "Li",
+   "Che"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.1982797",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13918302",
+  "pmid": "43255990",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Review explicitly addresses how TME stresses and barriers impair memory-like NK-cell immunotherapy, fitting resistance; no primary omics approach.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:57Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Memory-like NK cells in cancer immunotherapy: from epigenetic and metabolic reprogramming to clinical translation.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.3389/fimmu.2026.1987036": {
   "authors": [
    "Gao",
@@ -30468,6 +30817,48 @@
    "Review"
   ]
  },
+ "10.3389/fimmu.2026.2011848": {
+  "authors": [
+   "Song",
+   "Zhang",
+   "Zhang",
+   "Chen",
+   "Zhao",
+   "Han"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.2011848",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13918195",
+  "pmid": "43255983",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Narrative review of immune escape mechanisms and checkpoint blockade resistance in esophageal cancer, including stromal, vascular and myeloid barriers and combination strategies.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:54Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Immune escape and checkpoint blockade in esophageal cancer: from clinical evidence to a proposed mechanism-matched framework.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.3389/fimmu.2026.2012648": {
   "authors": [
    "Bouhelier",
@@ -31118,6 +31509,52 @@
   ],
   "types": [
    "Journal Article"
+  ]
+ },
+ "10.3389/fimmu.2026.2024435": {
+  "authors": [
+   "Yang",
+   "Zhang",
+   "Wang",
+   "Liu",
+   "Peng",
+   "Zhao",
+   "Lamichhane",
+   "Hu",
+   "Guo",
+   "Xu"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.2024435",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13918201",
+  "pmid": "43256004",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review examines neural remodeling of the tumor immune microenvironment and neural interventions combined with immunotherapy to modulate immune response.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:53Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Multilevel remodeling of sensory and sympathetic nerves in cancer and neural regulation of the tumor immune microenvironment.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
   ]
  },
  "10.3389/fimmu.2026.2026024": {
@@ -33210,6 +33647,48 @@
    "Journal Article"
   ]
  },
+ "10.3389/fonc.2026.2007753": {
+  "authors": [
+   "Xiong",
+   "Zhan",
+   "Liu",
+   "Wu",
+   "Lai",
+   "Jiang",
+   "Wan",
+   "Shao"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fonc.2026.2007753",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Front Oncol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13918512",
+  "pmid": "43256207",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review focuses on cancer-cell death pathways and polyphenols in OSCC; immune/TME aspects are only proposed or background, not an object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:53Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Polyphenol-mediated reprogramming of ferroptosis, pyroptosis, and autophagy crosstalk in oral squamous cell carcinoma.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.3389/fonc.2026.2008710": {
   "authors": [
    "Tao",
@@ -33662,6 +34141,43 @@
   "tracks": [
    "omics",
    "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.3389/fphar.2026.1999628": {
+  "authors": [
+   "Hu",
+   "Shi",
+   "Ding",
+   "Zhang"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fphar.2026.1999628",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "Front Pharmacol",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13918080",
+  "pmid": "43255943",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Focus is a cancer-cell mitoxyperilysis gene risk score and prognosis; TME and single-cell analyses only locate genes of interest in cell types and correlate immune features.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:53Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Integrative transcriptomic, single-cell, and explainable machine learning analyses identify mitoxyperilysis-related stress-immune features in melanoma.",
+  "tracks": [
+   "omics"
   ],
   "types": [
    "Journal Article"
@@ -35440,6 +35956,122 @@
    "Journal Article",
    "Review",
    "English Abstract"
+  ]
+ },
+ "10.3791/74237": {
+  "authors": [
+   "Zhong",
+   "Chen",
+   "Zhu",
+   "Wu",
+   "Huang",
+   "Fang",
+   "Guan"
+  ],
+  "basis": "abstract",
+  "doi": "10.3791/74237",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "J Vis Exp",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43257246",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Focuses on engineering CIK cells by LAP knockdown to enhance cytotoxicity; TME only background, no TME analysis or immunotherapy resistance mechanism.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:55Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Targeting Latency-Associated Peptide Enhances the Antitumor Activity of Cytokine-Induced Killer Cells Against Colorectal Cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Video-Audio Media"
+  ]
+ },
+ "10.3791/75781": {
+  "authors": [
+   "Guofeng",
+   "Huiling"
+  ],
+  "basis": "abstract",
+  "doi": "10.3791/75781",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "J Vis Exp",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43257424",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Review focuses on necroptosis and pyroptosis signaling; TME remodeling and immunotherapy are discussed only as broader contextual aspects, not as the central object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:54Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "RIPK1/RIPK3/MLKL-Driven Necroptosis and NLRP3/Caspase-1-Mediated Pyroptosis in Tumor Progression and Therapeutic Response.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Video-Audio Media",
+   "Review"
+  ]
+ },
+ "10.3791/76204": {
+  "authors": [
+   "Sun",
+   "Zhang",
+   "Wang",
+   "Li"
+  ],
+  "basis": "abstract",
+  "doi": "10.3791/76204",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-30",
+  "has_abstract": true,
+  "journal": "J Vis Exp",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43257463",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Main focus is OGT expression and prognosis; TME evidence is only a side-step localization of OGT to CAFs, not a TME study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-30T17:43:54Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Expression and Prognostic Significance of O-Linked N-Acetylglucosamine Transferase in Head and Neck Squamous Cell Carcinoma.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Video-Audio Media"
   ]
  },
  "10.3892/br.2026.2231": {
