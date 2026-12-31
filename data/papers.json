@@ -1,4 +1,141 @@
 {
+ "10.1001/jamaoncol.2026.5587": {
+  "authors": [
+   "Saj",
+   "Cammarota",
+   "Bozorgui",
+   "Paolucci",
+   "Kong",
+   "Xiao",
+   "Nguyen",
+   "Kimana",
+   "Martinus",
+   "Beaudry",
+   "Grant",
+   "Knox",
+   "Shah",
+   "David",
+   "Szklaruk",
+   "Lee",
+   "Pant",
+   "Balsano",
+   "Salani",
+   "Vivaldi",
+   "Rimini",
+   "Fornaro",
+   "Casadei-Gardini",
+   "Lleo",
+   "Lazar",
+   "Kwong",
+   "Duda",
+   "Korkut",
+   "Goswami",
+   "Rimassa",
+   "Javle"
+  ],
+  "basis": "abstract",
+  "doi": "10.1001/jamaoncol.2026.5587",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "JAMA Oncol",
+  "kind": "original",
+  "labels": [
+   "clinical"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43257604",
+  "reasons_zh": {
+   "clinical": "该研究自身的两个患者队列（MDACC和意大利登记队列，n=900）及其总生存期结局直接支持BMI/ICI关联。",
+   "human_functional": "900例患者的MDACC和意大利队列及肿瘤RNA-seq、空间蛋白质组学和基因组学数据提供了人体材料，但未描述扰动实验；分析均为相关性分析。",
+   "new_finding": "将已知的肥胖-ICI关联扩展到晚期iCCA，并增加了基因组学和免疫丰富TME的相关特征，但报告的是关联而非新证实的机制。",
+   "reusable": "未说明：未提供基因组学、RNA测序或空间蛋白质组学数据的存放、登录号、存储库或链接。"
+  },
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Cohort study links TME immune features and fat distribution to ICI survival outcomes in iCCA, supporting immunotherapy response biomarker analysis.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 4,
+  "scored_at": "2026-12-31T13:17:23Z",
+  "scores": {
+   "mean": {
+    "clinical": 2,
+    "human_functional": 1,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:16:31Z",
+     "clinical": {
+      "reason": "Two of the study's own patient cohorts (MDACC and Italian registry, n=900) with overall survival outcomes directly support the BMI/ICI association.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "900-patient MDACC and Italian cohorts with tumour RNA-seq, spatial proteomics and genomic data provide human material, but no perturbation experiment is described; analyses are correlative.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Extends the known obesity-ICI association to advanced iCCA and adds genomic and immune-rich TME correlates, but reports associations rather than a newly demonstrated mechanism.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no data deposition, accession number, repository or link for the genomic, RNA sequencing or spatial proteomics data is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 4
+    },
+    {
+     "at": "2026-12-31T13:16:36Z",
+     "clinical": {
+      "reason": "Two independent patient cohorts (MDACC n=621; Italian n=279) with overall survival and first-line ICI treatment outcomes are analysed.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "Human tumor genomic, RNA-seq and spatial proteomics data are analysed, but no perturbation experiment (knockout, knockdown, blockade, or co-culture) is described.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Extends the known obesity–ICI survival association to advanced iCCA and adds genomic/TME correlates and visceral fat distribution, without establishing a clearly new mechanism.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no repository, accession number, or data-availability statement is provided for the cohort, genomic, RNA-seq, or spatial proteomics data.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 4
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "pubmed",
+  "status": "scored",
+  "summary_checked": "ok",
+  "summary_en": "In this retrospective multicenter study of 900 patients with advanced intrahepatic cholangiocarcinoma, obesity was associated with longer median overall survival among ICI-treated patients in the MDACC cohort (n = 265; 31.6 vs 19.2 months), and overweight with longer survival in the Italian cohort (n = 80; 33 vs 12 months); obesity remained independently associated with improved OS (HR, 0.68). High-BMI tumors showed fewer FGFR2 and KRAS alterations and more CDKN2A, CDKN2B, PBRM1 and NRAS alterations. RNA sequencing and spatial proteomics indicated obesity-associated tumors were immune rich but functionally impaired, and a higher visceral to subcutaneous fat ratio was associated with worse OS (HR, 1.32). These findings suggest BMI and CT-derived fat metrics as candidate ICI biomarkers requiring prospective evaluation.",
+  "summary_zh": "在这项纳入900例晚期肝内胆管癌患者的回顾性多中心研究中，肥胖与接受ICI治疗的患者中位总生存期延长相关（MDACC队列，n = 265；31.6 vs 19.2个月），超重与意大利队列生存期延长相关（n = 80；33 vs 12个月）；肥胖仍与OS改善独立相关（HR，0.68）。高BMI肿瘤中FGFR2和KRAS改变较少，而CDKN2A、CDKN2B、PBRM1和NRAS改变较多。RNA测序和空间蛋白质组学提示，肥胖相关肿瘤免疫丰富但功能受损，且内脏脂肪与皮下脂肪比值较高与OS较差相关（HR，1.32）。这些发现提示BMI和CT衍生的脂肪指标可作为候选ICI生物标志物，但需前瞻性评估。",
+  "title": "Body Mass Index, Fat Distribution, and Immunotherapy Outcomes in Intrahepatic Cholangiocarcinoma.",
+  "title_zh": "体重指数、脂肪分布与肝内胆管癌免疫治疗结局。",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1002/acn3.70599": {
   "authors": [
    "Cheng",
@@ -3380,6 +3517,48 @@
    "Journal Article"
   ]
  },
+ "10.1002/smll.77418": {
+  "authors": [
+   "Xu",
+   "Wu",
+   "Jiang",
+   "Wen",
+   "Xiao",
+   "Jin",
+   "Bian",
+   "Chen",
+   "Chen"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/smll.77418",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Small",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43259561",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Nanoparticle therapy triggered by acidic TME and STING activation; no TME profiling, immunotherapy resistance mechanism, or single-cell/spatial profiling.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:06Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "A Dual-Responsive MnS Nanoplatform Enables Spatiotemporally Controlled Gas-Immune Synergistic Therapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1002/wsbm.70031": {
   "authors": [
    "Tuo",
@@ -5715,6 +5894,46 @@
    "Review"
   ]
  },
+ "10.1016/j.bbcan.2026.189771": {
+  "authors": [
+   "Malik",
+   "Mikołajczuk",
+   "Kłopotowska",
+   "Bajor"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.bbcan.2026.189771",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Biochim Biophys Acta Rev Cancer",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258838",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review examining glioma-associated macrophages in the glioblastoma TME as targets to improve CAR-T therapy responses.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:25Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Beyond tumor targeting: Exploiting glioma-associated macrophages in CAR-T-cell therapy for glioblastoma.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.1016/j.bbrc.2026.155072": {
   "authors": [
    "Huang"
@@ -7374,20 +7593,109 @@
    "Weinberg",
    "McCarty"
   ],
+  "basis": "abstract",
   "doi": "10.1016/j.ccell.2026.12.003",
   "entered": "2026-12-30",
   "first_seen": "2026-12-30",
-  "has_abstract": false,
+  "has_abstract": true,
   "journal": "Cancer Cell",
+  "kind": "original",
+  "labels": [
+   "human_functional",
+   "new_finding"
+  ],
+  "model": "deepseek-flash",
   "pmcid": "",
-  "pmid": "",
-  "source": "crossref",
-  "status": "pending",
-  "title": "Spatially resolved blood-brain barrier stability states across gliomas and brain metastases",
+  "pmid": "43258547",
+  "reasons_zh": {
+   "clinical": "患者肿瘤转录组学将 BBB 稳定性状态与潜在的治疗可及性联系起来，但未说明临床结局、应答数据或试验样本。",
+   "human_functional": "整合了来自人类胶质瘤和脑转移瘤的单细胞及空间转录组学数据，且 VEGF-A 阻断在功能上将血管推向屏障特化表型，支持了 BBB 稳定性的论点。",
+   "new_finding": "定义了空间分辨的 BBB 稳定性状态，其中脑转移瘤汇聚于以 MFSD2A 缺失和 PLVAP 增加为标志的低稳定性内皮，这直接得到数据支持。",
+   "reusable": "未说明：摘要中未给出数据登录号、存储库或代码可用性。"
+  },
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Integrates single-cell and spatial transcriptomics to map tumor-associated vascular, pericyte and glial states in gliomas and metastases; no immunotherapy response study.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 4.5,
+  "scored_at": "2026-12-31T13:16:51Z",
+  "scores": {
+   "mean": {
+    "clinical": 0.5,
+    "human_functional": 2,
+    "new_finding": 2,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:16:35Z",
+     "clinical": {
+      "reason": "Patient tumor transcriptomics link BBB-stability states to potential therapeutic access, but no clinical outcomes, response data, or trial samples are stated.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Integrated single-cell and spatial transcriptomics from human gliomas and brain metastases, and VEGF-A blockade functionally shifted vessels toward a barrier-specialized phenotype, supporting the BBB-stability claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Defines spatially resolved BBB-stability states, with brain metastases converging on low-stability endothelium marked by MFSD2A loss and PLVAP gain, directly supported by the data.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no data accession, repository, or code availability is given in the abstract.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    },
+    {
+     "at": "2026-12-31T13:16:42Z",
+     "clinical": {
+      "reason": "Not stated: no patient clinical outcomes, trial samples, or biomarker validated against clinical response are reported; only therapeutic-access potential is mentioned.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Single-cell and spatial transcriptomics across human gliomas and brain metastases plus VEGF-A blockade shifting vessels toward a barrier-specialized state support the same neurovascular claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Defines a continuum of tumor-associated neurovascular states and a BBB stability axis, with metastasis-specific MFSD2A loss/PLVAP gain and heterogeneous glioblastoma barrier programs.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no data availability, accession number, repository or link is provided in the abstract.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 4
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "pubmed",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "This study combines single-cell and spatial transcriptomic data from glioblastoma, low-grade diffuse gliomas and brain metastases to map tumor-associated neurovascular states. Endothelial cells form a continuum from barrier-specialized to vascular-remodeling phenotypes, with matching pericyte and glial programs. Brain metastases share low-stability endothelium with reduced MFSD2A and increased PLVAP, while glioblastomas show heterogeneous retention of barrier-related programs within the same tumor; low-stability areas also had more plasma-protein extravasation. Vascular endothelial growth factor-A blockade temporarily pushed vessels toward a barrier-specialized state.",
+  "summary_zh": "本研究整合了胶质母细胞瘤、低级别弥漫性胶质瘤和脑转移瘤的单细胞及空间转录组数据，以绘制肿瘤相关神经血管状态图谱。内皮细胞形成从屏障特化到血管重塑表型的连续谱，并伴有相匹配的周细胞和胶质细胞程序。脑转移瘤共享低稳定性内皮，表现为 MFSD2A 降低和 PLVAP 升高，而胶质母细胞瘤在同一肿瘤内表现出屏障相关程序的异质性保留；低稳定性区域也有更多的血浆蛋白外渗。血管内皮生长因子-A 阻断暂时将血管推向屏障特化状态。",
+  "title": "Spatially resolved blood-brain barrier stability states across gliomas and brain metastases.",
+  "title_zh": "跨胶质瘤和脑转移瘤的空间分辨血脑屏障稳定性状态。",
   "tracks": [
    "omics"
   ],
-  "types": []
+  "types": [
+   "Journal Article"
+  ]
  },
  "10.1016/j.cell.2026.11.014": {
   "authors": [
@@ -8412,7 +8720,7 @@
   "scored_at": "2026-12-24T18:47:50Z",
   "source": "pubmed",
   "status": "irrelevant",
-  "title": "Remodeling the Colorectal Cancer Stroma: CAF Heterogeneity, Exosomal Resistance Networks, and Phytotherapy.",
+  "title": "Remodeling the colorectal cancer stroma: CAF heterogeneity, exosomal resistance networks and phytotherapy.",
   "tracks": [
    "omics"
   ],
@@ -8464,6 +8772,112 @@
    "Review"
   ]
  },
+ "10.1016/j.critrevonc.2026.105807": {
+  "authors": [
+   "Parola",
+   "De Santo",
+   "von Arx",
+   "Buonaiuto",
+   "Viggiani",
+   "Di Monda",
+   "Calabrese",
+   "Verrazzo",
+   "Martinelli",
+   "Di Rienzo",
+   "Calderaio",
+   "Tafuro",
+   "Di Lauro",
+   "Trovato",
+   "Di Rella",
+   "Cianniello",
+   "Pensabene",
+   "Pacilio",
+   "Cerillo",
+   "Nuzzo",
+   "Tafuti",
+   "Cirillo",
+   "Caputo",
+   "Buono",
+   "Pagliuca",
+   "De Angelis",
+   "De Laurentiis"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.critrevonc.2026.105807",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Crit Rev Oncol Hematol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258801",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Review of how ESR1 mutations reshape immune microenvironment and immune escape, with mutation-directed immunotherapies; abstract-level evidence only.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:25Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "From Hormone Receptors to Immune Signaling: The Multifaceted Impact of ESR1 Mutations in Breast Cancer.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.critrevonc.2026.105808": {
+  "authors": [
+   "Huang",
+   "Ren",
+   "Xia",
+   "Li",
+   "Huang",
+   "Gou",
+   "Wu"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.critrevonc.2026.105808",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Crit Rev Oncol Hematol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258802",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review examining how intratumoral PD-1+ Tregs and immune microenvironment mechanisms shape nivolumab resistance in ccRCC.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:24Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Intratumoral PD-1⁺ regulatory T cells and nivolumab resistance in clear cell renal cell carcinoma: clinical associations, candidate mechanisms, and translational prospects.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.1016/j.ctarc.2026.101611": {
   "authors": [
    "Oriquat",
@@ -8500,6 +8914,46 @@
   "source": "pubmed",
   "status": "unscored",
   "title": "Tumor-derived extracellular vesicles as signaling hubs of CAR-T-cell resistance in solid tumors.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.ctrv.2026.103279": {
+  "authors": [
+   "Fang",
+   "Lin",
+   "Wang",
+   "Li"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.ctrv.2026.103279",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Cancer Treat Rev",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258189",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review integrates myeloid TME mechanisms and clinical trials to examine resistance to immune checkpoint blockade and biomarker strategies.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:23Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Myeloid-targeted Cancer Immunotherapy: Clinical Development and Biomarkers.",
   "tracks": [
    "resistance"
   ],
@@ -9493,6 +9947,114 @@
    "Journal Article"
   ]
  },
+ "10.1016/j.jare.2026.12.023": {
+  "authors": [
+   "Deng",
+   "Li",
+   "Sun",
+   "Lei",
+   "Sun",
+   "Zhang",
+   "Li",
+   "Wang",
+   "Zhao",
+   "Yin",
+   "Gao",
+   "Wang",
+   "Fan",
+   "Tan"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.jare.2026.12.023",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "J Adv Res",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258831",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Delivery of PD-L1 CRISPRi knockdown plus JQ1 overcomes immune resistance, with immune profiling (CTL infiltration, Tregs, macrophages) in TNBC models.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 2,
+  "scored_at": "2026-12-31T13:16:21Z",
+  "scores": {
+   "mean": {
+    "clinical": 0,
+    "human_functional": 1,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:16:16Z",
+     "clinical": {
+      "reason": "Only mouse 4T1 and EMT6 tumor models are reported; no patient cohort, clinical outcomes or clinical-stage drug testing is stated.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Functional perturbation is shown in 4T1 and EMT6 models, but no primary human tumor tissue or patient-derived material is stated.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Combines known PD-L1 CRISPRi blockade with BET inhibitor JQ1 in a new CD-PBAE polyplex; no new cell state or mechanism beyond this combination is shown.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession number, repository or link for the polyplex data or methods is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 2
+    },
+    {
+     "at": "2026-12-31T13:16:21Z",
+     "clinical": {
+      "reason": "Not stated: no patient cohort, clinical outcomes, or clinical-stage drug; efficacy is only in 4T1 and EMT6 mouse tumor models.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated: human samples; functional validation uses CRISPRi PD-L1 knockdown and JQ1 delivery only in 4T1 and EMT6 mouse tumor models and cells.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Combines CRISPRi PD-L1 blockade with BET inhibitor JQ1 in a new CD-PBAE polyplex, extending known checkpoint and metabolic mechanisms rather than defining a new cell state.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository, or link is given for the polyplex, CRISPR construct, or datasets, so reuse is not enabled.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 2
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "pubmed",
+  "status": "scored",
+  "title": "In situ programmed death-ligand 1 reprogramming combined with BET inhibitor JQ1 for synergistically remodeling tumor immune microenvironment and metabolism.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1016/j.jcmgh.2026.101946": {
   "authors": [
    "Vazquez",
@@ -9655,6 +10217,158 @@
   "types": [
    "Journal Article",
    "Review"
+  ]
+ },
+ "10.1016/j.jtho.2026.106477": {
+  "authors": [
+   "Núñez-Buiza",
+   "Gracia",
+   "Garrido-Martín",
+   "Nadeem",
+   "Rosado",
+   "Gómez-Sánchez",
+   "Otano",
+   "Carrizo",
+   "Khoroz",
+   "Gutiérrez",
+   "Ramos-Paradas",
+   "Rodríguez",
+   "Moreno",
+   "Solorzano",
+   "Zugazagoitia",
+   "Molero-Abraham",
+   "Andradas",
+   "Peressini",
+   "Dieu-Nosjean",
+   "Panouillot",
+   "Nadal",
+   "Molina-Pinelo",
+   "Bernabé",
+   "Megyesfalvi",
+   "Dome",
+   "Guimarães",
+   "Souto-Moura",
+   "Machado",
+   "Servat",
+   "Esteban",
+   "Ibañez de Cáceres",
+   "Piris",
+   "Montuenga",
+   "Gil-Bazo",
+   "Ríos",
+   "Prieto",
+   "Conde",
+   "Provencio",
+   "Pérez",
+   "Romero-Laorden",
+   "Colomer",
+   "Malumbres",
+   "Ucero",
+   "Paz-Ares"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.jtho.2026.106477",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "J Thorac Oncol",
+  "kind": "original",
+  "labels": [
+   "new_finding",
+   "clinical"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258688",
+  "reasons_zh": {
+   "clinical": "自有117例切除患者肿瘤队列及总生存结局，以及IMpower133试验分析，将TLS评分与atezolizumab获益相关联。",
+   "human_functional": "对117例切除的人SCLC原发肿瘤进行了转录组分析、免疫表型分析和空间评估，但未描述扰动实验。",
+   "new_finding": "报告了三级淋巴结构（据称此前未在SCLC中研究过），其与CXCL13/CXCR5激活和生存相关，并有空间免疫聚集物和RNA TLS评分作为支持。",
+   "reusable": "未说明：描述了基于RNA的TLS评分，但未给出登录号、存储库或可用性链接。"
+  },
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies immune/TLS spatial composition in SCLC and links TLS score to atezolizumab benefit using integrative transcriptomic, immunophenotypic and spatial profiling.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics",
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 4.5,
+  "scored_at": "2026-12-31T13:16:33Z",
+  "scores": {
+   "mean": {
+    "clinical": 2,
+    "human_functional": 1,
+    "new_finding": 1.5,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:16:16Z",
+     "clinical": {
+      "reason": "Own cohort of 117 resected patient tumors with overall survival outcomes, plus IMpower133 trial analyses linking TLS scores to atezolizumab benefit.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "117 resected human SCLC primary tumors profiled transcriptomically, immunophenotyped and spatially assessed, but no perturbation experiment is described.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports tertiary lymphoid structures, stated as not previously studied in SCLC, linked to CXCL13/CXCR5 activation and survival, supported by spatial immune aggregates and an RNA TLS score.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: the RNA-based TLS score is described but no accession number, repository or availability link is given.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    },
+    {
+     "at": "2026-12-31T13:16:22Z",
+     "clinical": {
+      "reason": "The study's own 117 resected SCLC tumors had overall survival outcomes, and the TLS score associated with survival; IMpower133 analysis also suggested atezolizumab benefit.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "117 resected primary human SCLC tumors were profiled, but no perturbation experiment (knockout, blockade, co-culture) tested a proposed factor's effect.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "TLS and the CXCL13/CXCR5 axis are known in other cancers; this extends them to SCLC and links an immune subgroup to survival.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link is given for the 117-tumor dataset or the RNA-based TLS score.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 4
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "pubmed",
+  "status": "scored",
+  "summary_checked": "ok",
+  "summary_en": "Integrative multiomic analysis of 117 resected SCLC primary tumors, combining transcriptomic profiling, immunophenotyping and spatial assessment, separated most tumors into two immune groups independent of neuroendocrine features. The highly immunogenic group, enriched in T cells, B cells and memory lymphocytes, showed better overall survival than the poorly immunogenic group (HR = 4.9; 95% CI: 1.9-13; p < 0.001). Tertiary lymphoid structures were tied to CXCL13/CXCR5 axis activation and favourable outcomes, and an RNA-based TLS score was associated with improved survival in limited-stage SCLC; IMpower133 analyses suggested greater atezolizumab benefit in TLS-high extensive-stage SCLC. The authors call for further investigation of the score as an immunotherapy biomarker.",
+  "summary_zh": "对117例切除的SCLC原发肿瘤进行整合多组学分析，结合转录组分析、免疫表型分析和空间评估，将大多数肿瘤划分为两个独立于神经内分泌特征的免疫组。高免疫原性组富集T细胞、B细胞和记忆淋巴细胞，其总生存期优于低免疫原性组（HR = 4.9；95% CI: 1.9-13；p < 0.001）。三级淋巴结构与CXCL13/CXCR5轴激活和良好结局相关，且基于RNA的TLS评分与局限期SCLC的生存改善相关；IMpower133分析提示，TLS高的广泛期SCLC从atezolizumab中获益更大。作者呼吁进一步研究该评分作为免疫治疗生物标志物。",
+  "title": "Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis.",
+  "title_zh": "基于免疫的局限期小细胞肺癌分类识别出一个具有三级淋巴结构且预后较好的患者亚组。",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
   ]
  },
  "10.1016/j.jtocrr.2026.101100": {
@@ -10546,6 +11260,135 @@
    "Journal Article"
   ]
  },
+ "10.1016/j.oraloncology.2026.108299": {
+  "authors": [
+   "Wang",
+   "Guo",
+   "Liu",
+   "Cao",
+   "Li",
+   "Xiao",
+   "Luo",
+   "Zhang",
+   "Zhou",
+   "Yu",
+   "Wu",
+   "Liu",
+   "Bu"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.oraloncology.2026.108299",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Oral Oncol",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258523",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Integrative single-cell RNA-seq analysis comparing immune and stromal composition across head and neck cancer subsites, with cell-cell crosstalk; TME is a main object of study.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 3,
+  "scored_at": "2026-12-31T13:16:32Z",
+  "scores": {
+   "mean": {
+    "clinical": 0.667,
+    "human_functional": 1,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:16:25Z",
+     "clinical": {
+      "reason": "The EMT subcluster is associated with poor prognosis in HNSCC, but no own patient cohort with clinical outcomes or validated biomarker is described.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Single-cell data from patient primary tumours and metastatic lymph nodes are analysed, but no perturbation, blockade or depletion experiment provides functional validation.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Site-specific EMT, differentiation and ferroptosis-resistance programmes, plus a predicted TWIST2 EMT subcluster, extend HNSCC heterogeneity but remain computational associations.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no data accession, repository link or reusable method is provided for the new single-cell analysis.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    },
+    {
+     "at": "2026-12-31T13:16:28Z",
+     "clinical": {
+      "reason": "Not stated: the prognostic association in HNSCC is based on public data only, with no own patient cohort, clinical outcomes or trial samples described.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Re-analysed patient-derived single-cell RNA sequencing data across primary tumours and metastatic lymph nodes, but no perturbation experiment; TWIST2 regulon activity and MIF-CD74/CD44 crosstalk are only computationally predicted.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports site-specific differences (OC EMT-high, OPC differentiation, HPC/LAC ferroptosis resistance, OC stroma-rich, HPC/LAC cold) and a TWIST2-associated EMT subcluster, but all are descriptive associations without experimental support.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for the integrated dataset or analysis code; the work only re-analyses existing single-cell datasets.",
+      "score": 0
+     },
+     "signature_only": true,
+     "total": 0
+    },
+    {
+     "at": "2026-12-31T13:16:32Z",
+     "clinical": {
+      "reason": "Prognostic association of the EMT-related subcluster is reported, but no patient cohort with clinical outcomes or trial samples is described as the study's own.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Uses human single-cell RNA-seq from primary tumors and metastatic lymph nodes, but only computational inference (regulon activity, predicted crosstalk) with no perturbation experiment.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports site-specific EMT, differentiation and ferroptosis-resistance programs plus a TWIST2 regulon subcluster linked to prognosis; descriptive extensions of known states without mechanistic validation.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession number, repository or link for the single-cell data or analysis code is provided in the text.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "pubmed",
+  "status": "scored",
+  "title": "Integrative single-cell transcriptomic profiling decodes anatomic heterogeneity across primary tumors and metastatic lymph nodes in head and neck cancer.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1016/j.oraloncology.2026.108300": {
   "authors": [
    "Jung",
@@ -10851,6 +11694,45 @@
   "status": "unscored",
   "title": "Tissue-resident memory CD8+ T cells in antitumor immunity: Tissue-specific heterogeneity, systemic physiological regulation, and therapeutic implications.",
   "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1016/j.prp.2026.156794": {
+  "authors": [
+   "Ekambaram",
+   "Nandakumar",
+   "Murugathirumal",
+   "Elumalai"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.prp.2026.156794",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Pathol Res Pract",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258254",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review of cancer-cell death pathway plasticity; TME cells not studied, with immunotherapy and single-cell/spatial methods only mentioned in passing.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:09Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Molecular plasticity of programmed cell death in cancer: Pathway crosstalk, PANoptosis, and therapeutic resistance.",
+  "tracks": [
+   "omics",
    "resistance"
   ],
   "types": [
@@ -11199,6 +12081,107 @@
    "Journal Article"
   ]
  },
+ "10.1016/j.tranon.2026.103157": {
+  "authors": [
+   "Mao",
+   "Zhang",
+   "Feng",
+   "Xiang",
+   "Wu",
+   "Chen",
+   "Fang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.tranon.2026.103157",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Transl Oncol",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258495",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Single-cell transcriptomics profiles immune populations and neutrophil modules, directly examining immune composition in colorectal tumors.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 2,
+  "scored_at": "2026-12-31T13:16:24Z",
+  "scores": {
+   "mean": {
+    "clinical": 0,
+    "human_functional": 1,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:16:16Z",
+     "clinical": {
+      "reason": "Not stated: no patient cohort, clinical outcomes, or survival/response association described; only a proposed subgroup nominated for future clinical evaluation.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "CRC cell lines with S100A8 overexpression show functional EMT/glycolysis changes, but the human origin of single-cell data is not stated and experiments test tumor-cell-intrinsic S100A8, a different claim.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Extends known S100A8/A9 alarmin-glycolysis/EMT axis by linking neutrophil modules to tumor-cell-intrinsic S100A8 effects on HIF-1α, NF-κB and glycolysis; no clearly new state or mechanism.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession number, repository or link provided for the single-cell, bulk or co-expression datasets; only the abstract is available.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 2
+    },
+    {
+     "at": "2026-12-31T13:16:24Z",
+     "clinical": {
+      "reason": "Not stated: no patient cohort, clinical outcome, trial sample or validated biomarker is reported; the subgroup is only nominated for future evaluation.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated: human patient samples; only CRC cell-line S100A8 overexpression with scratch, EMT and glycolysis assays provides functional validation.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "S100A8 overexpression in CRC cell lines links alarmin expression to EMT and glycolysis, an incremental extension rather than a clearly new cell state or mechanism.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository, link or new reusable method is provided for the single-cell, WGCNA or CIBERSORT data.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 2
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "pubmed",
+  "status": "scored",
+  "title": "Inflammatory metabolic reprogramming and immune microenvironment remodeling in colorectal cancer: integrated single-cell transcriptomics, neutrophil co-expression network analysis, and S100A8-driven glycolytic characterization.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1016/j.tranon.2026.103158": {
   "authors": [
    "Saidak",
@@ -11320,7 +12303,7 @@
    "new_finding"
   ],
   "model": "deepseek-v4-pro",
-  "pmcid": "",
+  "pmcid": "PMC13926167",
   "pmid": "43211263",
   "relevance": {
    "confidence": "medium",
@@ -11568,7 +12551,7 @@
   "journal": "Transl Oncol",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13926179",
   "pmid": "43216480",
   "relevance": {
    "confidence": "high",
@@ -11719,6 +12702,45 @@
   "source": "pubmed",
   "status": "irrelevant",
   "title": "Integrated characterization of FBXL6 reveals a cell-cycle- and DNA damage response-associated breast cancer phenotype with prognostic and therapeutic relevance.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
+ "10.1016/j.tranon.2026.103187": {
+  "authors": [
+   "Pan",
+   "Liao",
+   "Lu",
+   "Zeng",
+   "Liu",
+   "Zhang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.tranon.2026.103187",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Transl Oncol",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258494",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Focus is radioresistance genes in tumor cells; single-cell neutrophil profiling is supportive, and radiotherapy resistance does not meet the immunotherapy resistance criterion.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:08Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Integrated transcriptomic and single-cell analysis of INHBA and EREG in cervical cancer radioresistance.",
   "tracks": [
    "omics"
   ],
@@ -17510,6 +18532,46 @@
    "Journal Article"
   ]
  },
+ "10.1111/jcmm.71506": {
+  "authors": [
+   "Zhou",
+   "Lv",
+   "Ruan",
+   "Wang",
+   "Lei",
+   "Xu",
+   "Wang"
+  ],
+  "basis": "abstract",
+  "doi": "10.1111/jcmm.71506",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "J Cell Mol Med",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43259211",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Focus is a mitochondrial oxidative stress gene score in melanoma cells; immune infiltration and single-cell data are ancillary, not TME object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:07Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Single-Cell and Transcriptomic Analysis Reveal and Validate the Crosstalk Between SOD2 and Mitochondrial Oxidative Stress Characteristics in Cutaneous Melanoma Progression.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.1111/jgh.70910": {
   "authors": [
    "Zhang",
@@ -17609,6 +18671,43 @@
   ],
   "types": [
    "Journal Article"
+  ]
+ },
+ "10.1111/jne.70375": {
+  "authors": [
+   "Avallone",
+   "Dalle Nogare",
+   "Occhi"
+  ],
+  "basis": "abstract",
+  "doi": "10.1111/jne.70375",
+  "entered": "2026-12-30",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "J Neuroendocrinol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43258908",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Review focused on tumor-intrinsic transcriptomic classification of GH-PitNETs; TME niches mentioned only briefly, with no immunotherapy or TME-focused analysis.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:06Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Transcriptomic landscape of growth hormone-secreting pituitary neuroendocrine tumors: From bulk analysis to single-cell and spatial approaches.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
   ]
  },
  "10.1111/sji.70186": {
@@ -19588,6 +20687,50 @@
    "Journal Article"
   ]
  },
+ "10.1136/jitc-2026-016159": {
+  "authors": [
+   "Peluso",
+   "Yakhshi Tafti",
+   "Le",
+   "Lu",
+   "Kao",
+   "Kimbrell",
+   "Olay",
+   "Huang",
+   "Drakaki",
+   "Hugo",
+   "Angell",
+   "Lechner"
+  ],
+  "basis": "abstract",
+  "doi": "10.1136/jitc-2026-016159",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Journal for ImmunoTherapy of Cancer",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies immune-related thyroiditis and autoimmune infiltrates, not non-malignant cells within tumors or tumor immune composition.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:04Z",
+  "source": "crossref",
+  "status": "irrelevant",
+  "title": "Enhanced T follicular and peripheral helper responses and tertiary lymphoid structure programs drive increased toxicity in dual checkpoint immunotherapy",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": []
+ },
  "10.1136/jitc-2026-016240": {
   "authors": [
    "Garitaonaindía",
@@ -19784,7 +20927,7 @@
   "journal": "J Immunother Cancer",
   "kind": "original",
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13925976",
   "pmid": "43241116",
   "relevance": {
    "confidence": "high",
@@ -19854,7 +20997,7 @@
    "new_finding"
   ],
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13925894",
   "pmid": "43254397",
   "relevance": {
    "confidence": "high",
@@ -19995,11 +21138,11 @@
   "entered": "2026-12-30",
   "first_seen": "2026-12-30",
   "has_abstract": true,
-  "journal": "Journal for ImmunoTherapy of Cancer",
+  "journal": "J Immunother Cancer",
   "kind": "review",
   "model": "deepseek-flash",
   "pmcid": "",
-  "pmid": "",
+  "pmid": "43258941",
   "relevance": {
    "confidence": "medium",
    "kind": "review",
@@ -20010,11 +21153,13 @@
   },
   "rules_version": "3",
   "scored_at": "2026-12-30T12:58:02Z",
-  "source": "crossref",
+  "source": "pubmed",
   "status": "irrelevant",
-  "title": "Exosomes as programmable immuno-nanoplatforms for cancer vaccines: bridging biological complexity and clinical translation",
+  "title": "Exosomes as programmable immuno-nanoplatforms for cancer vaccines: bridging biological complexity and clinical translation.",
   "tracks": [],
-  "types": []
+  "types": [
+   "Journal Article"
+  ]
  },
  "10.1136/jitc-2026-016432": {
   "authors": [
@@ -20168,6 +21313,222 @@
    "Systematic Review"
   ]
  },
+ "10.1136/jitc-2026-016742": {
+  "authors": [
+   "Lu",
+   "Liu",
+   "Xia",
+   "Zhang",
+   "Ren",
+   "Shi",
+   "Zhang",
+   "Xu",
+   "Li"
+  ],
+  "basis": "abstract",
+  "doi": "10.1136/jitc-2026-016742",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Journal for ImmunoTherapy of Cancer",
+  "kind": "original",
+  "labels": [
+   "human_functional",
+   "new_finding",
+   "clinical"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "reasons_zh": {
+   "clinical": "FUT8 表达在扩大的 HPV(+) OPSCC 患者队列中得到验证，且与晚期肿瘤分期相关，但未说明生存等结局。",
+   "human_functional": "分析了患者来源的临床标本/队列，抑制 FUT8 增强了 CD8+ T 细胞介导的肿瘤杀伤并逆转了免疫抑制性 T 细胞表型，支持了相同的免疫逃逸说法。",
+   "new_finding": "该论文报道了 FUT8–B7-H3–Treg 生态位以及 FUT8 介导的核心岩藻糖基化调控 B7-H3 相关的免疫逃逸，免疫共沉淀/pull-down 相互作用数据和功能抑制数据支持这一具体机制。",
+   "reusable": "未说明：未提供多组学数据集或新建立方法的登录号、存储库或链接。"
+  },
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Abstract reports scRNA-seq and spatial transcriptomics showing FUT8/B7-H3 co-localization in Treg-enriched immunosuppressive niches and FUT8 inhibition enhancing CD8 T-cell killing.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics",
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 6,
+  "scored_at": "2026-12-31T13:16:29Z",
+  "scores": {
+   "mean": {
+    "clinical": 2,
+    "human_functional": 2,
+    "new_finding": 2,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:16:11Z",
+     "clinical": {
+      "reason": "FUT8 expression was validated in an extended cohort of HPV(+) OPSCC patients and correlated with advanced tumor stages, though outcomes such as survival are not stated.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "Patient-derived clinical specimens/cohort were analyzed and FUT8 inhibition enhanced CD8+ T-cell-mediated tumor killing and reversed immunosuppressive T-cell phenotype, supporting the same immune-evasion claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "The paper reports a FUT8–B7-H3–Treg niche and FUT8-mediated core fucosylation regulating B7-H3-linked immune evasion, with Co-IP/pull-down interaction and functional inhibition data supporting a specific mechanism.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no accession number, repository, or link for the multi-omics datasets or newly generated methods is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 6
+    },
+    {
+     "at": "2026-12-31T13:16:15Z",
+     "clinical": {
+      "reason": "FUT8 expression was validated in the study's own extended HPV(+) OPSCC patient cohort and correlated with advanced tumor stage.",
+      "score": 2
+     },
+     "human_functional": {
+      "reason": "Extended HPV(+) OPSCC patient cohort and clinical specimens plus functional FUT8 inhibition enhancing CD8 T-cell killing support the same immune-evasion claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Co-localized FUT8–CD276–Treg niche, endogenous FUT8–B7-H3 interaction, and functional core-fucosylation blockade support a new immunosuppressive mechanism.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no new dataset, accession, repository or method availability is provided in the abstract.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 6
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "crossref",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "Integrative bulk RNA sequencing, single-cell RNA sequencing and spatial transcriptomics identified the fucosyltransferase FUT8 as a tumor-enriched immune modulator positively associated with HPV oncogene expression in HPV(+) oropharyngeal squamous cell carcinoma. Its clinical relevance was validated in an extended patient cohort, where expression correlated with advanced tumor stages, and single-cell data localized FUT8 mainly to malignant epithelial cells. Transcriptomic and protein data linked FUT8 with B7-H3 (CD276), which co-localized with it in niches rich in regulatory T cells. Co-immunoprecipitation and GST pull-down supported an interaction between the two proteins, and functional assays showed that inhibiting FUT8-mediated core fucosylation enhanced CD8+ T-cell-mediated tumor killing.",
+  "summary_zh": "整合 bulk RNA 测序、单细胞 RNA 测序和空间转录组学鉴定出岩藻糖基转移酶 FUT8 是 HPV(+) 口咽鳞状细胞癌中的肿瘤富集免疫调控因子，且与 HPV 癌基因表达呈正相关。在扩大的患者队列中验证了其临床相关性，其表达与晚期肿瘤分期相关，单细胞数据显示 FUT8 主要定位于恶性上皮细胞。转录组和蛋白数据将 FUT8 与 B7-H3 (CD276) 联系起来，二者在富含调节性 T 细胞的生态位中共定位。免疫共沉淀和 GST pull-down 支持两种蛋白之间的相互作用，功能实验显示抑制 FUT8 介导的核心岩藻糖基化可增强 CD8+ T 细胞介导的肿瘤杀伤。",
+  "title": "Multi-omics analysis identified core fucosylation glycosyltransferase FUT8 as a key regulator linked to B7-H3-mediated immune evasion in HPV-positive oropharyngeal squamous cell carcinoma",
+  "title_zh": "多组学分析鉴定核心岩藻糖基转移酶 FUT8 是 HPV 阳性口咽鳞状细胞癌中与 B7-H3 介导的免疫逃逸相关的关键调控因子",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": []
+ },
+ "10.1136/jitc-2026-016759": {
+  "authors": [
+   "An",
+   "Kang",
+   "Choi"
+  ],
+  "basis": "abstract",
+  "doi": "10.1136/jitc-2026-016759",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Journal for ImmunoTherapy of Cancer",
+  "kind": "original",
+  "labels": [
+   "reusable"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Multi-omic ICB atlas identifies cancer and stromal cell states, including fibroblasts and TLS, linked to immunotherapy response and resistance.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics",
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 2.5,
+  "scored_at": "2026-12-31T13:16:07Z",
+  "scores": {
+   "mean": {
+    "clinical": 1,
+    "human_functional": 1,
+    "new_finding": 0.5,
+    "reusable": 2
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:16:04Z",
+     "clinical": {
+      "reason": "Cell states associated with ICB response/outcome are shown only in re-analysed public cohorts; no own patient cohort or trial samples.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Re-analyses public patient datasets (>10,000 ICB-treated samples) but reports only correlations, with no perturbation or functional experiment.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Describes HMG-high proliferative cancer state and CCL19+ fibroblasts linked to ICB outcome, TLS and TP53, but only as associations from atlas analysis.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "IRA10K compendium of multi-omic ICB data is publicly available for interactive visualization and download via a stated link.",
+      "score": 2
+     },
+     "signature_only": true,
+     "total": 3
+    },
+    {
+     "at": "2026-12-31T13:16:07Z",
+     "clinical": {
+      "reason": "Prognostic cell states linked to ICB response are derived only from re-analysed public treatment cohorts; no own patient cohort, trial sample or patient-level biomarker validation.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Re-analyses >10,000 public ICB-treated human tumor samples with outcomes, but only computational association analyses; no perturbation, blockade or co-culture experiment is stated.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports prognostic associations of HMG-high proliferative and CCL19+ fibroblast states (inverse links to TLS, cGAS-STING, TP53 mutations) without experimentally supported mechanism or new resistance model.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "The IRA10K compendium (genomes, transcriptomes, single-cell, spatial, proteomes) is openly available for visualization and download via a stated link.",
+      "score": 2
+     },
+     "signature_only": true,
+     "total": 2
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "crossref",
+  "status": "scored",
+  "title": "Multi-omic prognostic modeling of cancer and stromal cell states across over 10,000 checkpoint blockade treatment cases",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": []
+ },
  "10.1136/jitc-2026-016889": {
   "authors": [
    "Liao",
@@ -20248,7 +21609,7 @@
    "clinical"
   ],
   "model": "deepseek-flash",
-  "pmcid": "",
+  "pmcid": "PMC13925977",
   "pmid": "43251137",
   "reasons_zh": {
    "clinical": "未说明所分析的两个队列是本研究的自有队列还是公共队列；TLS丰度和成熟度仅与总生存期和放疗反应存在观察性关联。",
@@ -20497,6 +21858,38 @@
    "Clinical Trial, Phase I"
   ]
  },
+ "10.1136/jitc-2026-017211": {
+  "authors": [
+   "Tan"
+  ],
+  "basis": "abstract",
+  "doi": "10.1136/jitc-2026-017211",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Journal for ImmunoTherapy of Cancer",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "review",
+   "reason": "Proposes targeting intratumoral Treg CD39-mediated immunosuppression to remodel the TME and overcome immunotherapy resistance; a hypothesis/perspective without original data.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:00Z",
+  "source": "crossref",
+  "status": "unscored",
+  "title": "Context-selective systemic CD39 blockade to disrupt tumor-adapted regulatory T-cell immunosuppression",
+  "tracks": [],
+  "types": []
+ },
  "10.1136/jitc-2026-017423": {
   "authors": [
    "Leonard",
@@ -20562,6 +21955,42 @@
   "source": "pubmed",
   "status": "irrelevant",
   "title": "Instead of an \"original sin\" there is a charm in latent CMV infection for PD-(L)1 checkpoint immunotherapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.1155/bmri/4164464": {
+  "authors": [
+   "Yayeh",
+   "Temesgen"
+  ],
+  "basis": "abstract",
+  "doi": "10.1155/bmri/4164464",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "Biomed Res Int",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "43259376",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Broad narrative review of inflammation in carcinogenesis; TME discussed as one mechanism, with no focused TME study or immunotherapy-resistance/omics analysis.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:15:57Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Inflammation-Mediated Pathophysiology of Cancer Development and Tumor Progression.",
   "tracks": [
    "resistance"
   ],
@@ -36922,10 +38351,10 @@
  "10.64898/2026.12.12.773501": {
   "authors": [
    "Dyer",
-   "Schurch",
+   "Schürch",
    "Kadam",
    "Lotter",
-   "Durkee",
+   "Torcasso",
    "Pearson",
    "Michor"
   ],
@@ -37353,7 +38782,7 @@
   "scored_at": "2026-12-23T15:21:01Z",
   "source": "preprint",
   "status": "irrelevant",
-  "title": "P2X7R promotes solid tumor growth and immune evasion through PS externalization and macrophage polarization",
+  "title": "P2X7R promotes solid tumor growth and immune evasion through phosphatidylserine externalization and macrophage polarization",
   "tracks": [
    "omics"
   ],
@@ -37507,30 +38936,30 @@
  "10.64898/2026.12.16.774533": {
   "authors": [
    "Villar",
-   "De la Calle FABREGAT",
-   "ELSHAER",
-   "GARDET",
-   "MOREIRA",
+   "de la Calle Fabregat",
+   "Elshaer",
+   "Gardet",
+   "Moreira",
    "Li",
-   "MADRANGE",
-   "GONCALVES",
-   "MAISONNEUVE",
-   "CORNUOT",
-   "KLOECKNER",
-   "MARTIN",
-   "MULDER",
-   "PIRE",
-   "GUERIN",
-   "MUSSINI",
+   "Madrange",
+   "Gonçalves",
+   "Maisonneuve",
+   "Cornuot",
+   "Kloeckner",
+   "Martin",
+   "Mulder",
+   "Pire",
+   "Guerin",
+   "Mussini",
    "Berrebi",
-   "SILVIN",
-   "KHNEISSER",
-   "Chan",
-   "VALTEAU",
-   "BERLANGA",
-   "MINARD",
-   "PASQUALINI",
-   "GINHOUX"
+   "Silvin",
+   "Khneisser",
+   "Yen Chan",
+   "Valteau",
+   "Berlanga",
+   "Minard-Colin",
+   "Pasqualini",
+   "Ginhoux"
   ],
   "basis": "abstract",
   "doi": "10.64898/2026.12.16.774533",
@@ -37631,6 +39060,49 @@
   "title_zh": "巨噬细胞-成纤维细胞癌胚枢纽塑造高危神经母细胞瘤的免疫抑制性微环境",
   "tracks": [
    "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.16.774721": {
+  "authors": [
+   "Go",
+   "Kim",
+   "Nguyen",
+   "Kim",
+   "Kim",
+   "Shin",
+   "Lim",
+   "Hwang",
+   "Yoo",
+   "Yang"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.16.774721",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "TME is studied via MDSC suppression and trafficking, but no immunotherapy response/resistance or single-cell/spatial profiling; assay development only, so no section fits.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:16:00Z",
+  "source": "preprint",
+  "status": "irrelevant",
+  "title": "A quantitative MDSC infiltration assay in a colorectal cancer organoid-stromal microenvironment for immuno-oncology candidate evaluation",
+  "tracks": [
+   "resistance"
   ],
   "types": [
    "Preprint"
@@ -37755,6 +39227,41 @@
    "Preprint"
   ]
  },
+ "10.64898/2026.12.17.774745": {
+  "authors": [
+   "Djama",
+   "Apitalau"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.17.774745",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Methodological re-analysis of subset labelling and composition decomposition in macrophage scRNA-seq; TME cells appear only as markers/confounders, not as the object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:15:55Z",
+  "source": "preprint",
+  "status": "irrelevant",
+  "title": "How much composition explains depends on how the subset is labelled: marker specificity, label inversion and protocol in a pre-registered re-analysis of macrophage iron handling in human liver",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
  "10.64898/2026.12.17.774811": {
   "authors": [
    "Bjerg",
@@ -37789,6 +39296,124 @@
   "source": "preprint",
   "status": "irrelevant",
   "title": "Oncogenic MYC activity impairs plasmacytoid dendritic cell function across human cancers",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.17.774864": {
+  "authors": [
+   "Tigue",
+   "Chi",
+   "Chen",
+   "Loberg",
+   "Chen",
+   "Wu",
+   "Xu",
+   "Wahoski",
+   "Caroland",
+   "Shaddy",
+   "Netterville",
+   "Rohde",
+   "Solorzano",
+   "Bischoff",
+   "Baregamian",
+   "Belcher",
+   "Murphy",
+   "Choe",
+   "Wang",
+   "Huang",
+   "Kagohara",
+   "Lee",
+   "Sheng",
+   "Weiss"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.17.774864",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Uses scRNA-seq, multiplex imaging and spatial transcriptomics to map macrophage populations and interactions in the thyroid cancer microenvironment.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 3,
+  "scored_at": "2026-12-31T13:16:09Z",
+  "scores": {
+   "mean": {
+    "clinical": 1,
+    "human_functional": 1,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:15:59Z",
+     "clinical": {
+      "reason": "MARCO expression associated with progression-free survival in three bulk sequencing cohorts; no own patient cohort with outcomes or trial samples is stated.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Integrated single-cell atlas, multiplex immunofluorescence and Visium spatial transcriptomics of thyroid cancer tissue; no perturbation or functional experiment is described.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Defines four TAM populations and links SPP1+MARCO+ macrophages to necrotic borders and MARCO to outcome, extending known macrophage states rather than a new mechanism.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for the single-cell atlas, spatial data or other datasets is given.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    },
+    {
+     "at": "2026-12-31T13:16:09Z",
+     "clinical": {
+      "reason": "MARCO expression is associated with progression-free survival across three bulk cohorts, but the text does not state these are the study's own clinical cohorts.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Human thyroid tumor scRNA, multiplex IF and spatial samples are analysed, but no perturbation or functional validation experiment is described.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Defines four known-type TAM populations and spatial shifts in thyroid cancer, but MARCO is only linked to progression-free survival; no new mechanism is shown.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link is given for the scRNA atlas, spatial transcriptomics or immunofluorescence data.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "preprint",
+  "status": "scored",
+  "title": "Phenotypic and spatial mapping of macrophage populations in thyroid cancer identify an association between MARCO expression and outcome",
   "tracks": [
    "omics"
   ],
@@ -37935,6 +39560,855 @@
   "source": "preprint",
   "status": "scored",
   "title": "Remodeling the tumor dendritic cell compartment with FLT3L mRNA enhances therapeutic mRNA cancer vaccination",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.18.775249": {
+  "authors": [
+   "Pham",
+   "Huang",
+   "Jacques",
+   "Archasappawat",
+   "Liu",
+   "Siopack",
+   "Perez",
+   "Henriquez",
+   "Biffi",
+   "Garcia",
+   "Lee",
+   "Hwang"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.18.775249",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "labels": [
+   "new_finding"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Single-cell multiomic analyses are the main approach to study CAF activation and stromal plasticity in PDAC, making the TME an object of study.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 3,
+  "scored_at": "2026-12-31T13:16:03Z",
+  "scores": {
+   "mean": {
+    "clinical": 0,
+    "human_functional": 1,
+    "new_finding": 2,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:15:57Z",
+     "clinical": {
+      "reason": "Not stated: no patient cohort, clinical outcomes, trial samples, or clinical-stage drug testing are described.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated: human patient material is not described, though RUNX1/2 inhibition is a stated functional perturbation.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Single-cell multiomics supports epigenetic dynamics during inflammatory-to-myofibroblastic transition and identifies RUNX1/2 as master regulators of late-stage myofibroblast onset.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository, or link for the single-cell multiomic dataset or new methods is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    },
+    {
+     "at": "2026-12-31T13:16:03Z",
+     "clinical": {
+      "reason": "Not stated: no patient cohort with outcomes, clinical trial samples, or patient biomarker validation is described; findings are preclinical inhibition and pan-cancer analyses.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated that single-cell multiomic analyses used patient-derived tissue; RUNX1/2 inhibition attenuating desmoplasia and PDAC progression is functional validation.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "The paper reports single-cell multiomic evidence that epigenetic dynamics and RUNX1/2 control the inflammatory-to-myofibroblastic CAF transition, with RUNX1/2 inhibition affecting desmoplasia and progression.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for the single-cell multiomic data or methods is provided.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "preprint",
+  "status": "scored",
+  "title": "Epigenetic dynamics regulate the transition and activation of pancreatic cancer-associated fibroblasts",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.18.775275": {
+  "authors": [
+   "Xie",
+   "Zhu",
+   "Hu",
+   "Kim",
+   "Liu",
+   "Huang",
+   "Li",
+   "Rafat",
+   "Meltzer",
+   "Hwang",
+   "Cang",
+   "Zhao",
+   "Zhou"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.18.775275",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "A general cell-cell communication method applied to spatial transcriptomics datasets; tumor-stroma signaling appears only as an application, so the TME is not the main object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:15:47Z",
+  "source": "preprint",
+  "status": "irrelevant",
+  "title": "ComFlow: an optimal transport framework for deciphering intra- and intercellular signaling landscapes in 2D and 3D tissue systems",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.19.774663": {
+  "authors": [
+   "Prigann",
+   "Boffelli",
+   "Dietl",
+   "Ralser",
+   "Grzelak",
+   "Rodriguez",
+   "Naik",
+   "Roan",
+   "Pelka",
+   "Klein",
+   "Somsouk",
+   "Ott"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.19.774663",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies HIV persistence, gut immune activation and tertiary lymphoid structures in people with HIV; no tumor or cancer context.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:15:44Z",
+  "source": "preprint",
+  "status": "irrelevant",
+  "title": "Spatial sequestration of HIV reservoir cells from CD8 + T cells fueled by self-sustained immune circuitry and tertiary lymphoid structure formation in the colon of people with HIV",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.21.774641": {
+  "authors": [
+   "Salgado",
+   "Mekha",
+   "Chelales",
+   "von Windheim",
+   "Bacon",
+   "Nair",
+   "Crouch",
+   "Ramanujam"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.21.774641",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Tests ECE immunomodulation with systemic therapy/PD-1 blockade and analyzes residual-tumor T-cell infiltration, supporting an immunotherapy-resistance/overcoming strategy.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 2,
+  "scored_at": "2026-12-31T13:15:52Z",
+  "scores": {
+   "mean": {
+    "clinical": 0.5,
+    "human_functional": 0.5,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:15:47Z",
+     "clinical": {
+      "reason": "Not stated: only the mouse 4T1 model is described, with no patient cohort, clinical outcomes or trial samples.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated: no human samples or patient-derived material; all experiments use the mouse 4T1 TNBC model.",
+      "score": 0
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Extends prior ECE ablation work by combining it with cyclophosphamide and surgery in 4T1 mice, showing increased residual-tumor T cell infiltration.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no dataset, code, accession number or repository link is provided; full text is unavailable.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 1
+    },
+    {
+     "at": "2026-12-31T13:15:52Z",
+     "clinical": {
+      "reason": "Clinical-stage cyclophosphamide and PD-1 blockade tested only in the 4T1 mouse model; no patient cohort, clinical trial samples or human outcomes.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Functional validation only: ECE ablation plus cyclophosphamide/PD-1 in 4T1 mice; no primary human tumor tissue, blood or patient-derived material.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Extends prior ECE immunomodulation by testing ECE with cyclophosphamide and PD-1 blockade in 4T1 and neoadjuvant resection; no clearly new cell state or mechanism.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for data or code; abstract reports no new openly available dataset or method.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "preprint",
+  "status": "scored",
+  "title": "Ethyl cellulose ethanol as a biomaterial platform for neoadjuvant immunomodulation",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.22.26371311": {
+  "authors": [
+   "Sun",
+   "Chen",
+   "Zhang",
+   "Xu",
+   "Zheng",
+   "Xie",
+   "Wu",
+   "Guo",
+   "Wang",
+   "Ma",
+   "Shi",
+   "Jiang"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.22.26371311",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "medRxiv",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Platform feasibility study using TME markers as perfusion readouts and exploratory single-cell data in one liver; TME is not the object of study and no immunotherapy or main omics focus.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:15:43Z",
+  "source": "preprint",
+  "status": "irrelevant",
+  "title": "An ex vivo human diseased-liver perfusion platform for multidimensional assessment",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.22.776253": {
+  "authors": [
+   "Cramer",
+   "L. Rocha",
+   "Heiland",
+   "Macklin",
+   "Heiser",
+   "Chang"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.22.776253",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Develops a method using multiplexed tissue imaging to model tumor-immune spatial architecture and contact patterns, not immunotherapy resistance.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 0,
+  "scored_at": "2026-12-31T13:15:52Z",
+  "scores": {
+   "mean": {
+    "clinical": 0,
+    "human_functional": 0,
+    "new_finding": 0,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:15:47Z",
+     "clinical": {
+      "reason": "Not stated: no patient cohort outcomes, clinical trial samples or patient-validated biomarker are reported; only spatial biomarkers and simulated tumor burden are mentioned.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated: the abstract does not identify human patient material or any perturbation experiment; it describes computational tissue generation and ABM simulation.",
+      "score": 0
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports a new computational tissueGenerator package, not a new cell state, biological mechanism or resistance model; no biological finding is stated.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "Not stated: tissueGenerator is named as a package but no repository, link or accession is given, so open availability cannot be confirmed.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 0
+    },
+    {
+     "at": "2026-12-31T13:15:52Z",
+     "clinical": {
+      "reason": "Not stated: no patient outcomes, clinical trial, or biomarker validation in patients is reported; only imaging-derived spatial simulations.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Not stated: no human patient material is identified, and there is no perturbation experiment—only computational tissue generation and ABM simulations.",
+      "score": 0
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "The work introduces a computational package and shows variable ABM predictions, but reports no new cell state, mechanism, or resistance model.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "Not stated: tissueGenerator is described as a package, but no repository, link, or accession number is given.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 0
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "preprint",
+  "status": "scored",
+  "title": "Spatial uncertainty in tumor architecture shapes agent-based model predictions",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.22.776289": {
+  "authors": [
+   "Fardous",
+   "Morshed",
+   "Hasan",
+   "Franco"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.22.776289",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Integrates single-cell and bulk transcriptomics to identify ADAMTS2-associated myofibroblastic CAFs and collagen remodeling in prostate cancer stroma.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 3,
+  "scored_at": "2026-12-31T13:15:55Z",
+  "scores": {
+   "mean": {
+    "clinical": 1,
+    "human_functional": 1,
+    "new_finding": 1,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:15:47Z",
+     "clinical": {
+      "reason": "Associations with progression-free survival and Gleason grade were shown only in public TCGA-PRAD data, with no own patient cohort or clinical validation.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Public patient transcriptomic datasets were reanalysed, but no perturbation experiment was performed; the authors state findings warrant experimental validation.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "ADAMTS2 enrichment in myCAFs and collagen co-expression extend a known CAF subtype to prostate cancer, but proposed TGFβ–RUNX1/SMAD regulation remains correlative and untested.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no new dataset, tool or code is provided; the study only re-analyses public transcriptomic and ChIP-seq data.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    },
+    {
+     "at": "2026-12-31T13:15:55Z",
+     "clinical": {
+      "reason": "Associations with progression-free survival and Gleason grade are shown only in public TCGA-PRAD and other public cohorts; no own patient cohort or trial.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Not stated: no perturbation or functional validation; only reanalysis of public TCGA/single-cell patient datasets, and authors say experimental validation is warranted.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Extends myCAF/collagen biology by associating ADAMTS2 with myofibroblastic CAFs and collagen genes across public datasets, without mechanistic perturbation.",
+      "score": 1
+     },
+     "reusable": {
+      "reason": "Not stated: no new dataset, code, repository or accession; the study only re-analysed public datasets from others.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 3
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "preprint",
+  "status": "scored",
+  "title": "Integrative transcriptomic profiling reveals ADAMTS2-associated collagen remodeling as a marker of myofibroblastic cancer-associated fibroblasts in aggressive prostate cancer",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.23.776309": {
+  "authors": [
+   "Marti Baena",
+   "d'Angelo",
+   "Garcia Ojalvo",
+   "Serrano"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.23.776309",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "medium",
+   "kind": "original",
+   "reason": "Main focus is a signaling model predicting cell-type IL-2 responses; TME melanoma data are only one validation application, not a direct study of TME composition or resistance.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:15:43Z",
+  "source": "preprint",
+  "status": "irrelevant",
+  "title": "Combining signaling models with sequencing data enables the prediction of variant/cell type-specific IL-2 responses",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.25.776652": {
+  "authors": [
+   "Wendorff",
+   "Brown",
+   "Li",
+   "Xie",
+   "Pai",
+   "Chitiashvili",
+   "Hake",
+   "Malahias",
+   "Li",
+   "Nguyen",
+   "Hendrickson",
+   "Kenyon",
+   "Gillich"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.25.776652",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies immune–epithelial interactions in aging mouse lung, not tumors; no tumor microenvironment or immunotherapy resistance or omics TME focus.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2026-12-31T13:15:41Z",
+  "source": "preprint",
+  "status": "irrelevant",
+  "title": "Targeting pro-inflammatory tissue-infiltrating T lymphocytes restores alveolar type 2 cells in the aging lung",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.28.777110": {
+  "authors": [
+   "Wang",
+   "Ma",
+   "Pan",
+   "Zou"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.28.777110",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "labels": [],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Computational framework learns tumor–immune dynamics from scRNA-seq and tumor-volume data to guide adaptive immunotherapy dosing.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics",
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 2,
+  "scored_at": "2026-12-31T13:16:03Z",
+  "scores": {
+   "mean": {
+    "clinical": 1,
+    "human_functional": 1,
+    "new_finding": 0,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:15:47Z",
+     "clinical": {
+      "reason": "The SW-CD8 score's survival association is reported only in independent human melanoma cohorts, not in this study's own patient cohort with clinical outcomes.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Human melanoma cohorts provide patient-derived data, but no experimental perturbation is reported; model-based perturbation and virtual-patient dosing are computational only.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "No new cell state, mechanism or resistance model is demonstrated; the contribution is a computational framework and a prognostic CD8-related score without biological validation.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "Not stated: no repository, accession or link for the MultiNeD–DiFCoN code or data is given.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 2
+    },
+    {
+     "at": "2026-12-31T13:16:03Z",
+     "clinical": {
+      "reason": "SW-CD8 was associated with survival in independent human melanoma cohorts, an indirect association; no own patient cohort with clinical outcomes or trial samples is reported.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Human melanoma cohorts were analysed for SW-CD8 survival association, but functional validation was limited to model-based perturbation and virtual patients, not experimental perturbation.",
+      "score": 1
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "The study reports a computational framework and a survival-associated SW-CD8 score, but no new cell state, mechanism or resistance model is directly demonstrated.",
+      "score": 0
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository, link or code availability for MultiNeD–DiFCoN is given; only the framework is described.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 2
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": false,
+  "source": "preprint",
+  "status": "scored",
+  "title": "Dynamics-informed differentiable learning from multiscale data for adaptive combination therapy in cancer",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Preprint"
+  ]
+ },
+ "10.64898/2026.12.28.777241": {
+  "authors": [
+   "Chen",
+   "Akbarzadeh",
+   "You",
+   "Lopez-Cascales",
+   "Sanders",
+   "Huang",
+   "Georgas",
+   "Myrda",
+   "van Vliet",
+   "Notschaele",
+   "Ederveen",
+   "Chou",
+   "Garg",
+   "Derks",
+   "Chien"
+  ],
+  "basis": "abstract",
+  "doi": "10.64898/2026.12.28.777241",
+  "entered": "2026-12-31",
+  "first_seen": "2026-12-31",
+  "has_abstract": true,
+  "journal": "bioRxiv",
+  "kind": "original",
+  "labels": [
+   "human_functional",
+   "new_finding"
+  ],
+  "model": "deepseek-flash",
+  "pmcid": "",
+  "pmid": "",
+  "reasons_zh": {
+   "clinical": "未说明：使用了患者来源类器官和共培养，但未报告患者临床结局、试验样本或经患者验证的生物标志物。",
+   "human_functional": "对患者来源的EAC类器官进行分析，并与自体CD8+ T细胞共培养，显示微核化细胞受到的杀伤减少，支持了相同的免疫逃逸论点。",
+   "new_finding": "报道了自发微核化的EAC细胞是一种独特的免疫逃逸状态，伴有抗原呈递受抑和T细胞耗竭特征，并有成像和单细胞数据的直接支持。",
+   "reusable": "未说明：尽管描述了方法，但未给出类器官转录组数据集或成像引导平台的登录号、存储库或链接。"
+  },
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Uses image-guided single-cell omics to profile tumor-immune interactions and T-cell states, studying immune evasion by micronucleated cancer cells.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "omics"
+   ]
+  },
+  "rules_version": "3",
+  "score_total": 4.5,
+  "scored_at": "2026-12-31T13:16:26Z",
+  "scores": {
+   "mean": {
+    "clinical": 0.5,
+    "human_functional": 2,
+    "new_finding": 2,
+    "reusable": 0
+   },
+   "rules_version": "3",
+   "runs": [
+    {
+     "at": "2026-12-31T13:15:46Z",
+     "clinical": {
+      "reason": "Not stated: patient-derived organoids and co-cultures are used, but no patient clinical outcomes, trial samples or patient-validated biomarker are reported.",
+      "score": 0
+     },
+     "human_functional": {
+      "reason": "Patient-derived EAC organoids were profiled and co-cultured with autologous CD8+ T cells to show reduced killing of micronucleated cells, supporting the same immune-evasion claim.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports spontaneously micronucleated EAC cells as a distinct immune-evasive state, with suppressed antigen presentation and exhausted T-cell features, directly supported by imaging and single-cell data.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link is given for the organoid transcriptomic dataset or the imaging-guided platform, despite the method being described.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 4
+    },
+    {
+     "at": "2026-12-31T13:15:50Z",
+     "clinical": {
+      "reason": "Patient-derived organoids and autologous T cells used, but no clinical outcomes, trial samples, or patient-level biomarker validation are reported.",
+      "score": 1
+     },
+     "human_functional": {
+      "reason": "Patient-derived EAC organoids with imaging-guided photolabeling, scRNA-seq and functional perturbation assays together support the MN cell-state and immune-evasion claims.",
+      "score": 2
+     },
+     "model": "deepseek-flash",
+     "new_finding": {
+      "reason": "Reports a distinct spontaneously micronucleated tumor-cell state with suppressed chromosome maintenance, quiescence, reduced antigen presentation, and resistance to autologous CD8+ T-cell killing.",
+      "score": 2
+     },
+     "reusable": {
+      "reason": "Not stated: no accession, repository or link for the scRNA-seq datasets or the imaging-guided isolation platform is given in the text.",
+      "score": 0
+     },
+     "signature_only": false,
+     "total": 5
+    }
+   ],
+   "shown_run": 0
+  },
+  "selected": true,
+  "source": "preprint",
+  "status": "scored",
+  "summary_checked": "corrected",
+  "summary_en": "Using an imaging-guided photolabeling and single-cell profiling workflow with machine learning, the authors isolated spontaneous MN cells from patient-derived esophageal adenocarcinoma organoids. Single-cell transcriptomics with functional perturbation assays linked MN cells to reduced antigen presentation, metabolic and biosynthetic quiescence, diminished chromosome-maintenance programs, and upregulated glutamate receptors. A workflow combined two hours of live imaging of autologous tumor-CD8+ T-cell co-cultures with cell tracking and selective isolation; long-term live-cell imaging showed MN cells were less susceptible to CD8+ T-cell killing than non-MN cells. MN-associated T cells showed exhaustion-associated transcriptional features and upregulated myeloid-attracting cytokines. Sample sizes are not reported; micronucleation is a marker of tumor-cell states associated with immune evasion.",
+  "summary_zh": "作者采用结合机器学习、以成像引导的光标记和单细胞分析流程，从患者来源的食管腺癌类器官中分离出自发MN细胞。单细胞转录组学结合功能扰动实验表明，MN细胞与抗原呈递降低、代谢和生物合成静息、染色体维持程序下调以及谷氨酸受体上调相关。该流程将自体肿瘤-CD8+ T细胞共培养的2小时活细胞成像与细胞追踪和选择性分离相结合；长期活细胞成像显示，MN细胞对CD8+ T细胞杀伤的敏感性低于非MN细胞。与MN相关的T细胞表现出耗竭相关转录特征，并上调了吸引髓系细胞的细胞因子。样本量未报告；微核化是一种与免疫逃逸相关的肿瘤细胞状态标志物。",
+  "title": "Imaging-coupled omics reveals immune-evasive states of spontaneously micronucleated cells in esophageal adenocarcinoma",
+  "title_zh": "成像耦合组学揭示食管腺癌中自发微核化细胞的免疫逃逸状态",
   "tracks": [
    "omics"
   ],
