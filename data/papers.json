@@ -38200,11 +38200,6 @@
   "basis": "fulltext",
   "doi": "10.3389/fonc.2026.1996017",
   "entered": "2026-12-31",
-  "error": {
-   "at": "2027-01-01T13:48:18Z",
-   "attempts": 1,
-   "message": "translate: translation of human_functional missing or too long"
-  },
   "first_seen": "2027-01-01",
   "has_abstract": true,
   "journal": "Front Oncol",
@@ -38212,8 +38207,15 @@
   "labels": [
    "new_finding"
   ],
+  "model": "deepseek-flash",
   "pmcid": "PMC13919962",
   "pmid": "43260045",
+  "reasons_zh": {
+   "clinical": "仅有公共队列的生存/反应分析（TCGA为名义显著，外部队列为阴性）和细胞系药物测试；无自有患者队列或经过验证的患者生物标志物。",
+   "human_functional": "公共患者scRNA/空间数据确定了该状态及携带者，但BSO/TNF-α和JSH-23实验使用的是A2780/SKOV3癌细胞系，而非携带细胞。",
+   "new_finding": "界定了一种更高阶的高M1/低M2-M3状态，该状态富集于FOS/CTGF+成纤维细胞，在Visium中呈空间聚集且可诱导；浆细胞携带者和mitoxyperilysis机制不稳健。",
+   "reusable": "无新的测序/空间数据；湿实验测量结果和中间表格仅可应要求提供，分析代码位于GitHub链接。"
+  },
   "relevance": {
    "confidence": "high",
    "kind": "original",
@@ -38224,7 +38226,9 @@
     "omics"
    ]
   },
+  "rules_version": "3",
   "score_total": 5,
+  "scored_at": "2027-01-01T19:55:13Z",
   "scores": {
    "mean": {
     "clinical": 1,
@@ -38283,10 +38287,12 @@
   },
   "selected": true,
   "source": "pubmed",
-  "status": "error",
+  "status": "scored",
   "summary_checked": "corrected",
   "summary_en": "Integrating 18 public datasets (single-cell, spatial, bulk) with A2780 and SKOV3 cell experiments, the authors defined a threshold-dependent immune-metabolic decoupled state (high M1 immune, low M2/M3 metabolic scores), present in 1.3% of cells in a 137,060-cell reference from 29 patients. Fibroblast carrier enrichment, with the state concentrated in FOS/CTGF+ cells, persisted after technical adjustment and rank-based scoring, whereas plasma-cell enrichment, concentrated in IGHG+ cells, was method-dependent; the state clustered spatially in all 14 Visium sections. JSH-23 suppressed the BSO/TNF-α-induced NF-κB genes NFKBIA and CXCL8; external-cohort survival and chemotherapy response were not significant. The link to mitoxyperilysis remains a hypothesis.",
+  "summary_zh": "作者整合18个公共数据集（单细胞、空间、bulk）并结合A2780和SKOV3细胞实验，界定了一种阈值依赖的免疫-代谢解耦状态（高M1免疫评分、低M2/M3代谢评分），该状态存在于来自29例患者的137,060个细胞参考集中，占1.3%。成纤维细胞携带者富集，该状态集中于FOS/CTGF+细胞，这一结果在技术校正和基于排名的评分后仍然存在；而浆细胞富集（集中于IGHG+细胞）则依赖于方法；该状态在全部14张Visium切片中呈空间聚集。JSH-23抑制了BSO/TNF-α诱导的NF-κB基因NFKBIA和CXCL8；外部队列的生存和化疗反应不显著。与mitoxyperilysis的关联仍是一个假说。",
   "title": "Single-cell and spatial transcriptomics reveal an immune-metabolic decoupled state carried by plasma cells and fibroblasts in ovarian cancer.",
+  "title_zh": "单细胞与空间转录组学揭示卵巢癌中由浆细胞和成纤维细胞携带的免疫-代谢解耦状态。",
   "tracks": [
    "omics"
   ],
