@@ -2995,6 +2995,49 @@
    "Journal Article"
   ]
  },
+ "10.1002/ggn2.70053": {
+  "authors": [
+   "Chen",
+   "Su",
+   "Zhang",
+   "Hong",
+   "Zhuo",
+   "He"
+  ],
+  "basis": "abstract",
+  "doi": "10.1002/ggn2.70053",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Adv Genet (Hoboken)",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13931546",
+  "pmid": "43265012",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review summarizes neuroblastoma TME barriers to GD2 CAR-based immunotherapy and strategies to overcome resistance.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:28Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "From the Neuroblastoma Tumor Microenvironment to Next-Generation CAR-Based Therapies.",
+  "tracks": [
+   "omics",
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.1002/hed.70594": {
   "authors": [
    "An",
@@ -10005,6 +10048,44 @@
    "Review"
   ]
  },
+ "10.1016/j.ijpx.2026.100743": {
+  "authors": [
+   "Zhang",
+   "Liu",
+   "Yao",
+   "Song"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.ijpx.2026.100743",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Int J Pharm X",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13930885",
+  "pmid": "43264607",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review of hydrogel nanomedicine drug delivery for lung cancer; TME mentioned only as background and immunotherapy only as an application, not studied.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:27Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Recent advances in hydrogel-based nanomedicine for lung cancer therapy.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.1016/j.imbio.2026.153293": {
   "authors": [
    "Izadi",
@@ -11752,6 +11833,48 @@
   ],
   "types": [
    "Journal Article"
+  ]
+ },
+ "10.1016/j.mtbio.2026.103954": {
+  "authors": [
+   "He",
+   "Yang",
+   "Tan",
+   "Cai",
+   "Zhou",
+   "Gao",
+   "Wang",
+   "Ma"
+  ],
+  "basis": "abstract",
+  "doi": "10.1016/j.mtbio.2026.103954",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Mater Today Bio",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13931682",
+  "pmid": "43265113",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review of nano-micro therapeutics for systemic lupus erythematosus; no tumor, cancer cells, or tumor microenvironment studied.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:27Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Advanced nano-micro therapeutic systems for immune homeostasis regulation of systemic lupus erythematosus.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
   ]
  },
  "10.1016/j.nano.2026.103078": {
@@ -31933,6 +32056,47 @@
    "Review"
   ]
  },
+ "10.3389/fimmu.2026.1939253": {
+  "authors": [
+   "Zhang",
+   "Wu",
+   "Liu",
+   "Lei",
+   "Chen",
+   "Zha",
+   "Liu",
+   "Liu"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.1939253",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13928496",
+  "pmid": "43264389",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Studies ovarian immune microenvironment in a precocious puberty rat model, not a tumor microenvironment; no tumor or cancer context.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:27Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Single-cell RNA sequencing reveals ovarian developmental and immune alterations associated with XCWY intervention in a rat model of central precocious puberty.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.3389/fimmu.2026.1947760": {
   "authors": [
    "Li",
@@ -33092,7 +33256,8 @@
    "resistance"
   ],
   "types": [
-   "Journal Article"
+   "Journal Article",
+   "Clinical Trial, Phase II"
   ]
  },
  "10.3389/fimmu.2026.1982797": {
@@ -35085,6 +35250,89 @@
    "Review"
   ]
  },
+ "10.3389/fimmu.2026.2016537": {
+  "authors": [
+   "Chen",
+   "Xiao",
+   "Zhou",
+   "Yi",
+   "Gong"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.2016537",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13930989",
+  "pmid": "43264659",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review of TREM2+ macrophages in fibrosis and chronic tissue injury; tumors mentioned only briefly, so the TME is not an object of study.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:26Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "TREM2+ macrophages in metabolic, fibrotic, and immune niche remodeling during chronic tissue injury.",
+  "tracks": [
+   "omics"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.2018378": {
+  "authors": [
+   "Ni",
+   "Fang",
+   "Feng",
+   "Lv",
+   "Lao",
+   "Wen",
+   "Lv",
+   "Xia"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.2018378",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13931135",
+  "pmid": "43264784",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Narrative review of CAR immune cells in CNS tumors that examines suppressive tumor microenvironment barriers and engineering strategies to overcome resistance to cell therapy.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:26Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Chimeric antigen receptor-engineered immune cells for central nervous system malignancies: biological barriers, engineering strategies, and clinical translation.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
  "10.3389/fimmu.2026.2019510": {
   "authors": [
    "Li",
@@ -35454,6 +35702,47 @@
   "source": "pubmed",
   "status": "unscored",
   "title": "Multilevel remodeling of sensory and sympathetic nerves in cancer and neural regulation of the tumor immune microenvironment.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.2025975": {
+  "authors": [
+   "Xu",
+   "Chen",
+   "Yu",
+   "Feng",
+   "Shu"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.2025975",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13930691",
+  "pmid": "43264543",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review of MDSCs as immunosuppressive TME cells driving immunotherapy failure, including strategies to target them and overcome resistance.",
+   "relevant": true,
+   "rules_version": "3",
+   "sections": [
+    "resistance"
+   ]
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:26Z",
+  "source": "pubmed",
+  "status": "unscored",
+  "title": "Myeloid-derived suppressor cells: central regulators of immunosuppression and emerging therapeutic targets.",
   "tracks": [
    "resistance"
   ],
@@ -36160,6 +36449,46 @@
    "Research Support, Non-U.S. Gov't"
   ]
  },
+ "10.3389/fimmu.2026.2034129": {
+  "authors": [
+   "Wawrzyniak",
+   "Chrzan",
+   "Suwara",
+   "Sobolewska",
+   "Sztiller-Sikorska",
+   "Czyz",
+   "Hartman"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.2034129",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "original",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13928746",
+  "pmid": "43264382",
+  "relevance": {
+   "confidence": "high",
+   "kind": "original",
+   "reason": "Cancer cell-intrinsic IFN-γ/SIRPα plasticity in melanoma; immune cells/TME not studied, only exploratory ICI outcome correlation.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:27Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Chronic exposure to interferon-γ upregulates SIRPα in MITFlow drug-naïve and dabrafenib/trametinib-resistant melanoma and reshapes cell vulnerability to copper(II) ionophore.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article"
+  ]
+ },
  "10.3389/fimmu.2026.2037869": {
   "authors": [
    "Yang",
@@ -36353,6 +36682,45 @@
   "source": "pubmed",
   "status": "unscored",
   "title": "Neutrophil remodeling during cancer therapy: functional divergence, spatiotemporal regulation, and translational strategies.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fimmu.2026.2042173": {
+  "authors": [
+   "Abd El-Fattah",
+   "Salem",
+   "Hamdy",
+   "Soliman",
+   "Husseiny"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fimmu.2026.2042173",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Front Immunol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13930924",
+  "pmid": "43264677",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Reviews Treg dysfunction and therapy in autoimmune diseases, with no tumor or tumor microenvironment content.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:26Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Disease-specific mechanisms of regulatory T-cell dysfunction and therapeutic targeting in autoimmune diseases.",
   "tracks": [
    "resistance"
   ],
@@ -37684,6 +38052,44 @@
   "source": "pubmed",
   "status": "unscored",
   "title": "Neutrophil plasticity in the tumour microenvironment: mechanisms and therapeutic opportunities.",
+  "tracks": [
+   "resistance"
+  ],
+  "types": [
+   "Journal Article",
+   "Review"
+  ]
+ },
+ "10.3389/fonc.2026.1976779": {
+  "authors": [
+   "Li",
+   "Song",
+   "Zhang",
+   "Li"
+  ],
+  "basis": "abstract",
+  "doi": "10.3389/fonc.2026.1976779",
+  "entered": "2027-01-01",
+  "first_seen": "2027-01-01",
+  "has_abstract": true,
+  "journal": "Front Oncol",
+  "kind": "review",
+  "model": "deepseek-flash",
+  "pmcid": "PMC13931231",
+  "pmid": "43264859",
+  "relevance": {
+   "confidence": "high",
+   "kind": "review",
+   "reason": "Review of cuproptosis-based nanomaterials for radiosensitization; TME immunity is only one listed mechanism, not an object of study, and no immunotherapy resistance is studied.",
+   "relevant": false,
+   "rules_version": "3",
+   "sections": []
+  },
+  "rules_version": "3",
+  "scored_at": "2027-01-01T18:18:26Z",
+  "source": "pubmed",
+  "status": "irrelevant",
+  "title": "Nanomaterial-mediated cuproptosis activation for radiosensitization in cancer therapy.",
   "tracks": [
    "resistance"
   ],

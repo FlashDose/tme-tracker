@@ -1,30 +1,30 @@
 {
  "crossref": {
   "error": "",
-  "last_attempt": "2027-01-01T13:45:31+00:00",
+  "last_attempt": "2027-01-01T18:17:31+00:00",
   "last_count": 18,
   "last_new": 0,
-  "last_success": "2027-01-01T13:45:31+00:00",
+  "last_success": "2027-01-01T18:17:31+00:00",
   "ok": true,
   "zero_date": "",
   "zero_streak": 0
  },
  "preprint": {
   "error": "",
-  "last_attempt": "2027-01-01T13:45:31+00:00",
+  "last_attempt": "2027-01-01T18:17:31+00:00",
   "last_count": 18,
-  "last_new": 4,
-  "last_success": "2027-01-01T13:45:31+00:00",
+  "last_new": 0,
+  "last_success": "2027-01-01T18:17:31+00:00",
   "ok": true,
   "zero_date": "",
   "zero_streak": 0
  },
  "pubmed": {
   "error": "",
-  "last_attempt": "2027-01-01T13:45:31+00:00",
-  "last_count": 259,
-  "last_new": 49,
-  "last_success": "2027-01-01T13:45:31+00:00",
+  "last_attempt": "2027-01-01T18:17:31+00:00",
+  "last_count": 269,
+  "last_new": 10,
+  "last_success": "2027-01-01T18:17:31+00:00",
   "ok": true,
   "zero_date": "",
   "zero_streak": 0
