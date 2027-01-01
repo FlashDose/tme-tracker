@@ -713,6 +713,76 @@
    "period": "off_peak",
    "phase": "run",
    "purpose": "translate"
+  },
+  {
+   "cache_hit_tokens": 27136,
+   "cache_miss_tokens": 32855,
+   "calls": 53,
+   "completion_tokens": 18306,
+   "cost": 0.01599347,
+   "date": "2027-01-01",
+   "first_call": "2027-01-01T13:46:28Z",
+   "last_call": "2027-01-01T13:48:27Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "relevance"
+  },
+  {
+   "cache_hit_tokens": 119936,
+   "cache_miss_tokens": 102066,
+   "calls": 32,
+   "completion_tokens": 47052,
+   "cost": 0.04390085,
+   "date": "2027-01-01",
+   "first_call": "2027-01-01T13:46:30Z",
+   "last_call": "2027-01-01T13:48:42Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "score"
+  },
+  {
+   "cache_hit_tokens": 9984,
+   "cache_miss_tokens": 86462,
+   "calls": 17,
+   "completion_tokens": 2890,
+   "cost": 0.01473327,
+   "date": "2027-01-01",
+   "first_call": "2027-01-01T13:46:42Z",
+   "last_call": "2027-01-01T13:48:50Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "summary"
+  },
+  {
+   "cache_hit_tokens": 95744,
+   "cache_miss_tokens": 89461,
+   "calls": 24,
+   "completion_tokens": 106883,
+   "cost": 0.07783622,
+   "date": "2027-01-01",
+   "first_call": "2027-01-01T13:46:44Z",
+   "last_call": "2027-01-01T13:49:10Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "check"
+  },
+  {
+   "cache_hit_tokens": 2560,
+   "cache_miss_tokens": 7535,
+   "calls": 14,
+   "completion_tokens": 5511,
+   "cost": 0.00444449,
+   "date": "2027-01-01",
+   "first_call": "2027-01-01T13:47:14Z",
+   "last_call": "2027-01-01T13:49:38Z",
+   "model": "deepseek-flash",
+   "period": "off_peak",
+   "phase": "run",
+   "purpose": "translate"
   }
  ]
 }
